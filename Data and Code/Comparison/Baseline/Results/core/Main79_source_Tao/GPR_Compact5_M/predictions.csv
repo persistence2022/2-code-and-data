@@ -1,0 +1,5 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+Main79_source_Tao,Main79,source,5,core,GPR_Compact5_M,Tao:C1-1,Tao,Tao_MG_40a5a5517cc5,CFRP,1890.0,1353.5796771721657,28.382027662848376,-28.382027662848376
+Main79_source_Tao,Main79,source,5,core,GPR_Compact5_M,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,2916.3114900805394,25.981941876128445,-25.981941876128445
+Main79_source_Tao,Main79,source,5,core,GPR_Compact5_M,Tao:C1-2,Tao,Tao_MG_40a5a5517cc5,CFRP,2270.0,1605.0663708741238,29.29223035796812,-29.29223035796812
+Main79_source_Tao,Main79,source,5,core,GPR_Compact5_M,Tao:C2-2,Tao,Tao_MG_090aed59d2ff,CFRP,4780.0,3390.126064821506,29.076860568587737,-29.076860568587737

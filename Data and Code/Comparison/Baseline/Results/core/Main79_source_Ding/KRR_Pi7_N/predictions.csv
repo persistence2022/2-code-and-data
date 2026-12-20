@@ -1,0 +1,13 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4702.658950391647,4.54999889710197,4.54999889710197
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,4810.88389388445,6.81358556581817,6.81358556581817
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5500.0778690610405,0.7206160819306806,-0.7206160819306806
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5501.639619325865,1.1702761920902027,1.1702761920902027
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,6192.1384850497425,4.279819368530802,-4.279819368530802
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5403.815826652502,4.306431261687582,-4.306431261687582
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5410.145822202194,7.660934934251684,-7.660934934251684
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5463.8991338118585,9.940676877998044,-9.940676877998044
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,6309.195690695831,8.256569860464868,-8.256569860464868
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,6305.262412955279,8.460185642344964,-8.460185642344964
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,6931.003420120858,6.426307275268551,-6.426307275268551
+Main79_source_Ding,Main79,source,2,core,KRR_Pi7_N,Ding:C5ST3-B,Ding,Ding_C5_all_layers_replicates,CFRP,7309.0,6959.642976373094,4.779819723996526,-4.779819723996526

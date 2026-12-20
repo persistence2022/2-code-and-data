@@ -1,0 +1,13 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4975.253636382721,10.610352076094287,10.610352076094287
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,5153.017815824035,14.409809409947494,14.409809409947494
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5043.14177800273,8.968559963849643,-8.968559963849643
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5026.867773495391,7.560357236200977,-7.560357236200977
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,5161.923287394584,20.205235934540365,-20.205235934540365
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,6779.054772102501,20.047012079024285,20.047012079024285
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,6786.56037073673,15.831376868693114,15.831376868693114
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,6839.034993713262,12.725152360528469,12.725152360528469
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,6821.529706613697,0.8066059820605265,-0.8066059820605265
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,6839.578108825765,0.7029891285457945,-0.7029891285457945
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,6878.122037078552,7.140245212926255,-7.140245212926255
+Main79_source_Ding,Main79,source,2,core,MechNNLS_CSJ,Ding:C5ST3-B,Ding,Ding_C5_all_layers_replicates,CFRP,7309.0,6922.597452278492,5.286667775639731,-5.286667775639731
