@@ -1,0 +1,13 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4622.054385285904,2.757989890749313,2.757989890749313
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,4685.214312728726,4.023408364314518,4.023408364314518
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5321.50571271098,3.943940203772922,-3.943940203772922
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5332.264615424705,1.9443800032235226,-1.9443800032235226
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,5935.172432605455,8.252087917677308,-8.252087917677308
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5000.1404503427675,11.454923847303567,-11.454923847303567
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5000.932232481691,14.645293864453123,-14.645293864453123
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5033.331962144893,17.037548011457183,-17.037548011457183
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,5828.319149010504,15.249103547906007,-15.249103547906007
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,5822.132150198969,15.47427191929488,-15.47427191929488
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,6431.509010611595,13.169852698641893,-13.169852698641893
+Main79_source_Ding,Main79,source,2,sourceaware,GPR_Membrane6_N,Ding:C5ST3-B,Ding,Ding_C5_all_layers_replicates,CFRP,7309.0,6447.2829538508295,11.789807718554801,-11.789807718554801

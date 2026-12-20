@@ -1,0 +1,48 @@
+{
+  "title": "From axial capacity to FRP jacket selection in circular concrete-filled steel tubular short columns",
+  "seed": 202610103,
+  "repeats": 20,
+  "inner_folds": 3,
+  "trials": 32,
+  "startup_trials": 8,
+  "test_fraction": 0.2,
+  "workers": 6,
+  "families": [
+    "GPR",
+    "KRR"
+  ],
+  "views": [
+    "Raw_N",
+    "Raw_M",
+    "Pi9_M",
+    "Pi7_N",
+    "Pi7_M",
+    "Membrane6_M",
+    "Compact5_M"
+  ],
+  "main_cohort": "Main79 contains 79 measured peak-load records under concentric monotonic full-section compression, grouped into 6 sources and 32 series. The cohort contains the complete observations selected by this loading and material contract.",
+  "control": "CFRP68 is the carbon-FRP subset of Main79.",
+  "core": "Main79 and CFRP68 each use twenty fixed unstratified random 80/20 partitions, with six whole-source omissions for Main79. All representations and learners share outer membership and inner folds. A nonnegative relative-least-squares C/S/J model supplies a low-parameter baseline.",
+  "selection": "Every family/representation is fixed as its own learner, with32 sequential TPE trials including8 random startup trials. Same seed per family across representations gives shared startup draws; adaptive paths may diverge. Minimum pooled training-inner MAPE selects parameters. Feature/target scalers, constant masks and optimized GPR kernels fit only on fitting rows. No choice among representations uses outer labels.",
+  "pairwise_ablations": [
+    "Raw_N versus Raw_M: mechanics target offset at identical raw inputs",
+    "Raw_M versus Pi9_M: invertible change of coordinates with identical information",
+    "Pi9_M versus Pi7_M: removal of absolute length and stress coordinates under conditional similitude",
+    "Pi7_N versus Pi7_M: dimensional reference versus mechanics reference",
+    "Pi7_M versus Membrane6_M: impose thin-membrane area-basis invariance",
+    "Membrane6_M versus Compact5_M: remove the common modulus scale while retaining relative jacket-to-steel stiffness"
+  ],
+  "primary_metric": "Average absolute percentage error within each physical specimen across test appearances, then equally across tested specimens. Report specimen coverage, paired same-split MAPE differences, source-equal MAPE, P90 APE, maximum overprediction, bias and RMSE. Repeated splits describe sensitivity to the partition and retain their statistical dependence.",
+  "decision_H1": "Evaluate analytical rank, invertibility and transformation invariance, then report the prediction change, paired win count, P90 and source-specific outcomes for each defined ablation. The joint descriptive criterion requires aggregate MAPE and P90 to remain unchanged or decrease in both random cohorts and source-equal MAPE to remain unchanged or decrease. The equality tolerance is 1e-8 percentage points.",
+  "decision_H2": "Fixed Pi7 and Membrane6 predictors satisfy the specified geometric and stress scaling identity to relative tolerance 1e-9. Membrane6 and Compact5 satisfy nominal thin-FRP material-area invariance to relative tolerance 1e-9. These identities describe the architecture under its stated transformations.",
+  "decision_H3": "Evaluate observed adjacent-thickness increments using source-held-out fits, MAE in kN and sign concordance. Contrasts with shared specimens remain dependent. Local finite-difference elasticities use steps 1e-3 and 1e-4 at source-held-out descriptor points. Retain negative wrapping sensitivities and step disagreements as calculated model responses.",
+  "uncertainty": "GPR_Raw_N and GPR_Membrane6_M use a separate 75% proper-training and 25% calibration split within each outer training partition, with the calibration count rounded upward. Tune 32 candidates in three inner folds using proper-training rows, then keep the estimator fixed. Calibrate absolute log residuals. For calibration size m and miscoverage alpha, use rank ceil((m+1)*(1-alpha)), with an unbounded interval when the rank exceeds m. Evaluate alpha 0.2, 0.1 and 0.05, with 90% as the primary interval. Report empirical coverage, relative width, lower-bound failures and source-specific coverage. Distribution-free coverage requires exchangeable calibration and test scores. Source-held-out coverage is assessed empirically, and six source clusters give an unbounded 90% source-level split-conformal interval.",
+  "source_aware_extension": "Same six source-held-out tasks; GPR_Raw_N and GPR_Membrane6_M are additionally selected using leave-source-out inner folds and source-equal inner MAPE on remaining sources. Same32trial budget; higher fit counts disclosed. Compare with random-inner counterparts on identical outer sources.",
+  "quality_sensitivity": "The main analysis retains all 79 observations. The predefined NoMohammed52 sensitivity contains the other 52 specimens and uses 20 random splits plus five source omissions to evaluate the reported nominal FRP material-area convention. Its specimen membership follows source identity. The nine Hu peak responses had been examined before this sensitivity analysis and are evaluated as a retrospective endpoint and source comparison.",
+  "input_scenarios": "Geometry and material perturbations of +/-5% and +/-10%, together with the specified scaling probes, are deterministic calculations. The perturbation magnitudes are assigned scenario values rather than measured material standard deviations.",
+  "full_refit": "Each fixed learner and representation is independently selected on the complete 79- or 68-specimen cohort using 32 candidates. Retain every fitted parameter. Full-cohort inner cross-validation supplies the selection score, while held-out performance is evaluated through the separate outer partitions.",
+  "baselines": "Compare the additive reference M, fitted nonnegative C/S/J response and published formulas on matched eligible observations. Each published formula retains its original fibre-family coefficients and concrete-strength definition.",
+  "failure_policy": "Assign nonfinite fits or predictions and failed candidates a penalty of 1e12, and retain the candidate diagnostics. Require at least one valid candidate. Preserve finite extreme predictions and optimization warnings with the fixed seeds, candidate budgets and complete eligible test populations.",
+  "interpretation": "Retrospective representation and response-reference analysis of previously examined observations. The analysis quantifies retained mechanical information, transformation invariance, source-separated capacity errors and measured strengthening increments.",
+  "software": "MATLAB R2024b provides unified orchestration and independent theory and baseline calculations. Python 3.12 supplies GPR/KRR fitting and analysis. Dependency versions are specified in requirements-lock.txt."
+}

@@ -1,0 +1,13 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4788.7149001071275,6.463203648446592,6.463203648446592
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,4889.84679978309,8.566758432128996,8.566758432128996
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5169.644843834315,6.685111122124276,-6.685111122124276
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5172.957308850992,4.87390016824214,-4.87390016824214
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,5581.776110264912,13.715008343408375,-13.715008343408375
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5216.637421089891,7.621083387818461,-7.621083387818461
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5219.787887401546,10.909918289784159,-10.909918289784159
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5254.280806088731,13.39573419995499,-13.39573419995499
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,5937.894388127908,13.65574541038377,-13.65574541038377
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,5943.857117649646,13.707068559093404,-13.707068559093404
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,6497.176517111812,12.28329260008354,-12.28329260008354
+Main79_source_Ding,Main79,source,2,uq,GPR_Pi7_N,Ding:C5ST3-B,Ding,Ding_C5_all_layers_replicates,CFRP,7309.0,6524.641665216979,10.731404224695861,-10.731404224695861

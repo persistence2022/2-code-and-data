@@ -1,0 +1,13 @@
+family,from_view,to_view,uniformly_no_worse
+GPR,Raw_N,Raw_M,False
+GPR,Raw_M,Pi9_M,False
+GPR,Pi9_M,Pi7_M,False
+GPR,Pi7_N,Pi7_M,False
+GPR,Pi7_M,Membrane6_M,False
+GPR,Membrane6_M,Compact5_M,False
+KRR,Raw_N,Raw_M,False
+KRR,Raw_M,Pi9_M,False
+KRR,Pi9_M,Pi7_M,False
+KRR,Pi7_N,Pi7_M,False
+KRR,Pi7_M,Membrane6_M,False
+KRR,Membrane6_M,Compact5_M,False

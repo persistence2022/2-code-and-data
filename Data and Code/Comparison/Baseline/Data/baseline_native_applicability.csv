@@ -1,0 +1,238 @@
+UniqueID,SourceGroup,Model,FRPType,native_input_available,concrete_column,native_fc_MPa,applicability_reason,source_quality_flag_retained,note
+Che:CSC A-1,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC A-1,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC A-1,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC B-1,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC B-1,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC B-1,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC C-1,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC C-1,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC C-1,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC D-1,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC D-1,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC D-1,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC E-1,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC E-1,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC E-1,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC A-2,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC A-2,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC A-2,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC B-2,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC B-2,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC B-2,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC C-2,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC C-2,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC C-2,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC D-2,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC D-2,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC D-2,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Che:CSC E-2,Che,Ding2018,CFRP,True,NativeFC_Ding2018,41.99388402037679,Native original concrete/material inputs and loading class available,False,
+Che:CSC E-2,Che,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.79348703543812,Native original concrete/material inputs and loading class available,False,
+Che:CSC E-2,Che,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C3ST1-A,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,28.985756093882895,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST1-A,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,32.242792725088954,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST1-A,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C3ST1-B,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,28.985756093882895,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST1-B,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,32.242792725088954,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST1-B,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C3ST2-A,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,28.985756093882895,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST2-A,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,32.242792725088954,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST2-A,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C3ST2-B,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,28.985756093882895,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST2-B,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,32.242792725088954,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST2-B,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C3ST3-A,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,28.985756093882895,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST3-A,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,32.242792725088954,Native original concrete/material inputs and loading class available,False,
+Ding:C3ST3-A,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST1-A,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST1-A,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST1-A,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST1-B,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST1-B,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST1-B,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST1-C,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST1-C,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST1-C,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST2-A,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST2-A,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST2-A,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST2-B,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST2-B,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST2-B,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST3-A,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST3-A,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST3-A,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Ding:C5ST3-B,Ding,Ding2018,CFRP,True,NativeFC_Ding2018,45.09453009997943,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST3-B,Ding,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,48.98120882555639,Native original concrete/material inputs and loading class available,False,
+Ding:C5ST3-B,Ding,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF1t4C40,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,33.85951417886555,Native original concrete/material inputs and loading class available,False,
+Lu:CF1t4C40,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:CF1t4C40,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF2t4C40,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,33.85951417886555,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t4C40,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t4C40,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF3t4C40,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,33.85951417886555,Native original concrete/material inputs and loading class available,False,
+Lu:CF3t4C40,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:CF3t4C40,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF2t3C40,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,33.85951417886555,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t3C40,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t3C40,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF2t5C40,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,33.85951417886555,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t5C40,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t5C40,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF2t4C50,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,42.17539502191191,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t4C50,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,45.98049645257192,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t4C50,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:CF2t4C60,Lu,Ding2018,CFRP,True,NativeFC_Ding2018,47.48645871523025,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t4C60,Lu,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,51.43074214832601,Native original concrete/material inputs and loading class available,False,
+Lu:CF2t4C60,Lu,Tao2007,CFRP,False,ReportedCylinder_MPa,,Required original concrete-strength measurement unavailable,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:GF1t4C40,Lu,Ding2018,GFRP,False,NativeFC_Ding2018,33.85951417886555,FRP family outside published parameter scope,False,
+Lu:GF1t4C40,Lu,Hassanein2023,GFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:GF1t4C40,Lu,Tao2007,GFRP,False,ReportedCylinder_MPa,,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:GF2t4C40,Lu,Ding2018,GFRP,False,NativeFC_Ding2018,33.85951417886555,FRP family outside published parameter scope,False,
+Lu:GF2t4C40,Lu,Hassanein2023,GFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:GF2t4C40,Lu,Tao2007,GFRP,False,ReportedCylinder_MPa,,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Lu:GF3t4C40,Lu,Ding2018,GFRP,False,NativeFC_Ding2018,33.85951417886555,FRP family outside published parameter scope,False,
+Lu:GF3t4C40,Lu,Hassanein2023,GFRP,True,NativeFC_Hassanein2023,37.35671262142869,Native original concrete/material inputs and loading class available,False,
+Lu:GF3t4C40,Lu,Tao2007,GFRP,False,ReportedCylinder_MPa,,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t1.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t1.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t1.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t1.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t1.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t1.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t1.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t1.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t1.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t2.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t2.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t2.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t2.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t2.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t2.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t2.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t2.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t2.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t3.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t3.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t3.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t3.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t3.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t3.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t3.8C20,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t3.8C20,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,19.3,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t3.8C20,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,19.3,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t1.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t1.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t1.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t1.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t1.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t1.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t1.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t1.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t1.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t2.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t2.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t2.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t2.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t2.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t2.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t2.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t2.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t2.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t3.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t3.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t3.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t3.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t3.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t3.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t3.8C30,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t3.8C30,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,26.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t3.8C30,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,26.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t1.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t1.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t1.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t1.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t1.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t1.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t1.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t1.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t1.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t2.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t2.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t2.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t2.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t2.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t2.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t2.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t2.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t2.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF1t3.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF1t3.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF1t3.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF2t3.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF2t3.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF2t3.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Mohammed2025:CF3t3.8C40,Mohammed2025,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,True,
+Mohammed2025:CF3t3.8C40,Mohammed2025,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,35.8,Native original concrete/material inputs and loading class available,True,
+Mohammed2025:CF3t3.8C40,Mohammed2025,Tao2007,CFRP,True,ReportedCylinder_MPa,35.8,Native original concrete/material inputs and loading class available,True,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Tao:C1-1,Tao,Ding2018,CFRP,True,NativeFC_Ding2018,45.46136478997392,Native original concrete/material inputs and loading class available,False,
+Tao:C1-1,Tao,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,46.0,Native original concrete/material inputs and loading class available,False,
+Tao:C1-1,Tao,Tao2007,CFRP,True,ReportedCylinder_MPa,46.0,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Tao:C2-1,Tao,Ding2018,CFRP,True,NativeFC_Ding2018,45.46136478997392,Native original concrete/material inputs and loading class available,False,
+Tao:C2-1,Tao,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,46.0,Native original concrete/material inputs and loading class available,False,
+Tao:C2-1,Tao,Tao2007,CFRP,True,ReportedCylinder_MPa,46.0,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Tao:C1-2,Tao,Ding2018,CFRP,True,NativeFC_Ding2018,45.46136478997392,Native original concrete/material inputs and loading class available,False,
+Tao:C1-2,Tao,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,46.0,Native original concrete/material inputs and loading class available,False,
+Tao:C1-2,Tao,Tao2007,CFRP,True,ReportedCylinder_MPa,46.0,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Tao:C2-2,Tao,Ding2018,CFRP,True,NativeFC_Ding2018,45.46136478997392,Native original concrete/material inputs and loading class available,False,
+Tao:C2-2,Tao,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,46.0,Native original concrete/material inputs and loading class available,False,
+Tao:C2-2,Tao,Tao2007,CFRP,True,ReportedCylinder_MPa,46.0,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C1-3.0,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C1-3.0,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,31.2,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C1-3.0,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,31.2,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C2-3.0,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C2-3.0,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,31.2,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C2-3.0,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,31.2,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C1-4.5,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C1-4.5,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,34.7,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C1-4.5,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,34.7,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C2-4.5,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C2-4.5,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,34.7,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C2-4.5,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,34.7,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C1-6.0,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C1-6.0,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,34.7,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C1-6.0,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,34.7,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C2-6.0,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C2-6.0,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,34.7,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C2-6.0,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,34.7,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C1-7.5,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C1-7.5,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,34.7,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C1-7.5,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,34.7,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-C2-7.5,Wei2014,Ding2018,CFRP,False,NativeFC_Ding2018,,Required original concrete-strength measurement unavailable,False,
+Wei2014:C-C2-7.5,Wei2014,Hassanein2023,CFRP,True,NativeFC_Hassanein2023,34.7,Native original concrete/material inputs and loading class available,False,
+Wei2014:C-C2-7.5,Wei2014,Tao2007,CFRP,True,ReportedCylinder_MPa,34.7,Native original concrete/material inputs and loading class available,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B1-3.0,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B1-3.0,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,31.2,FRP family outside published parameter scope,False,
+Wei2014:C-B1-3.0,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,31.2,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B2-3.0,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B2-3.0,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,31.2,FRP family outside published parameter scope,False,
+Wei2014:C-B2-3.0,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,31.2,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B1-4.5,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B1-4.5,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,34.7,FRP family outside published parameter scope,False,
+Wei2014:C-B1-4.5,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,34.7,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B2-4.5,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B2-4.5,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,34.7,FRP family outside published parameter scope,False,
+Wei2014:C-B2-4.5,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,34.7,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B1-6.0,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B1-6.0,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,34.7,FRP family outside published parameter scope,False,
+Wei2014:C-B1-6.0,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,34.7,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B2-6.0,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B2-6.0,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,34.7,FRP family outside published parameter scope,False,
+Wei2014:C-B2-6.0,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,34.7,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B1-7.5,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B1-7.5,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,34.7,FRP family outside published parameter scope,False,
+Wei2014:C-B1-7.5,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,34.7,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV
+Wei2014:C-B2-7.5,Wei2014,Ding2018,BFRP,False,NativeFC_Ding2018,,FRP family outside published parameter scope,False,
+Wei2014:C-B2-7.5,Wei2014,Hassanein2023,BFRP,False,NativeFC_Hassanein2023,34.7,FRP family outside published parameter scope,False,
+Wei2014:C-B2-7.5,Wei2014,Tao2007,BFRP,False,ReportedCylinder_MPa,34.7,FRP family outside published parameter scope,False,Direct reported cylinders may be mapped to Tao without fabricating cubes; derived availability is stored separately and does not modify raw CSV

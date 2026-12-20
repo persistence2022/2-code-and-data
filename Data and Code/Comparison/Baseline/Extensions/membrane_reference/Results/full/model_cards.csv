@@ -1,0 +1,5 @@
+task,cohort,scheme,model,selected_inner_MAPE,parameters,selected_warning_count
+CFRP68_full,CFRP68,full,GPR_Membrane6_N,3.564634081852509,"{""kernel"": ""rbf"", ""length_scale_initial"": 0.17147358839840116, ""ard"": false, ""noise_initial"": 7.69348005610363e-05}",0
+CFRP68_full,CFRP68,full,KRR_Membrane6_N,3.2235612918778065,"{""alpha"": 4.232655967744152e-05, ""kernel"": ""rbf"", ""gamma_times_p"": 0.029836980126521834}",0
+Main79_full,Main79,full,GPR_Membrane6_N,3.7565630641660817,"{""kernel"": ""matern32"", ""length_scale_initial"": 2.5539307432496403, ""ard"": false, ""noise_initial"": 0.029944217737349847}",0
+Main79_full,Main79,full,KRR_Membrane6_N,3.5984194831134633,"{""alpha"": 4.2792577159393005e-05, ""kernel"": ""rbf"", ""gamma_times_p"": 0.025810374628945296}",0

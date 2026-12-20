@@ -1,0 +1,9 @@
+model,transformation,max_abs_identity_error,median_abs_identity_error
+GPR_Membrane6_N,geometry,0.0,0.0
+GPR_Membrane6_N,joint_moduli,0.7317929511208419,0.13560320018866068
+GPR_Membrane6_N,membrane_area,0.0,0.0
+GPR_Membrane6_N,stress,0.0,0.0
+KRR_Membrane6_N,geometry,0.0,0.0
+KRR_Membrane6_N,joint_moduli,0.8140332697276313,0.08755549920191474
+KRR_Membrane6_N,membrane_area,0.0,0.0
+KRR_Membrane6_N,stress,0.0,0.0

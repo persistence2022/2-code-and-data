@@ -1,0 +1,5 @@
+cohort,records,sources,series,unique_IDs,physical_ID_duplicates,missing_required_cells,positive_required_cells,nonfinite_required_cells,positive_inner_diameters,total_thickness_identity,CFRP,GFRP,BFRP
+Main79,79,6,32,79,0,0,948,0,True,True,68,3,8
+CFRP68,68,6,27,68,0,0,816,0,True,True,68,0,0
+NoMohammed52,52,5,23,52,0,0,624,0,True,True,41,3,8
+HuPeak88,88,7,35,88,0,0,1056,0,True,True,68,12,8

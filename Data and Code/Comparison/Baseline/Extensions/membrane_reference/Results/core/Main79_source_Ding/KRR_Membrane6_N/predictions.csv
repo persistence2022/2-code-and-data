@@ -1,0 +1,13 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4920.506074837752,9.39319864023458,9.39319864023458
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,5039.526539849744,11.890020867001416,11.890020867001416
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5628.700329495546,1.6010889800639916,1.6010889800639916
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5622.295724017427,3.3890350131928537,3.3890350131928537
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,6166.939928392673,4.669347219157938,-4.669347219157938
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5664.303170111236,0.30641349586038036,0.30641349586038036
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5667.729998252656,3.264550294373514,-3.264550294373514
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5701.234459917708,6.028771057891746,-6.028771057891746
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,6184.428276719905,10.070840821289739,-10.070840821289739
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,6175.521391111282,10.343766098848983,-10.343766098848983
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,6659.702654391427,10.089069064514277,-10.089069064514277
+Main79_source_Ding,Main79,source,2,core,KRR_Membrane6_N,Ding:C5ST3-B,Ding,Ding_C5_all_layers_replicates,CFRP,7309.0,6680.735806415177,8.595761302296124,-8.595761302296124

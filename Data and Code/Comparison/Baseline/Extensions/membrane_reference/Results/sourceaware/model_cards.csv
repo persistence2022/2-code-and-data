@@ -1,0 +1,7 @@
+task,cohort,scheme,model,selected_inner_MAPE,parameters,selected_warning_count
+Main79_source_Che,Main79,source,GPR_Membrane6_N,8.647947311451416,"{""kernel"": ""matern32"", ""length_scale_initial"": 4.680500188870562, ""ard"": true, ""noise_initial"": 0.15846785741751163}",3
+Main79_source_Ding,Main79,source,GPR_Membrane6_N,15.407898062564163,"{""kernel"": ""matern32"", ""length_scale_initial"": 1.0657858347760738, ""ard"": true, ""noise_initial"": 0.0004032739593191575}",1
+Main79_source_Lu,Main79,source,GPR_Membrane6_N,20.91831867611945,"{""kernel"": ""matern32"", ""length_scale_initial"": 2.2979630126624104, ""ard"": false, ""noise_initial"": 0.00026017993674763446}",0
+Main79_source_Mohammed2025,Main79,source,GPR_Membrane6_N,15.567172435785409,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.16276427278209146, ""ard"": false, ""noise_initial"": 0.043886755395363145}",0
+Main79_source_Tao,Main79,source,GPR_Membrane6_N,17.46307938994666,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.2530755027566022, ""ard"": false, ""noise_initial"": 0.00034691154359223566}",0
+Main79_source_Wei2014,Main79,source,GPR_Membrane6_N,12.830357375122029,"{""kernel"": ""rbf"", ""length_scale_initial"": 0.293657238311338, ""ard"": false, ""noise_initial"": 0.028797023511555376}",0

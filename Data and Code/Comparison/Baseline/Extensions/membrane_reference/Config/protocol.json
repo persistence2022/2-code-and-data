@@ -1,0 +1,39 @@
+{
+  "title": "From axial capacity to FRP jacket selection in circular concrete-filled steel tubular short columns",
+  "seed": 202610103,
+  "repeats": 20,
+  "inner_folds": 3,
+  "trials": 32,
+  "startup_trials": 8,
+  "test_fraction": 0.2,
+  "workers": 6,
+  "families": [
+    "GPR",
+    "KRR"
+  ],
+  "views": [
+    "Membrane6_N"
+  ],
+  "main_cohort": "Main79 contains 79 measured peak-load records under concentric monotonic full-section compression, grouped into 6 sources and 32 series. The cohort contains the complete observations selected by this loading and material contract.",
+  "control": "CFRP68 is the carbon-FRP subset of Main79.",
+  "core": "Same frozen46 outer tasks and family seeds as representation. GPR/KRR Membrane6 with log(N/Nref), Nref=0.001D^2fc. Compare retrospectively to Membrane6_M and Pi7_N.",
+  "selection": "Fit each specified representation independently using 32 TPE candidates, eight startup proposals and three inner folds with matched seeds.",
+  "pairwise_ablations": [
+    "Membrane6_M versus Membrane6_N, same descriptors and different target offset",
+    "Pi7_N versus Membrane6_N, same dimensional reference with thin-membrane invariance imposed"
+  ],
+  "primary_metric": "Average absolute percentage error within each physical specimen across test appearances, then equally across tested specimens. Report specimen coverage, paired same-split MAPE differences, source-equal MAPE, P90 APE, maximum overprediction, bias and RMSE. Repeated splits describe sensitivity to the partition and retain their statistical dependence.",
+  "decision_H1": "Evaluate analytical rank, invertibility and transformation invariance, then report the prediction change, paired win count, P90 and source-specific outcomes for each defined ablation. The joint descriptive criterion requires aggregate MAPE and P90 to remain unchanged or decrease in both random cohorts and source-equal MAPE to remain unchanged or decrease. The equality tolerance is 1e-8 percentage points.",
+  "decision_H2": "Fixed Pi7 and Membrane6 predictors satisfy the specified geometric and stress scaling identity to relative tolerance 1e-9. Membrane6 and Compact5 satisfy nominal thin-FRP material-area invariance to relative tolerance 1e-9. These identities describe the architecture under its stated transformations.",
+  "decision_H3": "Evaluate observed adjacent-thickness increments using source-held-out fits, MAE in kN and sign concordance. Contrasts with shared specimens remain dependent. Local finite-difference elasticities use steps 1e-3 and 1e-4 at source-held-out descriptor points. Retain negative wrapping sensitivities and step disagreements as calculated model responses.",
+  "uncertainty": "46 GPR Membrane6_N fits with the same proper/cal/test memberships and conformal procedure as representation. 80/90/95% intervals.",
+  "source_aware_extension": "Six GPR Membrane6_N source omissions with leave-source-out inner tuning.",
+  "quality_sensitivity": "No additional quality training in this branch; representation sensitivity retained.",
+  "input_scenarios": "Geometry and material perturbations of +/-5% and +/-10%, together with the specified scaling probes, are deterministic calculations. The perturbation magnitudes are assigned scenario values rather than measured material standard deviations.",
+  "full_refit": "Four full fits, two families times Main79/CFRP68.",
+  "baselines": "Compare the additive reference M, fitted nonnegative C/S/J response and published formulas on matched eligible observations. Each published formula retains its original fibre-family coefficients and concrete-strength definition.",
+  "failure_policy": "Assign nonfinite fits or predictions and failed candidates a penalty of 1e12, and retain the candidate diagnostics. Require at least one valid candidate. Preserve finite extreme predictions and optimization warnings with the fixed seeds, candidate budgets and complete eligible test populations.",
+  "interpretation": "Retrospective representation and response-reference analysis of previously examined observations. The analysis quantifies retained mechanical information, transformation invariance, source-separated capacity errors and measured strengthening increments.",
+  "software": "MATLAB R2024b provides unified orchestration and independent theory and baseline calculations. Python 3.12 supplies GPR/KRR fitting and analysis. Dependency versions are specified in requirements-lock.txt.",
+  "reason": "The response-reference comparison follows the representation analysis and uses the same examined observations and matched outer partitions."
+}

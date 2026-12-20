@@ -1,0 +1,1265 @@
+model,UniqueID,SourceGroup,transformation,factor,prediction_ratio,reference_ratio,relative_identity_error
+GPR_Membrane6_N,Che:CSC A-1,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC B-1,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC C-1,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC D-1,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC E-1,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC A-2,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC B-2,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC C-2,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC D-2,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC E-2,Che,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Che:CSC A-1,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC B-1,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC C-1,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC D-1,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC E-1,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC A-2,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC B-2,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC C-2,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC D-2,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC E-2,Che,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Che:CSC A-1,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC B-1,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC C-1,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC D-1,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC E-1,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC A-2,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC B-2,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC C-2,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC D-2,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC E-2,Che,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Che:CSC A-1,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC B-1,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC C-1,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC D-1,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC E-1,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC A-2,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC B-2,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC C-2,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC D-2,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC E-2,Che,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Che:CSC A-1,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC B-1,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC C-1,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC D-1,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC E-1,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC A-2,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC B-2,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC C-2,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC D-2,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC E-2,Che,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC A-1,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC B-1,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC C-1,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC D-1,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC E-1,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC A-2,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC B-2,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC C-2,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC D-2,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC E-2,Che,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Che:CSC A-1,Che,joint_moduli,0.5,0.9609516573546267,1.0,-0.03904834264537327
+GPR_Membrane6_N,Che:CSC B-1,Che,joint_moduli,0.5,0.9565704903515548,1.0,-0.043429509648445164
+GPR_Membrane6_N,Che:CSC C-1,Che,joint_moduli,0.5,0.9473504078236512,1.0,-0.05264959217634879
+GPR_Membrane6_N,Che:CSC D-1,Che,joint_moduli,0.5,0.9344798518472403,1.0,-0.06552014815275975
+GPR_Membrane6_N,Che:CSC E-1,Che,joint_moduli,0.5,0.918830506986494,1.0,-0.08116949301350596
+GPR_Membrane6_N,Che:CSC A-2,Che,joint_moduli,0.5,0.927864331174503,1.0,-0.07213566882549705
+GPR_Membrane6_N,Che:CSC B-2,Che,joint_moduli,0.5,0.9290058333771885,1.0,-0.07099416662281155
+GPR_Membrane6_N,Che:CSC C-2,Che,joint_moduli,0.5,0.9202588319696101,1.0,-0.07974116803038989
+GPR_Membrane6_N,Che:CSC D-2,Che,joint_moduli,0.5,0.9060971062237192,1.0,-0.0939028937762808
+GPR_Membrane6_N,Che:CSC E-2,Che,joint_moduli,0.5,0.8893164021172205,1.0,-0.11068359788277948
+GPR_Membrane6_N,Che:CSC A-1,Che,joint_moduli,2.0,1.1058633571552214,1.0,0.10586335715522144
+GPR_Membrane6_N,Che:CSC B-1,Che,joint_moduli,2.0,1.1175796138341083,1.0,0.11757961383410831
+GPR_Membrane6_N,Che:CSC C-1,Che,joint_moduli,2.0,1.1197980720241774,1.0,0.11979807202417736
+GPR_Membrane6_N,Che:CSC D-1,Che,joint_moduli,2.0,1.1147784580184037,1.0,0.1147784580184037
+GPR_Membrane6_N,Che:CSC E-1,Che,joint_moduli,2.0,1.1044819204318355,1.0,0.10448192043183546
+GPR_Membrane6_N,Che:CSC A-2,Che,joint_moduli,2.0,1.1425130312208198,1.0,0.14251303122081982
+GPR_Membrane6_N,Che:CSC B-2,Che,joint_moduli,2.0,1.1547577592231892,1.0,0.15475775922318924
+GPR_Membrane6_N,Che:CSC C-2,Che,joint_moduli,2.0,1.148925976368912,1.0,0.14892597636891192
+GPR_Membrane6_N,Che:CSC D-2,Che,joint_moduli,2.0,1.134896225019328,1.0,0.13489622501932796
+GPR_Membrane6_N,Che:CSC E-2,Che,joint_moduli,2.0,1.1150492157638277,1.0,0.11504921576382765
+KRR_Membrane6_N,Che:CSC A-1,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC B-1,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC C-1,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC D-1,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC E-1,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC A-2,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC B-2,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC C-2,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC D-2,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC E-2,Che,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Che:CSC A-1,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC B-1,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC C-1,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC D-1,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC E-1,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC A-2,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC B-2,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC C-2,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC D-2,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC E-2,Che,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Che:CSC A-1,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC B-1,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC C-1,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC D-1,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC E-1,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC A-2,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC B-2,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC C-2,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC D-2,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC E-2,Che,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Che:CSC A-1,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC B-1,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC C-1,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC D-1,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC E-1,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC A-2,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC B-2,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC C-2,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC D-2,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC E-2,Che,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Che:CSC A-1,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC B-1,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC C-1,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC D-1,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC E-1,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC A-2,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC B-2,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC C-2,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC D-2,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC E-2,Che,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC A-1,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC B-1,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC C-1,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC D-1,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC E-1,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC A-2,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC B-2,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC C-2,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC D-2,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC E-2,Che,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Che:CSC A-1,Che,joint_moduli,0.5,0.8782276637498302,1.0,-0.12177233625016981
+KRR_Membrane6_N,Che:CSC B-1,Che,joint_moduli,0.5,0.8737719545714845,1.0,-0.1262280454285155
+KRR_Membrane6_N,Che:CSC C-1,Che,joint_moduli,0.5,0.8700563702966653,1.0,-0.12994362970333473
+KRR_Membrane6_N,Che:CSC D-1,Che,joint_moduli,0.5,0.8673181029253298,1.0,-0.13268189707467015
+KRR_Membrane6_N,Che:CSC E-1,Che,joint_moduli,0.5,0.8666880888544384,1.0,-0.13331191114556162
+KRR_Membrane6_N,Che:CSC A-2,Che,joint_moduli,0.5,0.917872643409962,1.0,-0.082127356590038
+KRR_Membrane6_N,Che:CSC B-2,Che,joint_moduli,0.5,0.9183405142214944,1.0,-0.08165948577850557
+KRR_Membrane6_N,Che:CSC C-2,Che,joint_moduli,0.5,0.919918320974063,1.0,-0.08008167902593699
+KRR_Membrane6_N,Che:CSC D-2,Che,joint_moduli,0.5,0.9209384946388836,1.0,-0.07906150536111645
+KRR_Membrane6_N,Che:CSC E-2,Che,joint_moduli,0.5,0.9205638642571846,1.0,-0.07943613574281538
+KRR_Membrane6_N,Che:CSC A-1,Che,joint_moduli,2.0,1.088133035169162,1.0,0.08813303516916204
+KRR_Membrane6_N,Che:CSC B-1,Che,joint_moduli,2.0,1.0869779632346674,1.0,0.08697796323466744
+KRR_Membrane6_N,Che:CSC C-1,Che,joint_moduli,2.0,1.080246989986507,1.0,0.08024698998650703
+KRR_Membrane6_N,Che:CSC D-1,Che,joint_moduli,2.0,1.0592491335783356,1.0,0.05924913357833561
+KRR_Membrane6_N,Che:CSC E-1,Che,joint_moduli,2.0,1.051518624931585,1.0,0.0515186249315851
+KRR_Membrane6_N,Che:CSC A-2,Che,joint_moduli,2.0,1.0618923509429652,1.0,0.06189235094296519
+KRR_Membrane6_N,Che:CSC B-2,Che,joint_moduli,2.0,1.0655937162391127,1.0,0.0655937162391127
+KRR_Membrane6_N,Che:CSC C-2,Che,joint_moduli,2.0,1.0663183341212228,1.0,0.06631833412122279
+KRR_Membrane6_N,Che:CSC D-2,Che,joint_moduli,2.0,1.0488960779792191,1.0,0.04889607797921913
+KRR_Membrane6_N,Che:CSC E-2,Che,joint_moduli,2.0,1.0487632425082667,1.0,0.04876324250826669
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,joint_moduli,0.5,0.6977448182868144,1.0,-0.30225518171318555
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,joint_moduli,0.5,0.7014999524783456,1.0,-0.2985000475216544
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,joint_moduli,0.5,0.6799537584363055,1.0,-0.32004624156369454
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,joint_moduli,0.5,0.6786408847638427,1.0,-0.32135911523615734
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,joint_moduli,0.5,0.6669037246412522,1.0,-0.33309627535874775
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,joint_moduli,0.5,0.8503463467955288,1.0,-0.14965365320447122
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,joint_moduli,0.5,0.85042329766915,1.0,-0.14957670233084996
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,joint_moduli,0.5,0.8498129536666492,1.0,-0.15018704633335078
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,joint_moduli,0.5,0.8054409895113299,1.0,-0.19455901048867008
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,joint_moduli,0.5,0.8066169899651041,1.0,-0.19338301003489589
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,joint_moduli,0.5,0.7795206226779522,1.0,-0.2204793773220478
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,joint_moduli,0.5,0.7803898883809472,1.0,-0.21961011161905275
+GPR_Membrane6_N,Ding:C3ST1-A,Ding,joint_moduli,2.0,1.4278929724547433,1.0,0.42789297245474334
+GPR_Membrane6_N,Ding:C3ST1-B,Ding,joint_moduli,2.0,1.4314258724734563,1.0,0.4314258724734563
+GPR_Membrane6_N,Ding:C3ST2-A,Ding,joint_moduli,2.0,1.418550516008174,1.0,0.41855051600817395
+GPR_Membrane6_N,Ding:C3ST2-B,Ding,joint_moduli,2.0,1.41715461927528,1.0,0.41715461927527997
+GPR_Membrane6_N,Ding:C3ST3-A,Ding,joint_moduli,2.0,1.4059213068643985,1.0,0.40592130686439853
+GPR_Membrane6_N,Ding:C5ST1-A,Ding,joint_moduli,2.0,1.6195058498080577,1.0,0.6195058498080577
+GPR_Membrane6_N,Ding:C5ST1-B,Ding,joint_moduli,2.0,1.6208119668608243,1.0,0.6208119668608243
+GPR_Membrane6_N,Ding:C5ST1-C,Ding,joint_moduli,2.0,1.6298724914805196,1.0,0.6298724914805196
+GPR_Membrane6_N,Ding:C5ST2-A,Ding,joint_moduli,2.0,1.629903082880513,1.0,0.629903082880513
+GPR_Membrane6_N,Ding:C5ST2-B,Ding,joint_moduli,2.0,1.6247132103568371,1.0,0.6247132103568371
+GPR_Membrane6_N,Ding:C5ST3-A,Ding,joint_moduli,2.0,1.615014606145236,1.0,0.615014606145236
+GPR_Membrane6_N,Ding:C5ST3-B,Ding,joint_moduli,2.0,1.6151751242440138,1.0,0.6151751242440138
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,joint_moduli,0.5,0.858859303450547,1.0,-0.14114069654945305
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,joint_moduli,0.5,0.8638369531714483,1.0,-0.13616304682855174
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,joint_moduli,0.5,0.828707120641333,1.0,-0.171292879358667
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,joint_moduli,0.5,0.828533569256564,1.0,-0.17146643074343604
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,joint_moduli,0.5,0.8436796920502793,1.0,-0.15632030794972074
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,joint_moduli,0.5,1.0316070250958662,1.0,0.031607025095866215
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,joint_moduli,0.5,1.0315504360352097,1.0,0.031550436035209684
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,joint_moduli,0.5,1.0309930026238319,1.0,0.030993002623831867
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,joint_moduli,0.5,0.9482227371325264,1.0,-0.05177726286747364
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,joint_moduli,0.5,0.9493094041662712,1.0,-0.05069059583372881
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,joint_moduli,0.5,0.9341596667180385,1.0,-0.06584033328196148
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,joint_moduli,0.5,0.9342621923223129,1.0,-0.06573780767768711
+KRR_Membrane6_N,Ding:C3ST1-A,Ding,joint_moduli,2.0,1.1614838207740958,1.0,0.16148382077409584
+KRR_Membrane6_N,Ding:C3ST1-B,Ding,joint_moduli,2.0,1.1628877924845988,1.0,0.16288779248459884
+KRR_Membrane6_N,Ding:C3ST2-A,Ding,joint_moduli,2.0,1.1299296212902563,1.0,0.12992962129025631
+KRR_Membrane6_N,Ding:C3ST2-B,Ding,joint_moduli,2.0,1.1295595739625086,1.0,0.1295595739625086
+KRR_Membrane6_N,Ding:C3ST3-A,Ding,joint_moduli,2.0,1.107671881546366,1.0,0.10767188154636598
+KRR_Membrane6_N,Ding:C5ST1-A,Ding,joint_moduli,2.0,1.2279107323126526,1.0,0.22791073231265258
+KRR_Membrane6_N,Ding:C5ST1-B,Ding,joint_moduli,2.0,1.2279001496954918,1.0,0.22790014969549177
+KRR_Membrane6_N,Ding:C5ST1-C,Ding,joint_moduli,2.0,1.2280637895116657,1.0,0.22806378951166573
+KRR_Membrane6_N,Ding:C5ST2-A,Ding,joint_moduli,2.0,1.229187905090576,1.0,0.22918790509057607
+KRR_Membrane6_N,Ding:C5ST2-B,Ding,joint_moduli,2.0,1.229550315706063,1.0,0.229550315706063
+KRR_Membrane6_N,Ding:C5ST3-A,Ding,joint_moduli,2.0,1.2133965144973453,1.0,0.2133965144973453
+KRR_Membrane6_N,Ding:C5ST3-B,Ding,joint_moduli,2.0,1.2132925452596075,1.0,0.2132925452596075
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,joint_moduli,0.5,0.8791184524967672,1.0,-0.12088154750323277
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,joint_moduli,0.5,0.8646646406325632,1.0,-0.1353353593674368
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,joint_moduli,0.5,0.8649228730479851,1.0,-0.1350771269520149
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,joint_moduli,0.5,0.8641289589901154,1.0,-0.13587104100988456
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,joint_moduli,0.5,0.8732349190575499,1.0,-0.1267650809424501
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,joint_moduli,0.5,0.8663129491486661,1.0,-0.13368705085133392
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,joint_moduli,0.5,0.860487328769275,1.0,-0.13951267123072497
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,joint_moduli,0.5,0.8893830335982122,1.0,-0.11061696640178775
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,joint_moduli,0.5,0.8718509913076326,1.0,-0.12814900869236745
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,joint_moduli,0.5,0.8647860526913567,1.0,-0.13521394730864333
+GPR_Membrane6_N,Lu:CF1t4C40,Lu,joint_moduli,2.0,1.1585040641573112,1.0,0.15850406415731122
+GPR_Membrane6_N,Lu:CF2t4C40,Lu,joint_moduli,2.0,1.1510924401600653,1.0,0.1510924401600653
+GPR_Membrane6_N,Lu:CF3t4C40,Lu,joint_moduli,2.0,1.1392577454958306,1.0,0.1392577454958306
+GPR_Membrane6_N,Lu:CF2t3C40,Lu,joint_moduli,2.0,1.1537953026984402,1.0,0.15379530269844022
+GPR_Membrane6_N,Lu:CF2t5C40,Lu,joint_moduli,2.0,1.1419302786365293,1.0,0.1419302786365293
+GPR_Membrane6_N,Lu:CF2t4C50,Lu,joint_moduli,2.0,1.144319879463269,1.0,0.14431987946326896
+GPR_Membrane6_N,Lu:CF2t4C60,Lu,joint_moduli,2.0,1.154775318390121,1.0,0.15477531839012104
+GPR_Membrane6_N,Lu:GF1t4C40,Lu,joint_moduli,2.0,1.1500327388498657,1.0,0.15003273884986568
+GPR_Membrane6_N,Lu:GF2t4C40,Lu,joint_moduli,2.0,1.158606600383479,1.0,0.15860660038347896
+GPR_Membrane6_N,Lu:GF3t4C40,Lu,joint_moduli,2.0,1.1509889401641542,1.0,0.1509889401641542
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,joint_moduli,0.5,0.5573261226573244,1.0,-0.4426738773426756
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,joint_moduli,0.5,0.5218766458059122,1.0,-0.4781233541940878
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,joint_moduli,0.5,0.5033140246168636,1.0,-0.4966859753831364
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,joint_moduli,0.5,0.5063712831668906,1.0,-0.4936287168331094
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,joint_moduli,0.5,0.5298625322630379,1.0,-0.4701374677369621
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,joint_moduli,0.5,0.4726825208546211,1.0,-0.527317479145379
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,joint_moduli,0.5,0.45247144414260004,1.0,-0.5475285558573999
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,joint_moduli,0.5,0.5655336306513498,1.0,-0.43446636934865024
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,joint_moduli,0.5,0.5286056721574947,1.0,-0.47139432784250535
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,joint_moduli,0.5,0.5092264925973096,1.0,-0.49077350740269043
+KRR_Membrane6_N,Lu:CF1t4C40,Lu,joint_moduli,2.0,1.4068315483559464,1.0,0.40683154835594637
+KRR_Membrane6_N,Lu:CF2t4C40,Lu,joint_moduli,2.0,1.482246986049138,1.0,0.48224698604913807
+KRR_Membrane6_N,Lu:CF3t4C40,Lu,joint_moduli,2.0,1.5252432417536668,1.0,0.5252432417536668
+KRR_Membrane6_N,Lu:CF2t3C40,Lu,joint_moduli,2.0,1.5416621346038653,1.0,0.5416621346038653
+KRR_Membrane6_N,Lu:CF2t5C40,Lu,joint_moduli,2.0,1.4532915374192892,1.0,0.4532915374192892
+KRR_Membrane6_N,Lu:CF2t4C50,Lu,joint_moduli,2.0,1.6980412251721224,1.0,0.6980412251721224
+KRR_Membrane6_N,Lu:CF2t4C60,Lu,joint_moduli,2.0,1.8140332697276313,1.0,0.8140332697276313
+KRR_Membrane6_N,Lu:GF1t4C40,Lu,joint_moduli,2.0,1.4123812780153948,1.0,0.4123812780153948
+KRR_Membrane6_N,Lu:GF2t4C40,Lu,joint_moduli,2.0,1.4908482180301321,1.0,0.4908482180301321
+KRR_Membrane6_N,Lu:GF3t4C40,Lu,joint_moduli,2.0,1.5357808720106787,1.0,0.5357808720106787
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,joint_moduli,0.5,0.9984999804148392,1.0,-0.0015000195851607723
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,joint_moduli,0.5,0.9986469916619142,1.0,-0.001353008338085826
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,joint_moduli,0.5,0.9987732972444375,1.0,-0.0012267027555624699
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,joint_moduli,0.5,0.998596031666366,1.0,-0.001403968333633987
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,joint_moduli,0.5,0.9987425795634908,1.0,-0.0012574204365092267
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,joint_moduli,0.5,0.9988657457676032,1.0,-0.0011342542323967697
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,joint_moduli,0.5,0.9986819931744813,1.0,-0.0013180068255187471
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,joint_moduli,0.5,0.998828349606693,1.0,-0.0011716503933070221
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,joint_moduli,0.5,0.9989485665800084,1.0,-0.0010514334199915876
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,joint_moduli,0.5,0.9987434083795812,1.0,-0.001256591620418801
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,joint_moduli,0.5,0.9987297913188206,1.0,-0.001270208681179441
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,joint_moduli,0.5,0.9987825182856244,1.0,-0.0012174817143756345
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,joint_moduli,0.5,0.9987213941295336,1.0,-0.0012786058704663539
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,joint_moduli,0.5,0.9987260581704289,1.0,-0.0012739418295710792
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,joint_moduli,0.5,0.9987880826260439,1.0,-0.0012119173739560951
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,joint_moduli,0.5,0.9987193714190108,1.0,-0.001280628580989207
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,joint_moduli,0.5,0.9987393264801302,1.0,-0.0012606735198698038
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,joint_moduli,0.5,0.9988083965475717,1.0,-0.0011916034524283026
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,joint_moduli,0.5,0.9993747666138064,1.0,-0.0006252333861935799
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,joint_moduli,0.5,0.9992066442678212,1.0,-0.0007933557321787577
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,joint_moduli,0.5,0.9991677251581257,1.0,-0.0008322748418743142
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,joint_moduli,0.5,0.9992565666912376,1.0,-0.0007434333087623646
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,joint_moduli,0.5,0.9991139903926153,1.0,-0.000886009607384719
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,joint_moduli,0.5,0.999090790062865,1.0,-0.0009092099371349471
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,joint_moduli,0.5,0.9991775093761177,1.0,-0.0008224906238822882
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,joint_moduli,0.5,0.9990567585868614,1.0,-0.000943241413138618
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,joint_moduli,0.5,0.9990462073828874,1.0,-0.0009537926171125921
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,joint_moduli,2.0,1.0009829678425266,1.0,0.0009829678425266053
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,joint_moduli,2.0,1.0007285218666937,1.0,0.0007285218666936988
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,joint_moduli,2.0,1.0005911381276904,1.0,0.0005911381276904049
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,joint_moduli,2.0,1.0007938736729147,1.0,0.0007938736729147244
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,joint_moduli,2.0,1.0005670706864576,1.0,0.0005670706864575603
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,joint_moduli,2.0,1.0004476429231015,1.0,0.00044764292310151
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,joint_moduli,2.0,1.0006464107965534,1.0,0.000646410796553365
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,joint_moduli,2.0,1.0004417799667462,1.0,0.0004417799667462141
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,joint_moduli,2.0,1.0003367055988985,1.0,0.0003367055988985346
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,joint_moduli,2.0,1.0014047693492982,1.0,0.0014047693492982294
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,joint_moduli,2.0,1.0011568290293273,1.0,0.0011568290293273442
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,joint_moduli,2.0,1.0009986557670514,1.0,0.0009986557670513818
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,joint_moduli,2.0,1.0012360811494023,1.0,0.0012360811494023238
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,joint_moduli,2.0,1.001003556985283,1.0,0.001003556985283094
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,joint_moduli,2.0,1.0008572370319184,1.0,0.000857237031918423
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,joint_moduli,2.0,1.001098124406432,1.0,0.0010981244064320883
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,joint_moduli,2.0,1.000878197206204,1.0,0.0008781972062039678
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,joint_moduli,2.0,1.000741778975011,1.0,0.0007417789750110426
+GPR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,joint_moduli,2.0,1.0015103873305695,1.0,0.0015103873305695181
+GPR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,joint_moduli,2.0,1.0013562163536196,1.0,0.0013562163536195992
+GPR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,joint_moduli,2.0,1.0012275216974884,1.0,0.0012275216974884096
+GPR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,joint_moduli,2.0,1.0014160633934799,1.0,0.0014160633934798827
+GPR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,joint_moduli,2.0,1.0012610442031578,1.0,0.0012610442031577573
+GPR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,joint_moduli,2.0,1.0011342928616138,1.0,0.001134292861613817
+GPR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,joint_moduli,2.0,1.0013303702310183,1.0,0.0013303702310183407
+GPR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,joint_moduli,2.0,1.0011746486122257,1.0,0.001174648612225715
+GPR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,joint_moduli,2.0,1.0010500266592015,1.0,0.0010500266592015084
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,joint_moduli,0.5,0.9790958780742617,1.0,-0.020904121925738317
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,joint_moduli,0.5,0.9791843861486849,1.0,-0.02081561385131514
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,joint_moduli,0.5,0.97976024884045,1.0,-0.020239751159550012
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,joint_moduli,0.5,0.97955598438081,1.0,-0.02044401561918996
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,joint_moduli,0.5,0.9797026070164059,1.0,-0.02029739298359412
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,joint_moduli,0.5,0.9802990920519868,1.0,-0.019700907948013158
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,joint_moduli,0.5,0.9800048527650393,1.0,-0.019995147234960653
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,joint_moduli,0.5,0.9802115593023776,1.0,-0.019788440697622423
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,joint_moduli,0.5,0.9808291835381443,1.0,-0.0191708164618557
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,joint_moduli,0.5,0.9832292438146649,1.0,-0.01677075618533508
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,joint_moduli,0.5,0.9816641455658061,1.0,-0.018335854434193943
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,joint_moduli,0.5,0.9813484925497516,1.0,-0.01865150745024835
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,joint_moduli,0.5,0.9823706743811672,1.0,-0.017629325618832792
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,joint_moduli,0.5,0.9809969997086654,1.0,-0.019003000291334615
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,joint_moduli,0.5,0.9807918066765178,1.0,-0.019208193323482226
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,joint_moduli,0.5,0.9818333854615582,1.0,-0.018166614538441817
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,joint_moduli,0.5,0.9806264334626552,1.0,-0.01937356653734479
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,joint_moduli,0.5,0.980513838725251,1.0,-0.019486161274749003
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,joint_moduli,0.5,0.9900895069708547,1.0,-0.009910493029145262
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,joint_moduli,0.5,0.9872876111429153,1.0,-0.0127123888570847
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,joint_moduli,0.5,0.9861946846664272,1.0,-0.013805315333572765
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,joint_moduli,0.5,0.9882752014362781,1.0,-0.011724798563721883
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,joint_moduli,0.5,0.9857262314519646,1.0,-0.014273768548035415
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,joint_moduli,0.5,0.9847912631831295,1.0,-0.015208736816870516
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,joint_moduli,0.5,0.9870002573375469,1.0,-0.012999742662453073
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,joint_moduli,0.5,0.9846663932688269,1.0,-0.015333606731173122
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,joint_moduli,0.5,0.9838619662901926,1.0,-0.016138033709807376
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C20,Mohammed2025,joint_moduli,2.0,1.0178338468252692,1.0,0.01783384682526923
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C20,Mohammed2025,joint_moduli,2.0,1.0153624751733092,1.0,0.015362475173309242
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C20,Mohammed2025,joint_moduli,2.0,1.0137814890064603,1.0,0.013781489006460257
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C20,Mohammed2025,joint_moduli,2.0,1.0153894954273286,1.0,0.015389495427328592
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C20,Mohammed2025,joint_moduli,2.0,1.013156697394537,1.0,0.013156697394536954
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C20,Mohammed2025,joint_moduli,2.0,1.0117360893669916,1.0,0.011736089366991553
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C20,Mohammed2025,joint_moduli,2.0,1.0135133297792367,1.0,0.013513329779236694
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C20,Mohammed2025,joint_moduli,2.0,1.011458450257261,1.0,0.011458450257261
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C20,Mohammed2025,joint_moduli,2.0,1.0101595259355984,1.0,0.010159525935598435
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C30,Mohammed2025,joint_moduli,2.0,1.0204823360880941,1.0,0.020482336088094133
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C30,Mohammed2025,joint_moduli,2.0,1.0190707005160085,1.0,0.019070700516008454
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C30,Mohammed2025,joint_moduli,2.0,1.017886422274531,1.0,0.017886422274530966
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C30,Mohammed2025,joint_moduli,2.0,1.0189179223405926,1.0,0.01891792234059264
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C30,Mohammed2025,joint_moduli,2.0,1.0175953008454102,1.0,0.017595300845410167
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C30,Mohammed2025,joint_moduli,2.0,1.0164822207826032,1.0,0.016482220782603196
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C30,Mohammed2025,joint_moduli,2.0,1.0176632548118723,1.0,0.017663254811872253
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C30,Mohammed2025,joint_moduli,2.0,1.0163984912732427,1.0,0.016398491273242666
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C30,Mohammed2025,joint_moduli,2.0,1.0153369878828185,1.0,0.015336987882818454
+KRR_Membrane6_N,Mohammed2025:CF1t1.8C40,Mohammed2025,joint_moduli,2.0,1.0193870041204012,1.0,0.019387004120401174
+KRR_Membrane6_N,Mohammed2025:CF2t1.8C40,Mohammed2025,joint_moduli,2.0,1.0194020904590047,1.0,0.01940209045900465
+KRR_Membrane6_N,Mohammed2025:CF3t1.8C40,Mohammed2025,joint_moduli,2.0,1.0189085202966526,1.0,0.018908520296652576
+KRR_Membrane6_N,Mohammed2025:CF1t2.8C40,Mohammed2025,joint_moduli,2.0,1.0189395533467076,1.0,0.018939553346707605
+KRR_Membrane6_N,Mohammed2025:CF2t2.8C40,Mohammed2025,joint_moduli,2.0,1.018909651269433,1.0,0.018909651269432892
+KRR_Membrane6_N,Mohammed2025:CF3t2.8C40,Mohammed2025,joint_moduli,2.0,1.0183998768471005,1.0,0.018399876847100538
+KRR_Membrane6_N,Mohammed2025:CF1t3.8C40,Mohammed2025,joint_moduli,2.0,1.0185046416657444,1.0,0.018504641665744392
+KRR_Membrane6_N,Mohammed2025:CF2t3.8C40,Mohammed2025,joint_moduli,2.0,1.0184238890817254,1.0,0.01842388908172543
+KRR_Membrane6_N,Mohammed2025:CF3t3.8C40,Mohammed2025,joint_moduli,2.0,1.0178959129388017,1.0,0.01789591293880166
+GPR_Membrane6_N,Tao:C1-1,Tao,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Tao:C2-1,Tao,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Tao:C1-2,Tao,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Tao:C2-2,Tao,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Tao:C1-1,Tao,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Tao:C2-1,Tao,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Tao:C1-2,Tao,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Tao:C2-2,Tao,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Tao:C1-1,Tao,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Tao:C2-1,Tao,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Tao:C1-2,Tao,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Tao:C2-2,Tao,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Tao:C1-1,Tao,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Tao:C2-1,Tao,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Tao:C1-2,Tao,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Tao:C2-2,Tao,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Tao:C1-1,Tao,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C2-1,Tao,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C1-2,Tao,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C2-2,Tao,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C1-1,Tao,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C2-1,Tao,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C1-2,Tao,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C2-2,Tao,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Tao:C1-1,Tao,joint_moduli,0.5,0.7557249343388189,1.0,-0.24427506566118107
+GPR_Membrane6_N,Tao:C2-1,Tao,joint_moduli,0.5,0.7762087579055361,1.0,-0.22379124209446388
+GPR_Membrane6_N,Tao:C1-2,Tao,joint_moduli,0.5,0.7299571254436651,1.0,-0.2700428745563349
+GPR_Membrane6_N,Tao:C2-2,Tao,joint_moduli,0.5,0.7391968510016862,1.0,-0.2608031489983138
+GPR_Membrane6_N,Tao:C1-1,Tao,joint_moduli,2.0,1.5103925860332157,1.0,0.5103925860332157
+GPR_Membrane6_N,Tao:C2-1,Tao,joint_moduli,2.0,1.3801279274658704,1.0,0.38012792746587043
+GPR_Membrane6_N,Tao:C1-2,Tao,joint_moduli,2.0,1.5518165151146643,1.0,0.5518165151146643
+GPR_Membrane6_N,Tao:C2-2,Tao,joint_moduli,2.0,1.4106168940585435,1.0,0.4106168940585435
+KRR_Membrane6_N,Tao:C1-1,Tao,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Tao:C2-1,Tao,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Tao:C1-2,Tao,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Tao:C2-2,Tao,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Tao:C1-1,Tao,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Tao:C2-1,Tao,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Tao:C1-2,Tao,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Tao:C2-2,Tao,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Tao:C1-1,Tao,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Tao:C2-1,Tao,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Tao:C1-2,Tao,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Tao:C2-2,Tao,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Tao:C1-1,Tao,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Tao:C2-1,Tao,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Tao:C1-2,Tao,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Tao:C2-2,Tao,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Tao:C1-1,Tao,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C2-1,Tao,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C1-2,Tao,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C2-2,Tao,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C1-1,Tao,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C2-1,Tao,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C1-2,Tao,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C2-2,Tao,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Tao:C1-1,Tao,joint_moduli,0.5,0.6983857923062671,1.0,-0.3016142076937329
+KRR_Membrane6_N,Tao:C2-1,Tao,joint_moduli,0.5,0.7687336154542167,1.0,-0.2312663845457833
+KRR_Membrane6_N,Tao:C1-2,Tao,joint_moduli,0.5,0.6374522211533963,1.0,-0.3625477788466037
+KRR_Membrane6_N,Tao:C2-2,Tao,joint_moduli,0.5,0.695561107618645,1.0,-0.304438892381355
+KRR_Membrane6_N,Tao:C1-1,Tao,joint_moduli,2.0,1.5564866962866606,1.0,0.5564866962866606
+KRR_Membrane6_N,Tao:C2-1,Tao,joint_moduli,2.0,1.4486062561817925,1.0,0.4486062561817925
+KRR_Membrane6_N,Tao:C1-2,Tao,joint_moduli,2.0,1.6800278300316969,1.0,0.6800278300316969
+KRR_Membrane6_N,Tao:C2-2,Tao,joint_moduli,2.0,1.580735627432829,1.0,0.580735627432829
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,joint_moduli,0.5,0.6074042798123895,1.0,-0.39259572018761046
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,joint_moduli,0.5,0.5791425565511912,1.0,-0.4208574434488088
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,joint_moduli,0.5,0.6115628066884988,1.0,-0.38843719331150117
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,joint_moduli,0.5,0.5923194536671338,1.0,-0.4076805463328662
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,joint_moduli,0.5,0.6069217309211153,1.0,-0.39307826907888466
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,joint_moduli,0.5,0.5933043134317099,1.0,-0.40669568656829014
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,joint_moduli,0.5,0.6067348387775366,1.0,-0.39326516122246336
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,joint_moduli,0.5,0.5965232468013576,1.0,-0.4034767531986424
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,joint_moduli,0.5,0.6381109369703608,1.0,-0.3618890630296392
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,joint_moduli,0.5,0.6130921836604311,1.0,-0.38690781633956894
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,joint_moduli,0.5,0.634012275907637,1.0,-0.365987724092363
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,joint_moduli,0.5,0.6158106155192369,1.0,-0.3841893844807631
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,joint_moduli,0.5,0.6270675873650441,1.0,-0.3729324126349559
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,joint_moduli,0.5,0.6101364438332305,1.0,-0.3898635561667695
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,joint_moduli,0.5,0.624439211329447,1.0,-0.375560788670553
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,joint_moduli,0.5,0.6092564912797382,1.0,-0.39074350872026176
+GPR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,joint_moduli,2.0,1.7208561432151315,1.0,0.7208561432151315
+GPR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,joint_moduli,2.0,1.7317929511208419,1.0,0.7317929511208419
+GPR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,joint_moduli,2.0,1.6802116086715135,1.0,0.6802116086715135
+GPR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,joint_moduli,2.0,1.7007880607183343,1.0,0.7007880607183343
+GPR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,joint_moduli,2.0,1.6313777077769949,1.0,0.6313777077769949
+GPR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,joint_moduli,2.0,1.6447240748330674,1.0,0.6447240748330674
+GPR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,joint_moduli,2.0,1.5983648879941446,1.0,0.5983648879941446
+GPR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,joint_moduli,2.0,1.6066914940080774,1.0,0.6066914940080774
+GPR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,joint_moduli,2.0,1.672334798955475,1.0,0.6723347989554751
+GPR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,joint_moduli,2.0,1.727731824219185,1.0,0.727731824219185
+GPR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,joint_moduli,2.0,1.6357256344895945,1.0,0.6357256344895945
+GPR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,joint_moduli,2.0,1.6830782863443015,1.0,0.6830782863443015
+GPR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,joint_moduli,2.0,1.6070623279479535,1.0,0.6070623279479535
+GPR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,joint_moduli,2.0,1.6353065533146118,1.0,0.6353065533146118
+GPR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,joint_moduli,2.0,1.5850351604685382,1.0,0.5850351604685382
+GPR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,joint_moduli,2.0,1.6028881291006838,1.0,0.6028881291006838
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,geometry,0.5,0.25,0.25,0.0
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,geometry,2.0,4.0,4.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,stress,0.5,0.5,0.5,0.0
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,stress,2.0,2.0,2.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,membrane_area,0.5,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,membrane_area,2.0,1.0,1.0,0.0
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,joint_moduli,0.5,0.8250199491424759,1.0,-0.1749800508575241
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,joint_moduli,0.5,0.8332331701866663,1.0,-0.16676682981333368
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,joint_moduli,0.5,0.846699654670602,1.0,-0.15330034532939796
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,joint_moduli,0.5,0.8299909118975805,1.0,-0.17000908810241955
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,joint_moduli,0.5,0.844072227586738,1.0,-0.15592777241326194
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,joint_moduli,0.5,0.8329884380429283,1.0,-0.16701156195707167
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,joint_moduli,0.5,0.8466679459796844,1.0,-0.15333205402031558
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,joint_moduli,0.5,0.8357501483736807,1.0,-0.16424985162631933
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,joint_moduli,0.5,0.933021433462302,1.0,-0.06697856653769796
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,joint_moduli,0.5,0.8821890911316338,1.0,-0.1178109088683662
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,joint_moduli,0.5,0.9353160675818326,1.0,-0.06468393241816739
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,joint_moduli,0.5,0.9049876862146393,1.0,-0.09501231378536068
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,joint_moduli,0.5,0.9305633391123814,1.0,-0.06943666088761857
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,joint_moduli,0.5,0.9008100142776778,1.0,-0.09918998572232218
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,joint_moduli,0.5,0.9317771426947686,1.0,-0.06822285730523137
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,joint_moduli,0.5,0.9025160776768838,1.0,-0.0974839223231162
+KRR_Membrane6_N,Wei2014:C-C1-3.0,Wei2014,joint_moduli,2.0,1.2345754644379585,1.0,0.23457546443795851
+KRR_Membrane6_N,Wei2014:C-C2-3.0,Wei2014,joint_moduli,2.0,1.2072152265699492,1.0,0.20721522656994917
+KRR_Membrane6_N,Wei2014:C-C1-4.5,Wei2014,joint_moduli,2.0,1.2247614323480338,1.0,0.2247614323480338
+KRR_Membrane6_N,Wei2014:C-C2-4.5,Wei2014,joint_moduli,2.0,1.2032861433440227,1.0,0.20328614334402273
+KRR_Membrane6_N,Wei2014:C-C1-6.0,Wei2014,joint_moduli,2.0,1.2035547277731353,1.0,0.20355472777313532
+KRR_Membrane6_N,Wei2014:C-C2-6.0,Wei2014,joint_moduli,2.0,1.1847798675091856,1.0,0.18477986750918562
+KRR_Membrane6_N,Wei2014:C-C1-7.5,Wei2014,joint_moduli,2.0,1.1995223445937837,1.0,0.1995223445937837
+KRR_Membrane6_N,Wei2014:C-C2-7.5,Wei2014,joint_moduli,2.0,1.1811467129714117,1.0,0.18114671297141172
+KRR_Membrane6_N,Wei2014:C-B1-3.0,Wei2014,joint_moduli,2.0,1.1845131077199733,1.0,0.1845131077199733
+KRR_Membrane6_N,Wei2014:C-B2-3.0,Wei2014,joint_moduli,2.0,1.278360524800957,1.0,0.2783605248009571
+KRR_Membrane6_N,Wei2014:C-B1-4.5,Wei2014,joint_moduli,2.0,1.139653056020302,1.0,0.13965305602030198
+KRR_Membrane6_N,Wei2014:C-B2-4.5,Wei2014,joint_moduli,2.0,1.2645813478300734,1.0,0.26458134783007337
+KRR_Membrane6_N,Wei2014:C-B1-6.0,Wei2014,joint_moduli,2.0,1.128774426139245,1.0,0.12877442613924495
+KRR_Membrane6_N,Wei2014:C-B2-6.0,Wei2014,joint_moduli,2.0,1.2453958537339116,1.0,0.2453958537339116
+KRR_Membrane6_N,Wei2014:C-B1-7.5,Wei2014,joint_moduli,2.0,1.1263004893234216,1.0,0.12630048932342164
+KRR_Membrane6_N,Wei2014:C-B2-7.5,Wei2014,joint_moduli,2.0,1.2404552029262956,1.0,0.24045520292629563

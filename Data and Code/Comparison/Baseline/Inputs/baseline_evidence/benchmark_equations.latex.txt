@@ -1,0 +1,14 @@
+% Lengths are expressed in mm, stresses in MPa and capacities in kN.
+% Fixed reference scales D_0, f_0 and N_0 represent one millimetre, one megapascal and one kilonewton, respectively.
+A_c=\frac{\pi(D-2t_s)^2}{4},\quad A_s=\frac{\pi[D^2-(D-2t_s)^2]}{4},\quad A_f=\frac{\pi[(D+2T_f)^2-D^2]}{4},\quad A_{sc}=A_c+A_s.
+N_H=10^{-3}\{A_s f_y+A_c[\gamma_c f_c+2.86 f_{rp}]\}.
+\gamma_c=\min\{1,\max[0.85,1.85(D_c/D_0)^{-0.135}]\}.
+f_{rp}=C\sqrt{f_y F}\left(\frac{D}{\sqrt{t_sT_f}}\right)^{-p},\quad (C,p)=\begin{cases}(2.1253,0.929)&\mathrm{CFRP},\\(1.2022,0.850)&\mathrm{GFRP}.\end{cases}
+N_T=10^{-3}\left[f'_c A_{sc}+1.02 A_s f_y\frac{A_{sc}}{A_c}+1.15 A_f F\right].
+N_D=10^{-3}\left[A_c f_c+1.7 A_s f_y+1.7 A_f F\right],\qquad f_c/f_0=0.4(f_{cu}/f_0)^{7/6}.
+N_B-N_D\big|_{\mathrm{same\ areas}}=10^{-3}(\sqrt{2.92}-1.7)A_s f_y.
+N_B-N_D=10^{-3}\left[(A_c^B-A_c)f_c+(\sqrt{2.92}A_s^B-1.7A_s)f_y+1.7(A_f^B-A_f)F\right].
+% If the same pi is used: A_s^B=A_s-pi*t_s^2, A_f^B=A_f-pi*T_f*(2*t_s+T_f).
+N_B-N_D=10^{-3}\left[(\sqrt{2.92}-1.7)A_s f_y-\sqrt{2.92}\pi t_s^2f_y-1.7\pi T_f(2t_s+T_f)F\right]\quad(\pi_B=\pi).
+% Literal Eq37 composition sensitivity, not the principal Hassanein implementation.
+N_{H,\mathrm{literal}}=10^{-3}\left\{A_s f_y+A_c\left[\gamma_c^2 f_c+(\gamma_c+1)2.86 f_{rp}\right]\right\}.

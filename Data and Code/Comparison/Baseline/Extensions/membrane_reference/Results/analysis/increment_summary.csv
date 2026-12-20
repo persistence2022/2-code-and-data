@@ -1,0 +1,3 @@
+model,n_pairs,gain_MAE_kN,gain_bias_kN,positive_predictions,sign_agreement
+GPR_Membrane6_N,37,86.81980103589184,-55.404562553120805,37,1.0
+KRR_Membrane6_N,37,94.26134860606717,-56.37496497586835,37,1.0
