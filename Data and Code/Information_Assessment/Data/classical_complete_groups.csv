@@ -1,0 +1,97 @@
+formula,group,source,eligible,specimens,levels,ids
+Ding2018,control_1,Che,True,2,2,Che:CSC A-1|Che:CSC A-2
+Ding2018,control_2,Che,True,2,2,Che:CSC B-1|Che:CSC B-2
+Ding2018,control_3,Che,True,2,2,Che:CSC C-1|Che:CSC C-2
+Ding2018,control_4,Che,True,2,2,Che:CSC D-1|Che:CSC D-2
+Ding2018,control_5,Che,True,2,2,Che:CSC E-1|Che:CSC E-2
+Ding2018,control_7,DengLi,True,8,2,LiHui2013:C2-1|LiHui2013:C2-2|LiHui2013:C2-3|LiHui2013:C2-4|LiHui2013:C3-1|LiHui2013:C3-2|LiHui2013:C3-3|LiHui2013:C3-4
+Ding2018,control_20,Hu,False,3,3,Hu2011:F2-202|Hu2011:F3-202|Hu2011:F4-202
+Ding2018,control_21,Hu,False,3,3,Hu2011:F2-135|Hu2011:F3-135|Hu2011:F4-135
+Ding2018,control_22,Hu,False,3,3,Hu2011:F1-102|Hu2011:F2-102|Hu2011:F3-102
+Ding2018,control_24,Lu,True,3,3,Lu:CF1t4C40|Lu:CF2t4C40|Lu:CF3t4C40
+Ding2018,control_28,Lu,False,3,3,Lu:GF1t4C40|Lu:GF2t4C40|Lu:GF3t4C40
+Ding2018,control_29,Mohammed2025,False,3,3,Mohammed2025:CF1t3.8C20|Mohammed2025:CF2t3.8C20|Mohammed2025:CF3t3.8C20
+Ding2018,control_30,Mohammed2025,False,3,3,Mohammed2025:CF1t3.8C30|Mohammed2025:CF2t3.8C30|Mohammed2025:CF3t3.8C30
+Ding2018,control_31,Mohammed2025,False,3,3,Mohammed2025:CF1t3.8C40|Mohammed2025:CF2t3.8C40|Mohammed2025:CF3t3.8C40
+Ding2018,control_32,Mohammed2025,False,3,3,Mohammed2025:CF1t2.8C20|Mohammed2025:CF2t2.8C20|Mohammed2025:CF3t2.8C20
+Ding2018,control_33,Mohammed2025,False,3,3,Mohammed2025:CF1t2.8C30|Mohammed2025:CF2t2.8C30|Mohammed2025:CF3t2.8C30
+Ding2018,control_34,Mohammed2025,False,3,3,Mohammed2025:CF1t2.8C40|Mohammed2025:CF2t2.8C40|Mohammed2025:CF3t2.8C40
+Ding2018,control_35,Mohammed2025,False,3,3,Mohammed2025:CF1t1.8C20|Mohammed2025:CF2t1.8C20|Mohammed2025:CF3t1.8C20
+Ding2018,control_36,Mohammed2025,False,3,3,Mohammed2025:CF1t1.8C30|Mohammed2025:CF2t1.8C30|Mohammed2025:CF3t1.8C30
+Ding2018,control_37,Mohammed2025,False,3,3,Mohammed2025:CF1t1.8C40|Mohammed2025:CF2t1.8C40|Mohammed2025:CF3t1.8C40
+Ding2018,control_38,Ostrowski2020,True,9,3,Ostrowski2020:CFCT1-1|Ostrowski2020:CFCT1-2|Ostrowski2020:CFCT1-3|Ostrowski2020:CFCT2-1|Ostrowski2020:CFCT2-2|Ostrowski2020:CFCT2-3|Ostrowski2020:CFCT3-1|Ostrowski2020:CFCT3-2|Ostrowski2020:CFCT3-3
+Ding2018,control_39,Tao,True,2,2,Tao:C1-1|Tao:C1-2
+Ding2018,control_40,Tao,True,2,2,Tao:C2-1|Tao:C2-2
+Ding2018,control_41,Wei2014,False,2,2,Wei2014:C-B1-3.0|Wei2014:C-B2-3.0
+Ding2018,control_42,Wei2014,False,2,2,Wei2014:C-B1-4.5|Wei2014:C-B2-4.5
+Ding2018,control_43,Wei2014,False,2,2,Wei2014:C-B1-6.0|Wei2014:C-B2-6.0
+Ding2018,control_44,Wei2014,False,2,2,Wei2014:C-B1-7.5|Wei2014:C-B2-7.5
+Ding2018,control_45,Wei2014,False,2,2,Wei2014:C-C1-3.0|Wei2014:C-C2-3.0
+Ding2018,control_46,Wei2014,False,2,2,Wei2014:C-C1-4.5|Wei2014:C-C2-4.5
+Ding2018,control_47,Wei2014,False,2,2,Wei2014:C-C1-6.0|Wei2014:C-C2-6.0
+Ding2018,control_48,Wei2014,False,2,2,Wei2014:C-C1-7.5|Wei2014:C-C2-7.5
+Ding2018,control_49,Xiong,True,3,3,Xiong:CS20-F1-0%|Xiong:CS20-F2-0%|Xiong:CS20-F3-0%
+Hassanein2023,control_1,Che,True,2,2,Che:CSC A-1|Che:CSC A-2
+Hassanein2023,control_2,Che,True,2,2,Che:CSC B-1|Che:CSC B-2
+Hassanein2023,control_3,Che,True,2,2,Che:CSC C-1|Che:CSC C-2
+Hassanein2023,control_4,Che,True,2,2,Che:CSC D-1|Che:CSC D-2
+Hassanein2023,control_5,Che,True,2,2,Che:CSC E-1|Che:CSC E-2
+Hassanein2023,control_7,DengLi,True,8,2,LiHui2013:C2-1|LiHui2013:C2-2|LiHui2013:C2-3|LiHui2013:C2-4|LiHui2013:C3-1|LiHui2013:C3-2|LiHui2013:C3-3|LiHui2013:C3-4
+Hassanein2023,control_20,Hu,True,3,3,Hu2011:F2-202|Hu2011:F3-202|Hu2011:F4-202
+Hassanein2023,control_21,Hu,True,3,3,Hu2011:F2-135|Hu2011:F3-135|Hu2011:F4-135
+Hassanein2023,control_22,Hu,True,3,3,Hu2011:F1-102|Hu2011:F2-102|Hu2011:F3-102
+Hassanein2023,control_24,Lu,True,3,3,Lu:CF1t4C40|Lu:CF2t4C40|Lu:CF3t4C40
+Hassanein2023,control_28,Lu,True,3,3,Lu:GF1t4C40|Lu:GF2t4C40|Lu:GF3t4C40
+Hassanein2023,control_29,Mohammed2025,True,3,3,Mohammed2025:CF1t3.8C20|Mohammed2025:CF2t3.8C20|Mohammed2025:CF3t3.8C20
+Hassanein2023,control_30,Mohammed2025,True,3,3,Mohammed2025:CF1t3.8C30|Mohammed2025:CF2t3.8C30|Mohammed2025:CF3t3.8C30
+Hassanein2023,control_31,Mohammed2025,True,3,3,Mohammed2025:CF1t3.8C40|Mohammed2025:CF2t3.8C40|Mohammed2025:CF3t3.8C40
+Hassanein2023,control_32,Mohammed2025,True,3,3,Mohammed2025:CF1t2.8C20|Mohammed2025:CF2t2.8C20|Mohammed2025:CF3t2.8C20
+Hassanein2023,control_33,Mohammed2025,True,3,3,Mohammed2025:CF1t2.8C30|Mohammed2025:CF2t2.8C30|Mohammed2025:CF3t2.8C30
+Hassanein2023,control_34,Mohammed2025,True,3,3,Mohammed2025:CF1t2.8C40|Mohammed2025:CF2t2.8C40|Mohammed2025:CF3t2.8C40
+Hassanein2023,control_35,Mohammed2025,True,3,3,Mohammed2025:CF1t1.8C20|Mohammed2025:CF2t1.8C20|Mohammed2025:CF3t1.8C20
+Hassanein2023,control_36,Mohammed2025,True,3,3,Mohammed2025:CF1t1.8C30|Mohammed2025:CF2t1.8C30|Mohammed2025:CF3t1.8C30
+Hassanein2023,control_37,Mohammed2025,True,3,3,Mohammed2025:CF1t1.8C40|Mohammed2025:CF2t1.8C40|Mohammed2025:CF3t1.8C40
+Hassanein2023,control_38,Ostrowski2020,True,9,3,Ostrowski2020:CFCT1-1|Ostrowski2020:CFCT1-2|Ostrowski2020:CFCT1-3|Ostrowski2020:CFCT2-1|Ostrowski2020:CFCT2-2|Ostrowski2020:CFCT2-3|Ostrowski2020:CFCT3-1|Ostrowski2020:CFCT3-2|Ostrowski2020:CFCT3-3
+Hassanein2023,control_39,Tao,True,2,2,Tao:C1-1|Tao:C1-2
+Hassanein2023,control_40,Tao,True,2,2,Tao:C2-1|Tao:C2-2
+Hassanein2023,control_41,Wei2014,False,2,2,Wei2014:C-B1-3.0|Wei2014:C-B2-3.0
+Hassanein2023,control_42,Wei2014,False,2,2,Wei2014:C-B1-4.5|Wei2014:C-B2-4.5
+Hassanein2023,control_43,Wei2014,False,2,2,Wei2014:C-B1-6.0|Wei2014:C-B2-6.0
+Hassanein2023,control_44,Wei2014,False,2,2,Wei2014:C-B1-7.5|Wei2014:C-B2-7.5
+Hassanein2023,control_45,Wei2014,True,2,2,Wei2014:C-C1-3.0|Wei2014:C-C2-3.0
+Hassanein2023,control_46,Wei2014,True,2,2,Wei2014:C-C1-4.5|Wei2014:C-C2-4.5
+Hassanein2023,control_47,Wei2014,True,2,2,Wei2014:C-C1-6.0|Wei2014:C-C2-6.0
+Hassanein2023,control_48,Wei2014,True,2,2,Wei2014:C-C1-7.5|Wei2014:C-C2-7.5
+Hassanein2023,control_49,Xiong,True,3,3,Xiong:CS20-F1-0%|Xiong:CS20-F2-0%|Xiong:CS20-F3-0%
+Tao2007,control_1,Che,False,2,2,Che:CSC A-1|Che:CSC A-2
+Tao2007,control_2,Che,False,2,2,Che:CSC B-1|Che:CSC B-2
+Tao2007,control_3,Che,False,2,2,Che:CSC C-1|Che:CSC C-2
+Tao2007,control_4,Che,False,2,2,Che:CSC D-1|Che:CSC D-2
+Tao2007,control_5,Che,False,2,2,Che:CSC E-1|Che:CSC E-2
+Tao2007,control_7,DengLi,False,8,2,LiHui2013:C2-1|LiHui2013:C2-2|LiHui2013:C2-3|LiHui2013:C2-4|LiHui2013:C3-1|LiHui2013:C3-2|LiHui2013:C3-3|LiHui2013:C3-4
+Tao2007,control_20,Hu,False,3,3,Hu2011:F2-202|Hu2011:F3-202|Hu2011:F4-202
+Tao2007,control_21,Hu,False,3,3,Hu2011:F2-135|Hu2011:F3-135|Hu2011:F4-135
+Tao2007,control_22,Hu,False,3,3,Hu2011:F1-102|Hu2011:F2-102|Hu2011:F3-102
+Tao2007,control_24,Lu,False,3,3,Lu:CF1t4C40|Lu:CF2t4C40|Lu:CF3t4C40
+Tao2007,control_28,Lu,False,3,3,Lu:GF1t4C40|Lu:GF2t4C40|Lu:GF3t4C40
+Tao2007,control_29,Mohammed2025,True,3,3,Mohammed2025:CF1t3.8C20|Mohammed2025:CF2t3.8C20|Mohammed2025:CF3t3.8C20
+Tao2007,control_30,Mohammed2025,True,3,3,Mohammed2025:CF1t3.8C30|Mohammed2025:CF2t3.8C30|Mohammed2025:CF3t3.8C30
+Tao2007,control_31,Mohammed2025,True,3,3,Mohammed2025:CF1t3.8C40|Mohammed2025:CF2t3.8C40|Mohammed2025:CF3t3.8C40
+Tao2007,control_32,Mohammed2025,True,3,3,Mohammed2025:CF1t2.8C20|Mohammed2025:CF2t2.8C20|Mohammed2025:CF3t2.8C20
+Tao2007,control_33,Mohammed2025,True,3,3,Mohammed2025:CF1t2.8C30|Mohammed2025:CF2t2.8C30|Mohammed2025:CF3t2.8C30
+Tao2007,control_34,Mohammed2025,True,3,3,Mohammed2025:CF1t2.8C40|Mohammed2025:CF2t2.8C40|Mohammed2025:CF3t2.8C40
+Tao2007,control_35,Mohammed2025,True,3,3,Mohammed2025:CF1t1.8C20|Mohammed2025:CF2t1.8C20|Mohammed2025:CF3t1.8C20
+Tao2007,control_36,Mohammed2025,True,3,3,Mohammed2025:CF1t1.8C30|Mohammed2025:CF2t1.8C30|Mohammed2025:CF3t1.8C30
+Tao2007,control_37,Mohammed2025,True,3,3,Mohammed2025:CF1t1.8C40|Mohammed2025:CF2t1.8C40|Mohammed2025:CF3t1.8C40
+Tao2007,control_38,Ostrowski2020,False,9,3,Ostrowski2020:CFCT1-1|Ostrowski2020:CFCT1-2|Ostrowski2020:CFCT1-3|Ostrowski2020:CFCT2-1|Ostrowski2020:CFCT2-2|Ostrowski2020:CFCT2-3|Ostrowski2020:CFCT3-1|Ostrowski2020:CFCT3-2|Ostrowski2020:CFCT3-3
+Tao2007,control_39,Tao,True,2,2,Tao:C1-1|Tao:C1-2
+Tao2007,control_40,Tao,True,2,2,Tao:C2-1|Tao:C2-2
+Tao2007,control_41,Wei2014,False,2,2,Wei2014:C-B1-3.0|Wei2014:C-B2-3.0
+Tao2007,control_42,Wei2014,False,2,2,Wei2014:C-B1-4.5|Wei2014:C-B2-4.5
+Tao2007,control_43,Wei2014,False,2,2,Wei2014:C-B1-6.0|Wei2014:C-B2-6.0
+Tao2007,control_44,Wei2014,False,2,2,Wei2014:C-B1-7.5|Wei2014:C-B2-7.5
+Tao2007,control_45,Wei2014,True,2,2,Wei2014:C-C1-3.0|Wei2014:C-C2-3.0
+Tao2007,control_46,Wei2014,True,2,2,Wei2014:C-C1-4.5|Wei2014:C-C2-4.5
+Tao2007,control_47,Wei2014,True,2,2,Wei2014:C-C1-6.0|Wei2014:C-C2-6.0
+Tao2007,control_48,Wei2014,True,2,2,Wei2014:C-C1-7.5|Wei2014:C-C2-7.5
+Tao2007,control_49,Xiong,False,3,3,Xiong:CS20-F1-0%|Xiong:CS20-F2-0%|Xiong:CS20-F3-0%

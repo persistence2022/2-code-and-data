@@ -1,0 +1,90 @@
+{
+  "study": "Known capacity information and thickness decision stability",
+  "database_physical_tests": 115,
+  "control_groups": 32,
+  "control_sources": 9,
+  "candidate_levels": 80,
+  "nontrivial_feasible_demands": 215,
+  "models": [
+    "GPR_Raw_N",
+    "GPR_Membrane6_N",
+    "KRR_Raw_N",
+    "KRR_Membrane6_N"
+  ],
+  "force_units": "kN",
+  "length_units": "mm",
+  "stress_units": "MPa",
+  "demand_grid": {
+    "numerators": [
+      10,
+      60
+    ],
+    "denominator": 20,
+    "scale": "unchanged nominal section capacity",
+    "hold_fixed_under_anchor_perturbation": true
+  },
+  "mechanical_increment": {
+    "J": "1e-3 * 1.7 * pi * (D-2*ts) * Tf * NativeF",
+    "beta_fit": "nonnegative through-origin weighted least squares of adjacent gain/Nnom against deltaJ/Nnom",
+    "weights": "equal sources then equal control groups within each training source then equal adjacent gains within each group",
+    "training_exclusion": "entire evaluated SourceGroup",
+    "candidate_rules": "all existing positive observed thickness levels; physical replicate means"
+  },
+  "policies": {
+    "kernel_additive": "a+p(T)-p(T0)",
+    "kernel_proportional": "a*p(T)/p(T0)",
+    "mechanical_calibrated": "a+beta_train*(J(T)-J(T0))",
+    "mechanical_unfitted": "a+J(T)-J(T0)",
+    "classical": "additive and proportional on each formula complete eligible control-group domain"
+  },
+  "primary_population": "the unchanged 215 nontrivial feasible demands, 32 groups, 9 sources",
+  "primary_metrics": [
+    "adequate_selection",
+    "insufficient_selection"
+  ],
+  "secondary_metrics": [
+    "exact_adequate_selection",
+    "rejected",
+    "adequate_excess_Tf_mm",
+    "insufficient_shortfall_fraction",
+    "selected_shortfall_fraction_unconditional"
+  ],
+  "pairing": "same source, exact-control group, demand and supplied first-level capacity",
+  "primary_contrasts": [
+    "GPR_Membrane6_N_additive - Mechanical_calibrated",
+    "GPR_Raw_N_additive - Mechanical_calibrated"
+  ],
+  "secondary_contrasts": "proportional minus additive for each fixed learner or native formula, and calibrated minus unfitted mechanical increment",
+  "joint_advantage_rule": "Evidence of a paired adequate-selection increase and no increase in insufficient selection requires adequate difference percentile 2.5 > 0 and insufficient difference percentile 97.5 <= 0. Otherwise report the measured tradeoff. Conditional excess thickness is reported with its own denominator.",
+  "bootstrap": {
+    "draws": 50000,
+    "seed": 2026110715,
+    "sampling": "sources with replacement then groups within each selected source occurrence, all demands retained and all policies paired",
+    "interpretation": "conditional on supplied source-held-out and training-source coefficient predictions; no new physical trials"
+  },
+  "anchor_error": {
+    "definition": "a = observed first-level mean * (1+r), other truth and demands fixed",
+    "saved_request_scenarios": [
+      -0.1,
+      -0.05,
+      -0.02,
+      -0.01,
+      0,
+      0.01,
+      0.02,
+      0.05,
+      0.1
+    ],
+    "curve_grid_step": 0.005,
+    "curve_grid_bounds": [
+      -0.1,
+      0.1
+    ],
+    "threshold": "(demand - baseline predicted capacity)/positive anchor sensitivity",
+    "positive_anchor_domain": "r > -1",
+    "evaluation": "exact choice intervals and adequate components, insufficient/rejection boundaries, source/group aggregated scenarios"
+  },
+  "replicate_anchor": "substitute each original first-level replicate only where genuine repeats exist, retaining higher-level measured means and the same demand population; specimen variability is not instrument error",
+  "frozen_learning": "all 4 saved kernel predictors remain unchanged; only 9 source-omission scalar mechanical coefficients are fitted",
+  "reporting": "report all planned policies and outcomes, including reversals; no outer-test-based model selection or relabelling as new independent validation"
+}

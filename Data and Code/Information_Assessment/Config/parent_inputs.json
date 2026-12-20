@@ -1,0 +1,13 @@
+{
+  "Data/experimental_database.csv": "Engineering_Assessment/Data/experimental_database.csv",
+  "Data/source_and_series_predictions.csv": "Engineering_Assessment/Data/source_and_series_predictions.csv",
+  "Data/source_training_membership.json": "Engineering_Assessment/Data/source_training_membership.json",
+  "Data/control_groups.csv": "Engineering_Assessment/Results/Primary/control_groups.csv",
+  "Data/candidate_level_predictions.csv": "Engineering_Assessment/Results/Primary/candidate_level_predictions.csv",
+  "Data/existing_decision_summary.csv": "Engineering_Assessment/Results/Assessment/decision_summary.csv",
+  "Data/existing_all_decisions.csv": "Engineering_Assessment/Results/Assessment/all_scenarios_decisions.csv",
+  "Data/classical_capacity_predictions.csv": "Engineering_Assessment/Data/classical_capacity_predictions.csv",
+  "Data/classical_formula_eligibility.csv": "Engineering_Assessment/Data/classical_formula_eligibility.csv",
+  "Data/classical_complete_groups.csv": "Engineering_Assessment/Results/Classical/complete_control_group_eligibility.csv",
+  "Data/existing_classical_summary.csv": "Engineering_Assessment/Results/Classical/matched_formula_decision_summary.csv"
+}
