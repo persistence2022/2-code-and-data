@@ -1,0 +1,5 @@
+model,record_MAPE_no_worse,record_P90_no_worse,source_MAPE_no_worse,source_P90_no_worse,source_equal_no_worse,uniformly_no_worse
+GPR_Membrane6_N,True,True,True,True,True,True
+GPR_Raw_N,True,True,True,True,False,False
+KRR_Membrane6_N,False,False,True,True,True,False
+KRR_Raw_N,False,True,True,True,False,False

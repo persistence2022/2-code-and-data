@@ -1,0 +1,5 @@
+task,scheme,repeat,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent,train_n,test_n,training_series,test_series,series_seen,source_seen,material_seen
+source_Tao,source,5,KRR_Raw_N,Tao:C1-1,Tao,Tao_MG_40a5a5517cc5,CFRP,1890.0,1735.9646554827373,8.150018228426603,-8.150018228426603,75,4,30,2,False,False,True
+source_Tao,source,5,KRR_Raw_N,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,3052.475616494944,22.5259995813466,-22.5259995813466,75,4,30,2,False,False,True
+source_Tao,source,5,KRR_Raw_N,Tao:C1-2,Tao,Tao_MG_40a5a5517cc5,CFRP,2270.0,2078.9448082539534,8.416528270750955,-8.416528270750955,75,4,30,2,False,False,True
+source_Tao,source,5,KRR_Raw_N,Tao:C2-2,Tao,Tao_MG_090aed59d2ff,CFRP,4780.0,3661.1467491282856,23.406971775558883,-23.406971775558883,75,4,30,2,False,False,True

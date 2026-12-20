@@ -1,0 +1,13 @@
+model,aggregation_unit,n_units,descriptor,Spearman_rho,interpretation
+GPR_Membrane6_M,observation,79,kernel_variance_reduction,-0.7059396299902628,Spearman association at the stated aggregation level
+GPR_Membrane6_M,observation,79,nearest_standardized_RMS_distance,0.6609378331271022,Spearman association at the stated aggregation level
+GPR_Membrane6_M,source,6,median_support,-0.3714285714285715,Spearman association at the stated aggregation level
+GPR_Membrane6_M,source,6,median_distance,0.2571428571428572,Spearman association at the stated aggregation level
+GPR_Membrane6_N,observation,79,kernel_variance_reduction,-0.07930866601752677,Spearman association at the stated aggregation level
+GPR_Membrane6_N,observation,79,nearest_standardized_RMS_distance,0.28997961246422865,Spearman association at the stated aggregation level
+GPR_Membrane6_N,source,6,median_support,0.3714285714285715,Spearman association at the stated aggregation level
+GPR_Membrane6_N,source,6,median_distance,0.4285714285714286,Spearman association at the stated aggregation level
+GPR_Raw_N,observation,79,kernel_variance_reduction,0.10194741966893867,Spearman association at the stated aggregation level
+GPR_Raw_N,observation,79,nearest_standardized_RMS_distance,-0.007668011611702438,Spearman association at the stated aggregation level
+GPR_Raw_N,source,6,median_support,0.14285714285714288,Spearman association at the stated aggregation level
+GPR_Raw_N,source,6,median_distance,0.3714285714285715,Spearman association at the stated aggregation level

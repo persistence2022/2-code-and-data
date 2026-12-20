@@ -1,0 +1,67 @@
+{
+  "analysis_id": "gain_composition_robustness",
+  "input_relative_path": "Data/hierarchical_increment_independent_replay.csv",
+  "input_sha256": "9076288837973de219f41f6b6098015006b09702581beb41c8665886a636eb85",
+  "comparison": {
+    "reference": "GPR_Raw_N",
+    "candidate": "GPR_Membrane6_N"
+  },
+  "primary_paired_effect": "abs_error_Membrane_minus_abs_error_Raw_kN; negative favors Membrane",
+  "relative_effect": "100*(weighted_MAE_Raw-weighted_MAE_Membrane)/weighted_MAE_Raw; positive favors Membrane; never average row-specific relative errors",
+  "estimands": [
+    "difference_equal",
+    "control_group_equal",
+    "source_equal"
+  ],
+  "weight_definitions": {
+    "difference_equal": "Equal weight per adjacent difference, then aggregate both model absolute errors with identical weights.",
+    "control_group_equal": "Equal weight per strict control group; differences within each group have equal weights.",
+    "source_equal": "Equal weight per publication source; differences within each source have equal weights. Each repeated source instance in hierarchical sampling has its own independently resampled group composition."
+  },
+  "expected_structure": {
+    "differences": 37,
+    "control_groups": 26,
+    "sources": 5,
+    "unique_specimens": 63,
+    "shared_specimens": 11
+  },
+  "integrity_requirements": [
+    "Both model rows paired by source, group and ordered specimen endpoints",
+    "Observed gains and thicknesses agree between models",
+    "All fields finite and absolute errors equal abs(predicted-observed)",
+    "Every shared specimen belongs to exactly one source and strict group; otherwise stop and redesign clusters",
+    "No original source files or predictions modified"
+  ],
+  "influence_checks": [
+    "Leave one source out of fixed-prediction aggregation",
+    "Leave one strict group out of fixed-prediction aggregation"
+  ],
+  "source_block_resampling": {
+    "source_draws_per_replicate": 5,
+    "enumeration": "All 5^5=3125 ordered equally probable source draws with replacement",
+    "independent_check": "126 nonnegative source-count vectors summing to 5, each weighted by 5!/product(factorial(count))"
+  },
+  "group_resampling": {
+    "replicates": 50000,
+    "rng": "MATLAB twister",
+    "conditional_seed": 20261012,
+    "hierarchical_seed": 20261013,
+    "conditional": "Keep all five sources, independently draw each source's original number of complete groups with replacement",
+    "hierarchical": "Draw five source instances with replacement, then independently draw each instance's source-original number of complete groups with replacement; repeated source instances independently resampled",
+    "unit": "Entire strict group, including all adjacent differences, shared endpoints and both model predictions"
+  },
+  "summary_quantiles": {
+    "probabilities": [
+      0.025,
+      0.5,
+      0.975
+    ],
+    "definition": "Linear interpolation at rank 1+(n-1)*p (Hyndman-Fan type 7), using expanded multinomial sample for exact check"
+  },
+  "interpretation": "Resampling holds source-omitted predictions fixed. Five sources form the outer clusters. The training sets overlap across held-out sources.",
+  "software": {
+    "primary": "MATLAB R2024b-compatible base MATLAB without required statistics toolbox",
+    "independent": "Python standard library and NumPy"
+  },
+  "report_all": true
+}

@@ -1,0 +1,11 @@
+task,scheme,repeat,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent,train_n,test_n,training_series,test_series,series_seen,source_seen,material_seen
+source_Che,source,1,GPR_Membrane6_N,Che:CSC A-1,Che,Che_MG_e76d0bbf72e9,CFRP,1018.0,1250.0714693625805,22.79680445604917,22.79680445604917,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC B-1,Che,Che_MG_07b405db3add,CFRP,1186.0,1476.3152959311642,24.478524108867127,24.478524108867127,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC C-1,Che,Che_MG_b572c0fc457f,CFRP,1406.0,1684.6719309923199,19.82019423842958,19.82019423842958,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC D-1,Che,Che_MG_cfa3b0644c04,CFRP,1559.0,1888.3806351157245,21.12768666553717,21.12768666553717,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC E-1,Che,Che_MG_f3c659aaf29d,CFRP,1891.0,2175.058376450991,15.021595793283504,15.021595793283504,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC A-2,Che,Che_MG_e76d0bbf72e9,CFRP,1228.0,1461.7369323979683,19.033952149671695,19.033952149671695,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC B-2,Che,Che_MG_07b405db3add,CFRP,1384.0,1701.803558257352,22.9626848451844,22.9626848451844,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC C-2,Che,Che_MG_b572c0fc457f,CFRP,1714.0,1931.5532693972134,12.69272283531,12.69272283531,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC D-2,Che,Che_MG_cfa3b0644c04,CFRP,1865.0,2161.818084588123,15.915178798290764,15.915178798290764,69,10,27,5,False,False,True
+source_Che,source,1,GPR_Membrane6_N,Che:CSC E-2,Che,Che_MG_f3c659aaf29d,CFRP,2105.0,2485.963219317556,18.098015169480107,18.098015169480107,69,10,27,5,False,False,True

@@ -1,0 +1,50 @@
+{
+  "analysis_id": "source_support_analysis",
+  "formulas": [
+    "Ding2018",
+    "Hassanein2023",
+    "Tao2007"
+  ],
+  "learners": [
+    "GPR_Raw_N",
+    "GPR_Membrane6_N",
+    "KRR_Raw_N",
+    "KRR_Membrane6_N"
+  ],
+  "pair_eligibility": "Both observed endpoints require Eligible=1 in the same native-formula table.",
+  "pair_models": "Fixed native expression plus all four frozen hierarchical source-held-out predictions on identical pairs within each formula population.",
+  "hassanein": "Primary evaluation uses Eqs. (30) and (33). Literal substitution in Eq. (37) defines a separate sensitivity calculation.",
+  "metrics": [
+    "difference_equal_MAE_kN",
+    "control_group_equal_MAE_kN",
+    "source_equal_MAE_kN",
+    "RMSE_kN",
+    "bias_kN",
+    "median_absolute_relative_gain_error_percent",
+    "mean_absolute_relative_gain_error_percent",
+    "positive_gain_count",
+    "over50pct_count",
+    "over100pct_count"
+  ],
+  "subsets": [
+    "AllNativeEligiblePairs",
+    "ExcludeMohammedFixedSummary",
+    "Source-specific",
+    "KnownFormulaSourceOverlap",
+    "NoListedFormulaSourceOverlap"
+  ],
+  "exclusion_semantics": "Only already frozen predictions are filtered in the summary; every original fitting training set is unchanged. Excluding Mohammed from aggregation is not a retraining robustness check.",
+  "history_semantics": "Source-level publication development/assessment provenance only; not proven row-by-row original calibration membership and not a pristine-validation label.",
+  "reference_contribution": "Use exactly one anchor row per source, actual M and N MAPEs; contribution to six-source mean is (MAPE_M-MAPE_N)/6, share is source change divided by sum of six changes. Remaining-five means reuse original predictions.",
+  "support": "Compare full79 with the 63 distinct gain endpoints, including per-variable observed ranges, source/family counts and eight nominal material contracts; ranges are descriptive and are not joint-domain acceptance rules.",
+  "material_association": "Count distinct nominal (ff,Ef,tf) contracts and source/family mappings; verify group paths keep Ef/ff fixed. Do not infer independent strength/stiffness effects or reliable unseen-family transfer.",
+  "new_model_fits": 0,
+  "new_observations": 0,
+  "table_plan": {
+    "main": "Table6: three native-formula populations, native/Raw GPR/Membrane GPR difference-equal gain MAE",
+    "SI16": "All 15 population/predictor combinations; difference/group/source equal gain MAE",
+    "SI17": "Native/Raw GPR/Membrane GPR source-specific and exclude-Mohammed fixed summaries",
+    "SI18": "Six reference-source contributions and all-six/retained-five fixed summaries",
+    "support": "SupportDomain_display.csv; S19 or existing S11 integration decided by editor"
+  }
+}

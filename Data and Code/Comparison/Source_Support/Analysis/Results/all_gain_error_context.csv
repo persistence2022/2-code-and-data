@@ -1,0 +1,3 @@
+Model,N_differences,MeanObservedGain_kN,MedianObservedGain_kN,MinimumObservedGain_kN,MaximumObservedGain_kN,Gain_MAE_kN,MedianAbsoluteRelativeGainError_pct,MeanAbsoluteRelativeGainError_pct,Over50pct,Over100pct,CorrectPositiveSigns
+GPR_Raw_N,37,179.891891891892,140,28,840,80.3144419418368,38.1704196986085,86.938453055714,15,9,37
+GPR_Membrane6_N,37,179.891891891892,140,28,840,65.5242820888912,36.044976337448,58.1098970458728,15,5,37

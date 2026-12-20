@@ -1,0 +1,13 @@
+task,scheme,repeat,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent,train_n,test_n,training_series,test_series,series_seen,source_seen,material_seen
+source_Ding,source,2,GPR_Membrane6_N,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4725.634063571093,5.060783983350214,5.060783983350214,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,4805.6217865878625,6.6967536986648035,6.6967536986648035,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5318.258304353654,4.002557683147034,-4.002557683147034,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5326.4767209140155,2.050814253144251,-2.050814253144251,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,5886.964590292558,8.997301123936353,-8.997301123936353,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5076.102845343616,10.109742423523716,-10.109742423523716,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5076.222770811325,13.360253101018515,-13.360253101018515,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5100.404388166668,15.932019314872791,-15.932019314872791,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,5792.746795538315,15.76636912115289,-15.76636912115289,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,5792.45938992,15.905061121951224,-15.905061121951224,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,6389.1100139330865,13.742270636788357,-13.742270636788357,67,12,30,2,False,False,True
+source_Ding,source,2,GPR_Membrane6_N,Ding:C5ST3-B,Ding,Ding_C5_all_layers_replicates,CFRP,7309.0,6405.9874656604925,12.35480276836103,-12.35480276836103,67,12,30,2,False,False,True
