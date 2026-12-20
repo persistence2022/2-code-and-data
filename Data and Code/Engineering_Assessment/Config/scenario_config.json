@@ -1,0 +1,44 @@
+{
+  "scenarios": [
+    [
+      "anchored_matched",
+      [
+        10,
+        60
+      ],
+      20,
+      true,
+      false
+    ],
+    [
+      "descriptor_dense",
+      [
+        20,
+        120
+      ],
+      40,
+      false,
+      false
+    ],
+    [
+      "anchored_matched_dense",
+      [
+        20,
+        120
+      ],
+      40,
+      true,
+      false
+    ]
+  ],
+  "all_scenario_order": [
+    "descriptor_only",
+    "anchored_matched",
+    "known_first_level",
+    "descriptor_dense",
+    "anchored_matched_dense"
+  ],
+  "paired_resampling_seed": 2026110715,
+  "paired_resampling_draws": 50000,
+  "first_level_capacity_information": "Mean measured capacity at the smallest positive tested total jacket thickness"
+}

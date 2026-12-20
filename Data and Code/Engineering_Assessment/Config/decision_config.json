@@ -1,0 +1,44 @@
+{
+  "database_relative_to_project": "Data/experimental_database.csv",
+  "predictions_relative_to_project": "Data/source_and_series_predictions.csv",
+  "published_increments_relative_to_project": "Data/matched_increment_predictions.csv",
+  "grouping_fields": [
+    "SourceGroup",
+    "FRPType",
+    "D",
+    "ts",
+    "L",
+    "fy",
+    "NativeFC",
+    "NativeF",
+    "Ef",
+    "Es"
+  ],
+  "models": [
+    "GPR_Raw_N",
+    "GPR_Membrane6_N",
+    "KRR_Raw_N",
+    "KRR_Membrane6_N"
+  ],
+  "diagnostic_policies": [
+    "Always_lowest",
+    "Always_largest"
+  ],
+  "primary_ratio_numerators": [
+    10,
+    60
+  ],
+  "primary_ratio_denominator": 20,
+  "anchored_ratio_numerators": [
+    1,
+    20
+  ],
+  "anchored_ratio_denominator": 20,
+  "primary_domain": "nontrivial_feasible",
+  "expected_groups": 32,
+  "expected_sources": 9,
+  "expected_contributing_specimens": 92,
+  "zero_or_negative_candidate_policy": "exclude",
+  "predictor_monotonicity_adjustment": false,
+  "model_refitting": false
+}

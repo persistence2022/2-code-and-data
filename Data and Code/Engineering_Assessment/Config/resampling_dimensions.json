@@ -1,0 +1,24 @@
+{
+  "scenario_order": [
+    "descriptor_only",
+    "anchored_matched",
+    "known_first_level",
+    "descriptor_dense",
+    "anchored_matched_dense"
+  ],
+  "policy_order": [
+    "GPR_Raw_N",
+    "GPR_Membrane6_N",
+    "KRR_Raw_N",
+    "KRR_Membrane6_N",
+    "Always_lowest",
+    "Always_largest"
+  ],
+  "metric_order": [
+    "exact_adequate_selection",
+    "excess_adequate_selection",
+    "insufficient_selection",
+    "rejected",
+    "adequate_selection"
+  ]
+}
