@@ -1,0 +1,19 @@
+{
+  "first_level_information": "Measured mean peak capacity at the smallest positive observed jacket thickness.",
+  "N0_kN": "Stored interface field for the measured first-level capacity N_b. It is distinct from the fixed force reference N_0 used in the representation analysis.",
+  "prediction_at_zero_kN": "Predicted capacity at zero perturbation of the first-level capacity input, not at zero jacket thickness.",
+  "anchor_sensitivity": "Derivative of predicted capacity with respect to an additive perturbation of the supplied first-level capacity. Dimensionless.",
+  "adequate_selection": "A thickness is selected and its observed mean capacity meets the fixed demand. Denominator: all requests.",
+  "exact_adequate_selection": "The selected adequate thickness is the smallest observed thickness meeting the fixed demand. Denominator: all requests.",
+  "excess_adequate_selection": "The selected thickness meets the fixed demand and exceeds the smallest observed adequate thickness. Denominator: all requests.",
+  "insufficient_selection": "A thickness is selected but its observed mean capacity is below the fixed demand. Denominator: all requests.",
+  "rejected": "No candidate thickness is selected. Denominator: all requests.",
+  "adequate_excess_Tf_mm": "Selected thickness minus smallest observed adequate thickness, only for adequate selections. Missing when no adequate selection exists.",
+  "insufficient_shortfall_fraction": "Demand minus selected observed capacity, divided by demand, only for insufficient selections. Missing when no insufficient selection exists.",
+  "selected_shortfall_fraction_unconditional": "For an insufficient selection, (demand minus selected observed capacity)/demand. Zero for adequate selections and rejections. Denominator: all requests. Rejection frequency is reported separately. This quantity is not total decision loss.",
+  "source_equal_weighting": "Mean over requests within each group, then groups within each source, then sources. For conditional metrics, groups and sources without applicable observations are omitted at the corresponding averaging level. Each saved aggregate includes its applicable request, group and weighting-unit counts.",
+  "conditional_bootstrap": "Each sampled source occurrence averages its sampled applicable groups. Source occurrences with no applicable groups are omitted for that metric. Paired contrasts use draws where both conditional metrics are defined, with the retained draw count reported.",
+  "nontrivial_feasible": "The smallest observed jacket thickness is insufficient and at least one observed candidate thickness is adequate for the fixed demand.",
+  "fixed_thickness_diagnostics": "Always_lowest and Always_largest are outcome comparators. They are retained in decision tables and omitted from the anchor-sensitive level interface.",
+  "interpretation": "All supplied kernel predictions are source omissions. The nine mechanical scalar coefficients exclude the complete evaluated source. The assessment uses the existing physical tests and fixed demand cases."
+}
