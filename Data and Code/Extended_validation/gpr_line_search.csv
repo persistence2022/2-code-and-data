@@ -1,0 +1,4 @@
+scenario,view,held_out,converged,max_shift_kN,likelihood_increase
+full,Membrane6_N,Ostrowski2020,True,3.3296601031906903e-09,1.4779288903810084e-11
+Xiong,Raw_N,DengLi,True,9.540599421598017e-10,5.9685589803848416e-12
+Xiong,Membrane6_N,Hu,True,2.229171514045447e-09,1.715250164124882e-11

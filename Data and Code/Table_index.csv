@@ -1,0 +1,78 @@
+﻿table,source_files
+1,Expanded_database/Data/experimental_database.csv | Expanded_database/Data/cohort_summary.csv | Data/Original/Literature_source_catalog.csv
+2,Comparison/Increment_Analysis/Results/all_model_gain_metrics.csv | Comparison/Results/analysis/strict_gain_summary.csv
+3,Classical_Benchmarks/Results/main_gain_comparison_table.csv | Classical_Benchmarks/Results/gain_metrics.csv | Classical_Benchmarks/Results/gain_eligibility.csv
+4,Decision_study/Results/gain_estimands.csv | Decision_study/Results/fixed79_additional_summary.csv | Expanded_database/Results/analysis/capacity_overall.csv | Expanded_database/Results/analysis/increment_overall.csv
+5,Decision_audit/paired_levels.csv | Decision_audit/policy_summary.csv | Decision_audit/demand_by_scenario.csv
+6,Decision_audit/demand_by_scenario.csv | Decision_audit/demand_by_source.csv | Decision_audit/demand_by_group.csv | Decision_audit/demand_mixtures.csv | Decision_audit/demand_sensitivity.py
+S1,Comparison/Supplementary_Data/Engineering/main79_source_records.csv | Comparison/Supplementary_Data/Engineering/complete_database_dictionary.csv | Comparison/Supplementary_Data/Engineering/complete_controlled_group_parameters.csv
+S2,Comparison/Supplementary_Data/Engineering/source_material_contracts.csv | Comparison/Supplementary_Data/Engineering/source_counts.csv
+S3,Comparison/Code/learning.py | Comparison/Config/protocol.json
+S4,Comparison/Results/analysis/split_design.csv | Comparison/Results/analysis/hierarchical_summary.csv | Comparison/Supplementary_Data/Methods/partition_membership.csv
+S5,Comparison/Results/analysis/full_model_parameters.json | Comparison/Supplementary_Data/Methods/selected_parameters.csv
+S6,Comparison/Supplementary_Data/Methods/interval_summary.csv | Comparison/Baseline/Results/analysis/uncertainty_summary.csv
+S7,Comparison/Supplementary_Data/Engineering/published_matched_comparisons.csv | Comparison/Supplementary_Data/Engineering/native_formula_eligibility.csv
+S8,Data/Original/X01_Hu2011_9_raw_peak_independent_coupon.csv | Comparison/Supplementary_Data/Engineering/Hu_endpoint_sensitivity_register.csv
+S9,Comparison/Results/analysis/strict_gain_summary.csv | Comparison/Results/analysis/strict_gain_predictions.csv
+S10,Comparison/Results/analysis/paired_inner_policy_summary.csv | Comparison/Results/analysis/strict_gain_summary.csv | Comparison/Results/mechanism/gain_metrics_by_independent_unit.csv
+S11,Comparison/Supplementary_Data/Engineering/complete_controlled_group_parameters.csv | Comparison/Supplementary_Data/Engineering/observed_adjacent_differences.csv
+S12,Comparison/Strengthening_Robustness/Results/point_estimates.csv | Comparison/Strengthening_Robustness/Results/resampling_sensitivity_ranges.csv | Comparison/Strengthening_Robustness/Results/leave_one_source_out_fixed_predictions.csv
+S13,Comparison/Reference_Diagnostics/Baselines/Results/TableS13_hierarchical_native_matched_comparison.csv | Comparison/Reference_Diagnostics/Baselines/Results/matched_metrics_all_subsets.csv
+S14,Comparison/Reference_Diagnostics/Diagnostics/Results/residual_summary.csv | Comparison/Reference_Diagnostics/Diagnostics/Results/paired_residuals.csv | Comparison/Increment_Analysis/Results/all_model_gain_metrics.csv
+S15,Comparison/Reference_Diagnostics/Diagnostics/Results/engineering_example.csv | Comparison/Reference_Diagnostics/Diagnostics/Results/engineering_example_outputs.csv | Comparison/Reference_Diagnostics/Diagnostics/Results/paired_residuals.csv
+S16,Comparison/Source_Support/Analysis/Results/native_gain_metrics.csv | Comparison/Source_Support/Analysis/Results/native_gain_populations.csv
+S17,Comparison/Increment_Analysis/Results/all_model_source_gain_metrics.csv | Comparison/Increment_Analysis/Results/fixed_prediction_composition_diagnostics.csv | Comparison/Increment_Analysis/Results/native_gain_source_contributions.csv
+S18,Comparison/Source_Support/Analysis/Results/reference_source_contributions.csv | Comparison/Source_Support/Analysis/Results/reference_aggregate_sensitivity.csv
+S19,Comparison/Source_Support/Analysis/Results/support_ranges.csv | Comparison/Source_Support/Analysis/Results/support_summary.csv | Comparison/Source_Support/Analysis/Results/support_source_family.csv
+S20,Comparison/Increment_Analysis/Results/all_model_source_gain_metrics.csv | Comparison/Increment_Analysis/Results/gain_predictions.csv
+S21,Comparison/Increment_Analysis/Results/main_gain_source_contributions.csv | Comparison/Increment_Analysis/Results/main_37_pair_contributions.csv
+S22,Comparison/Results/analysis/source_summary.csv | Comparison/Results/analysis/record_equal_errors.csv
+S23,Data/experimental_dictionary.csv | Comparison/Supplementary_Data/Engineering/complete_database_dictionary.csv
+S24,Comparison/Code/route_features.py | Comparison/Baseline/Code/matlab/theory/theory_pi_features.m
+S25,Comparison/Results/analysis/hierarchical_summary.csv | Comparison/Results/analysis/paired_inner_policy_summary.csv
+S26,Data/Original/additional_observations.csv | Data/Original/Literature_source_catalog.csv | Data/Original/Xiong_original_material_provenance.csv
+S27,Expanded_database/Data/additional_observations.csv | Expanded_database/Data/experimental_database.csv
+S28,Expanded_database/Data/additional_observations.csv | Expanded_database/Data/experimental_database.csv
+S29,Frozen_transfer/Results/observed_thickness_levels.csv
+S30,Frozen_transfer/Results/external_capacity_errors.csv | Frozen_transfer/Results/external_increment_errors.csv | Frozen_transfer/Results/increment_metrics_by_source.csv
+S31,Frozen_transfer/Results/external_capacity_errors.csv | Frozen_transfer/Results/capacity_metrics_by_source.csv
+S32,Expanded_database/Results/analysis/capacity_overall.csv | Expanded_database/Results/analysis/capacity_by_source.csv
+S33,Expanded_database/Results/analysis/increment_overall.csv | Expanded_database/Results/analysis/matched_increment_predictions.csv
+S34,Expanded_database/Results/analysis/original37_increment_change.csv | Expanded_database/Results/analysis/original79_capacity_change.csv
+S35,Expanded_database/Results/analysis/capacity_by_source.csv
+S36,Expanded_database/Results/analysis/increment_by_source.csv
+S37,Expanded_database/Results/analysis/fixed_prediction_uncertainty.csv | Expanded_database/Results/analysis/GPR_paired_resampling.npy | Expanded_database/Results/analysis/KRR_paired_resampling.npy
+S38,Expanded_database/Results/analysis/source_addition_shapley.csv | Expanded_database/Results/analysis/complete_source_addition_metrics.csv
+S39,Expanded_database/Results/analysis/source_input_sensitivity_summary.csv | Expanded_database/Results/analysis/source_input_sensitivity_predictions.csv | Data/Original/Lu_material_source_alternatives.csv
+S40,Classical_Benchmarks/Data/formula_eligibility.csv | Classical_Benchmarks/Results/gain_eligibility.csv
+S41,Classical_Benchmarks/Results/capacity_metrics.csv | Classical_Benchmarks/Results/capacity_predictions.csv
+S42,Classical_Benchmarks/Results/gain_metrics.csv | Classical_Benchmarks/Results/controlled_gain_predictions.csv
+S43,Engineering_Assessment/Results/Assessment/demand_domain_coverage.csv | Engineering_Assessment/Results/Assessment/decision_by_source.csv
+S44,Engineering_Assessment/Results/Assessment/decision_summary.csv | Engineering_Assessment/Results/Assessment/decision_by_source.csv
+S45,Engineering_Assessment/Results/Assessment/joint_paired_contrasts.csv | Engineering_Assessment/Results/Assessment/joint_resampling_intervals.csv
+S46,Engineering_Assessment/Results/Assessment/decision_summary.csv | Engineering_Assessment/Results/Assessment/decision_by_group.csv
+S47,Engineering_Assessment/Results/Assessment/demand_curves_source_equal.csv | Engineering_Assessment/Results/Assessment/demand_curves_by_source.csv
+S48,Engineering_Assessment/Results/Assessment/demand_domain_coverage.csv | Engineering_Assessment/Results/Assessment/all_scenarios_decisions.csv
+S49,Engineering_Assessment/Results/Classical/matched_formula_decision_summary.csv | Engineering_Assessment/Results/Classical/complete_control_group_eligibility.csv
+S50,Information_Assessment/Results/policy_summary.csv | Information_Assessment/Results/policy_decisions.csv
+S51,Information_Assessment/Results/comparison_joint_advantage.csv | Information_Assessment/Results/comparison_paired_contrasts.csv
+S52,Information_Assessment/Results/mechanical_fit_coefficients.csv | Information_Assessment/Results/mechanical_fit_membership.csv
+S53,Information_Assessment/Results/policy_summary.csv | Information_Assessment/Results/comparison_paired_contrasts.csv
+S54,Information_Assessment/Results/anchor_scenario_summary.csv | Information_Assessment/Results/anchor_scenario_source_summary.csv
+S55,Information_Assessment/Results/anchor_replicate_individual_summary.csv | Information_Assessment/Results/anchor_replicate_summary.csv
+S56,Information_Assessment/Results/anchor_symmetric_stability_summary.csv | Information_Assessment/Results/anchor_symmetric_stability_source.csv
+S57,Continuous_demand/Results/source_weighted.csv | Continuous_demand/Results/group_fractions.csv | Decision_study/Results/diagnostic_results.csv | Decision_audit/policy_summary.csv
+S58,Continuous_demand/Results/paired_comparisons.csv | Continuous_demand/Results/source_deletion.csv
+S59,Continuous_demand/Results/intermediate_levels.csv | Continuous_demand/Results/group_fractions.csv
+S60,Decision_study/Results/aligned_metrics.csv | Decision_study/Results/matched_contrasts.csv | Decision_study/Results/absolute_error_identity.csv
+S61,Decision_study/Results/seed_metrics.csv | Decision_study/Results/seed_summary.csv | Decision_study/Results/aligned_metrics.csv
+S62,Decision_study/Results/fixed79_additional_summary.csv | Decision_study/Results/fixed79_additional_predictions.csv | Decision_study/Results/fixed79_additional_gains.csv | Decision_study/Results/transfer_selection.csv
+S63,Decision_study/Results/grid_domains.csv | Decision_study/Results/grid_domain_contrasts.csv
+S64,Decision_study/Results/diagnostic_results.csv | Decision_audit/policy_summary.csv
+S65,Decision_study/Results/grid_domain_contrasts.csv | Decision_study/Results/diagnostic_results.csv | Decision_study/Results/paired_deltas.csv
+S66,Decision_study/Results/selection_floor.csv | Decision_study/Results/selection_floor_intervals.csv | Decision_study/Results/selection_floor_by_group.csv
+S67,Decision_audit/paired_levels.csv | Decision_audit/tuning_checks.csv | Decision_audit/demand_by_scenario.csv
+S68,Decision_audit/policy_summary.csv | Decision_audit/group_results.csv
+S69,Extended_validation/summary.csv | Extended_validation/predictions.csv | Extended_validation/inner_scores.csv
+S70,Extended_validation/gpr_summary.csv | Extended_validation/gpr_predictions.csv | Extended_validation/gpr_search.csv | Extended_validation/gpr_models.csv
+S71,Extended_validation/summary.csv | Extended_validation/predictions.csv

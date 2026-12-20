@@ -1,0 +1,3 @@
+source,specimen,D_mm,ts_mm,L_mm,tf_mm,fy_MPa,fc_reported_MPa,fc_definition,ff_MPa,Ef_MPa,Es_MPa,fibre,Nu_kN,source_pages,doi
+Zeng et al. (2021),C-FW2-1,219,6,600,0.334,353.49,45.1,Standard cylinder strength. The plain concrete column mean in Table 1 is 42.47 MPa.,4324.2,233400,205360,CFRP,4151,"Section 2.1, pp. 2 and 3. Tables 1, 2, 4 and 6 on pp. 3, 4, 5 and 11.",10.1016/j.compstruct.2020.113166
+Zeng et al. (2021),C-FW2-2,219,6,600,0.334,353.49,45.1,Standard cylinder strength. The plain concrete column mean in Table 1 is 42.47 MPa.,4324.2,233400,205360,CFRP,4076,"Section 2.1, pp. 2 and 3. Tables 1, 2, 4 and 6 on pp. 3, 4, 5 and 11.",10.1016/j.compstruct.2020.113166

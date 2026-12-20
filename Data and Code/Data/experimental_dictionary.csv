@@ -1,0 +1,24 @@
+field,role,unit,definition,blank_count,model_use
+UniqueID,Identifier,1,Publication and specimen key for linking observations and predictions.,0,Provenance or secondary analysis
+SourceGroup,Identifier,1,Publication or experimental programme defining a source holdout.,0,Grouping
+SpecimenID,Identifier,1,Specimen designation retained from the experimental source.,0,Provenance or secondary analysis
+D,Reported geometry,mm,Outer diameter of the steel tube.,0,Continuous input
+ts,Reported geometry,mm,Steel wall thickness.,0,Continuous input
+L,Reported geometry,mm,Specimen length.,0,Continuous input
+Tf,Derived geometry,mm,Total nominal FRP jacket thickness.,0,Continuous input
+fy,Reported material,MPa,Steel yield strength.,0,Continuous input
+NativeFC,Declared model coordinate,MPa,Concrete strength in the model. A cube strength in MPa is converted as 0.4 times its value raised to the power 7/6. A direct cylinder measurement enters unchanged.,0,Continuous input
+NativeF,Reported material,MPa,Coupon or supplier FRP tensile strength on the adopted nominal area basis.,0,Continuous input
+Ef,Reported material,MPa,FRP tensile elastic modulus on the source nominal area convention.,0,Continuous input
+Es,Reported material,MPa,Steel elastic modulus.,0,Continuous input
+NuTest,Observed response,kN,Peak or ultimate axial load for the physical column.,0,Response
+FRPType,Reported material,category,"CFRP, GFRP or BFRP family.",0,Fibre family indicator
+SeriesGroup,Grouping,text,"Grouping used for series holdouts. Columns with the same source, material and geometry may differ in jacket thickness.",0,Grouping
+Campaign,Experimental design,category,Experimental programme identifier.,0,Provenance or secondary analysis
+Cohort,Experimental design,category,Original 79 or additional 36 columns. The expanded cohort combines both.,0,Provenance or secondary analysis
+ConcreteTest,Reported material,text,Source test or conversion rule for the concrete strength.,0,Provenance or secondary analysis
+ReportedConcrete_MPa,Reported material,MPa,Reported concrete strength before conversion. Test type follows ConcreteTest.,0,Provenance or secondary analysis
+SourceDOI,Lineage,DOI,DOI of the report for the physical test programme.,0,Provenance or secondary analysis
+SourceLocator,Lineage,text,"Source page, section or table locator used for the transcribed row.",0,Provenance or secondary analysis
+ResponseDefinition,Reported capacity,text,Load definition or conversion from peak stress using the reported cross-sectional area.,0,Provenance or secondary analysis
+FRPPropertyDefinition,Reported material,text,"Area and test basis for FRP strength, modulus and jacket thickness.",0,Provenance or secondary analysis

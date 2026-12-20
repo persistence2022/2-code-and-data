@@ -1,0 +1,9 @@
+﻿metric,original,GPR_Membrane6_N,GPR_Raw_N,KRR_Membrane6_N,KRR_Raw_N
+MAPE,GPR_Raw_N,0,12,0,0
+gain_MAE,KRR_Raw_N,0,11,1,0
+gain_MAE_source,GPR_Raw_N,0,10,1,1
+additive_sufficient,GPR_Membrane6_N,3,6,3,0
+additive_minimum,GPR_Membrane6_N,5,3,4,0
+additive_insufficient,KRR_Membrane6_N,8,0,4,0
+additive_reject,GPR_Raw_N,0,10,1,1
+additive_infeasible_reject,KRR_Raw_N,1,9,2,0
