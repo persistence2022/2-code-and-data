@@ -1,0 +1,4 @@
+﻿first_rule,second_rule,penalty,loss_per_100,on_lower_envelope
+ratio,GPR_Membrane6_N+shift,0.6419781221513216,6.2517261707343375,1
+ratio,GPR_Membrane6_N+proportional,0.7919195145320981,7.262405926445479,0
+GPR_Membrane6_N+shift,GPR_Membrane6_N+proportional,1.1430096051227323,8.298423405094676,1
