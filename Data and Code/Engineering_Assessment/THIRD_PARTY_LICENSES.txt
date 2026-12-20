@@ -1,0 +1,6 @@
+Python: Python Software Foundation License, https://docs.python.org/3/license.html
+NumPy: BSD 3-Clause License, https://numpy.org/doc/stable/license.html
+pandas: BSD 3-Clause License, https://pandas.pydata.org/docs/getting_started/overview.html#license
+Matplotlib: Matplotlib License based on the Python Software Foundation License, https://matplotlib.org/stable/users/project/license.html
+
+Third-party libraries are installed separately. No third-party software binary is redistributed in this module. Experimental observations retain their literature provenance in Data/experimental_database.csv.
