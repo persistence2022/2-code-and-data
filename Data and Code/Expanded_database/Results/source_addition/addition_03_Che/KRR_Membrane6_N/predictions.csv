@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1225.199396454183,KRR_Membrane6_N,addition_03_Che,source_addition,20.35357529019479,207.199396454183
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1484.8874123326675,KRR_Membrane6_N,addition_03_Che,source_addition,25.201299522147337,298.8874123326675
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1734.0385772305629,KRR_Membrane6_N,addition_03_Che,source_addition,23.331335507152406,328.03857723056285
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1961.3060767607312,KRR_Membrane6_N,addition_03_Che,source_addition,25.805392992991095,402.30607676073123
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2260.485777199549,KRR_Membrane6_N,addition_03_Che,source_addition,19.539173833926426,369.4857771995489
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1407.3233615844872,KRR_Membrane6_N,addition_03_Che,source_addition,14.602879607857266,179.3233615844872
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1654.6668713695808,KRR_Membrane6_N,addition_03_Che,source_addition,19.556854867744278,270.6668713695808
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1933.7098389181028,KRR_Membrane6_N,addition_03_Che,source_addition,12.818543694171701,219.70983891810283
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2212.0331470305637,KRR_Membrane6_N,addition_03_Che,source_addition,18.607675443998062,347.03314703056367
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2607.156600181864,KRR_Membrane6_N,addition_03_Che,source_addition,23.855420436193064,502.1566001818642

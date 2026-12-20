@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1206.738592724031,GPR_Membrane6_N,addition_06_Che,source_addition,18.540136809826222,188.73859272403092
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1426.6199728086394,GPR_Membrane6_N,addition_06_Che,source_addition,20.288361956883595,240.61997280863943
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1644.5890350426073,GPR_Membrane6_N,addition_06_Che,source_addition,16.969348153812746,238.5890350426073
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1856.314351722447,GPR_Membrane6_N,addition_06_Che,source_addition,19.0708371855322,297.3143517224471
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2144.9339422307726,GPR_Membrane6_N,addition_06_Che,source_addition,13.428553264451226,253.93394223077257
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1432.6707580702607,GPR_Membrane6_N,addition_06_Che,source_addition,16.666999842855112,204.67075807026072
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1662.216913439868,GPR_Membrane6_N,addition_06_Che,source_addition,20.10237813871878,278.216913439868
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1897.732378392741,GPR_Membrane6_N,addition_06_Che,source_addition,10.719508657686184,183.7323783927411
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2131.8208117682007,GPR_Membrane6_N,addition_06_Che,source_addition,14.306745939313714,266.82081176820066
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2450.645944642306,GPR_Membrane6_N,addition_06_Che,source_addition,16.42023489987201,345.64594464230595

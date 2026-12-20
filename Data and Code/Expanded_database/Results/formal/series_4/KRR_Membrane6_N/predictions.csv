@@ -1,0 +1,27 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1257.6635391900807,KRR_Membrane6_N,series_4,series,6.042456930023654,71.66353919008066
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1462.0686877543285,KRR_Membrane6_N,series_4,series,5.64080113831853,78.0686877543285
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1335.887996395648,KRR_Membrane6_N,series_4,series,0.44270649591338085,5.887996395648088
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1610.396928766103,KRR_Membrane6_N,series_4,series,2.400186135387694,-39.603071233897026
+Mohammed2025:CF1t1.8C20,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_d560dd712e21,CFRP,Original experimental cohort,627.0,754.1995144236862,KRR_Membrane6_N,series_4,series,20.287003895324762,127.1995144236862
+Mohammed2025:CF2t1.8C20,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_d560dd712e21,CFRP,Original experimental cohort,760.0,847.6687737474357,KRR_Membrane6_N,series_4,series,11.535364966767858,87.6687737474357
+Mohammed2025:CF3t1.8C20,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_d560dd712e21,CFRP,Original experimental cohort,855.0,892.3542668571569,KRR_Membrane6_N,series_4,series,4.3689201002522715,37.35426685715686
+Mohammed2025:CF1t3.8C20,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_dfd933bfb237,CFRP,Original experimental cohort,809.0,782.0073792903598,KRR_Membrane6_N,series_4,series,3.3365414968652862,-26.992620709640164
+Mohammed2025:CF2t3.8C20,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_dfd933bfb237,CFRP,Original experimental cohort,872.0,871.9296561560839,KRR_Membrane6_N,series_4,series,0.008066954577534702,-0.07034384391613457
+Mohammed2025:CF3t3.8C20,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_dfd933bfb237,CFRP,Original experimental cohort,953.0,922.9398153081065,KRR_Membrane6_N,series_4,series,3.154269117722297,-30.060184691893483
+Wei2014:C-C1-6.0,Wei2014,Original_Wei2014,Wei2014_CFRP_t6,CFRP,Original experimental cohort,1876.0,1978.823384926352,KRR_Membrane6_N,series_4,series,5.48099066771599,102.82338492635199
+Wei2014:C-C2-6.0,Wei2014,Original_Wei2014,Wei2014_CFRP_t6,CFRP,Original experimental cohort,2312.0,2168.7856503826224,KRR_Membrane6_N,series_4,series,6.194392284488648,-143.2143496173776
+Ostrowski2020:CFCT1-1,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2390.8189331593358,3391.3730346122193,KRR_Membrane6_N,series_4,series,41.84984850068534,1000.5541014528835
+Ostrowski2020:CFCT1-2,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2263.544210449001,3391.3730346122193,KRR_Membrane6_N,series_4,series,49.825791736557235,1127.828824163218
+Ostrowski2020:CFCT1-3,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2233.9592905054137,3391.3730346122193,KRR_Membrane6_N,series_4,series,51.80997473973443,1157.4137441068056
+Ostrowski2020:CFCT2-1,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2779.394022619747,3831.8250098583226,KRR_Membrane6_N,series_4,series,37.86548357928019,1052.4309872385757
+Ostrowski2020:CFCT2-2,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2932.878204608965,3831.8250098583226,KRR_Membrane6_N,series_4,series,30.650669497174455,898.9468052493576
+Ostrowski2020:CFCT2-3,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2712.281922345031,3831.8250098583226,KRR_Membrane6_N,series_4,series,41.2767964233356,1119.5430875132915
+Ostrowski2020:CFCT3-1,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2849.484470539791,4134.585541920087,KRR_Membrane6_N,series_4,series,45.09942358579879,1285.1010713802962
+Ostrowski2020:CFCT3-2,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,3551.5802887983587,4134.585541920087,KRR_Membrane6_N,series_4,series,16.41537585284274,583.0052531217284
+Ostrowski2020:CFCT3-3,Ostrowski2020,Ostrowski2020,Ostrowski2020_MG_f81f31fc87e2,CFRP,Additional experimental cohort,2981.325992972961,4134.585541920087,KRR_Membrane6_N,series_4,series,38.682772419566966,1153.259548947126
+Zeng2021:C-FW2-1,Zeng,Zeng2021,Zeng_MG_4e4f35fd24ed,CFRP,Additional experimental cohort,4151.0,4412.1620365310655,KRR_Membrane6_N,series_4,series,6.291545086269945,261.1620365310655
+Zeng2021:C-FW2-2,Zeng,Zeng2021,Zeng_MG_4e4f35fd24ed,CFRP,Additional experimental cohort,4076.0,4412.1620365310655,KRR_Membrane6_N,series_4,series,8.247351239721912,336.1620365310655
+Xiong:CS20-F1-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,573.0,662.3718991789027,KRR_Membrane6_N,series_4,series,15.597190083578138,89.37189917890271
+Xiong:CS20-F2-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,692.0,740.185854363175,KRR_Membrane6_N,series_4,series,6.963273751903909,48.18585436317505
+Xiong:CS20-F3-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,840.0,772.8308762010996,KRR_Membrane6_N,series_4,series,7.996324261773857,-67.16912379890039

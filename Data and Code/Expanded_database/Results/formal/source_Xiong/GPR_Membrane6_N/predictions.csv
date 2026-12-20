@@ -1,0 +1,5 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Xiong:CS20-F1-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,573.0,741.1597277317984,GPR_Membrane6_N,source_Xiong,source,29.347247422652423,168.1597277317984
+Xiong:CS20-F2-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,692.0,863.5187806001842,GPR_Membrane6_N,source_Xiong,source,24.785950953783843,171.5187806001842
+Xiong:CS20-F3-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,840.0,933.7571202843422,GPR_Membrane6_N,source_Xiong,source,11.161561938612174,93.75712028434225
+Xiong:CS30-F2-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_139c882811c8,CFRP,Additional experimental cohort,814.0,991.0218662306977,GPR_Membrane6_N,source_Xiong,source,21.747158013599233,177.0218662306977

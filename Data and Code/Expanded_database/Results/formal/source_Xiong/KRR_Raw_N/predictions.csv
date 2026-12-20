@@ -1,0 +1,5 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Xiong:CS20-F1-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,573.0,655.7478967442524,KRR_Raw_N,source_Xiong,source,14.441168716274433,82.74789674425244
+Xiong:CS20-F2-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,692.0,746.2703729852113,KRR_Raw_N,source_Xiong,source,7.842539448729968,54.27037298521134
+Xiong:CS20-F3-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,840.0,810.7093926333739,KRR_Raw_N,source_Xiong,source,3.486977067455488,-29.29060736662609
+Xiong:CS30-F2-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_139c882811c8,CFRP,Additional experimental cohort,814.0,863.7362700553277,KRR_Raw_N,source_Xiong,source,6.110106886403899,49.736270055327736

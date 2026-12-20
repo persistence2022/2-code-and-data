@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1056.3660408457258,GPR_Raw_N,addition_05_Che,source_addition,3.7687662913286735,38.36604084572582
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1369.9316742295591,GPR_Raw_N,addition_05_Che,source_addition,15.50857286927143,183.93167422955912
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1648.6824326455007,GPR_Raw_N,addition_05_Che,source_addition,17.26048596340688,242.68243264550074
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1895.671012011222,GPR_Raw_N,addition_05_Che,source_addition,21.59531828166914,336.67101201122205
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2215.7283673003462,GPR_Raw_N,addition_05_Che,source_addition,17.172309217363633,324.72836730034624
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1248.2585300913797,GPR_Raw_N,addition_05_Che,source_addition,1.6497174341514542,20.258530091379725
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1602.4481797863807,GPR_Raw_N,addition_05_Che,source_addition,15.78382801924716,218.4481797863807
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1912.6669995643697,GPR_Raw_N,addition_05_Che,source_addition,11.590840114607337,198.6669995643697
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2185.755525295014,GPR_Raw_N,addition_05_Che,source_addition,17.19868768337878,320.7555252950142
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2537.67026782295,GPR_Raw_N,addition_05_Che,source_addition,20.554407022467934,432.6702678229499

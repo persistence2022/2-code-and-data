@@ -1,0 +1,17 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Wei2014:C-C1-3.0,Wei2014,Original_Wei2014,Wei2014_CFRP_t3,CFRP,Original experimental cohort,1451.0,1173.266653762034,KRR_Raw_N,addition_03_Wei2014,source_addition,19.140823310679956,-277.7333462379661
+Wei2014:C-C2-3.0,Wei2014,Original_Wei2014,Wei2014_CFRP_t3,CFRP,Original experimental cohort,1555.0,1296.6902453278099,KRR_Raw_N,addition_03_Wei2014,source_addition,16.611559785992934,-258.30975467219014
+Wei2014:C-C1-4.5,Wei2014,Original_Wei2014,Wei2014_CFRP_t4.5,CFRP,Original experimental cohort,1806.0,1397.673204998301,KRR_Raw_N,addition_03_Wei2014,source_addition,22.609457087580243,-408.3267950016991
+Wei2014:C-C2-4.5,Wei2014,Original_Wei2014,Wei2014_CFRP_t4.5,CFRP,Original experimental cohort,1963.0,1542.2682999282968,KRR_Raw_N,addition_03_Wei2014,source_addition,21.433097303703686,-420.73170007170324
+Wei2014:C-C1-6.0,Wei2014,Original_Wei2014,Wei2014_CFRP_t6,CFRP,Original experimental cohort,1876.0,1575.526012596667,KRR_Raw_N,addition_03_Wei2014,source_addition,16.016737068407938,-300.473987403333
+Wei2014:C-C2-6.0,Wei2014,Original_Wei2014,Wei2014_CFRP_t6,CFRP,Original experimental cohort,2312.0,1732.7155218315252,KRR_Raw_N,addition_03_Wei2014,source_addition,25.055557014207388,-579.2844781684748
+Wei2014:C-C1-7.5,Wei2014,Original_Wei2014,Wei2014_CFRP_t7.5,CFRP,Original experimental cohort,2091.0,1575.609642168247,KRR_Raw_N,addition_03_Wei2014,source_addition,24.64803241663094,-515.3903578317529
+Wei2014:C-C2-7.5,Wei2014,Original_Wei2014,Wei2014_CFRP_t7.5,CFRP,Original experimental cohort,2363.0,1732.7200316327694,KRR_Raw_N,addition_03_Wei2014,source_addition,26.672872127263247,-630.2799683672306
+Wei2014:C-B1-3.0,Wei2014,Original_Wei2014,Wei2014_BFRP_t3,BFRP,Original experimental cohort,1179.0,1042.9856772301198,KRR_Raw_N,addition_03_Wei2014,source_addition,11.536414145028006,-136.0143227698802
+Wei2014:C-B2-3.0,Wei2014,Original_Wei2014,Wei2014_BFRP_t3,BFRP,Original experimental cohort,1391.0,1143.7455885258994,KRR_Raw_N,addition_03_Wei2014,source_addition,17.77529917139472,-247.2544114741006
+Wei2014:C-B1-4.5,Wei2014,Original_Wei2014,Wei2014_BFRP_t4.5,BFRP,Original experimental cohort,1689.0,1241.098651633289,KRR_Raw_N,addition_03_Wei2014,source_addition,26.51872992106046,-447.9013483667111
+Wei2014:C-B2-4.5,Wei2014,Original_Wei2014,Wei2014_BFRP_t4.5,BFRP,Original experimental cohort,1934.0,1358.884690575112,KRR_Raw_N,addition_03_Wei2014,source_addition,29.73708942217621,-575.115309424888
+Wei2014:C-B1-6.0,Wei2014,Original_Wei2014,Wei2014_BFRP_t6,BFRP,Original experimental cohort,2041.0,1397.8461891073575,KRR_Raw_N,addition_03_Wei2014,source_addition,31.511700680678224,-643.1538108926425
+Wei2014:C-B2-6.0,Wei2014,Original_Wei2014,Wei2014_BFRP_t6,BFRP,Original experimental cohort,2190.0,1525.4449812910514,KRR_Raw_N,addition_03_Wei2014,source_addition,30.344978023239666,-664.5550187089486
+Wei2014:C-B1-7.5,Wei2014,Original_Wei2014,Wei2014_BFRP_t7.5,BFRP,Original experimental cohort,2169.0,1398.009171722282,KRR_Raw_N,addition_03_Wei2014,source_addition,35.545911861582205,-770.990828277718
+Wei2014:C-B2-7.5,Wei2014,Original_Wei2014,Wei2014_BFRP_t7.5,BFRP,Original experimental cohort,2265.0,1525.5521084690292,KRR_Raw_N,addition_03_Wei2014,source_addition,32.646706027857434,-739.4478915309708

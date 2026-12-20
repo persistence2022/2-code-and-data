@@ -1,0 +1,13 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+LiHui2013:B2-1,DengLi,LiHui2013,DengLi_MG_f01196db6d2e,BFRP,Additional experimental cohort,1479.0,1401.8818361411454,KRR_Membrane6_N,source_DengLi,source,5.214209861991526,-77.11816385885459
+LiHui2013:B2-2,DengLi,LiHui2013,DengLi_MG_f01196db6d2e,BFRP,Additional experimental cohort,1469.0,1401.8818361411454,KRR_Membrane6_N,source_DengLi,source,4.568969629602082,-67.11816385885459
+LiHui2013:B2-3,DengLi,LiHui2013,DengLi_MG_f01196db6d2e,BFRP,Additional experimental cohort,1426.0,1401.8818361411454,KRR_Membrane6_N,source_DengLi,source,1.6913158386293592,-24.118163858854587
+LiHui2013:B2-4,DengLi,LiHui2013,DengLi_MG_f01196db6d2e,BFRP,Additional experimental cohort,1308.0,1401.8818361411454,KRR_Membrane6_N,source_DengLi,source,7.177510408344445,93.88183614114541
+LiHui2013:C2-1,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,1947.0,1665.0217127332924,KRR_Membrane6_N,source_DengLi,source,14.482706074304453,-281.97828726670764
+LiHui2013:C2-2,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,1946.0,1665.0217127332924,KRR_Membrane6_N,source_DengLi,source,14.438760907847259,-280.97828726670764
+LiHui2013:C2-3,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,1968.0,1665.0217127332924,KRR_Membrane6_N,source_DengLi,source,15.395238174121328,-302.97828726670764
+LiHui2013:C2-4,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,1934.0,1665.0217127332924,KRR_Membrane6_N,source_DengLi,source,13.907874212342685,-268.97828726670764
+LiHui2013:C3-1,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,2454.0,1810.7328868946202,KRR_Membrane6_N,source_DengLi,source,26.21300379402526,-643.2671131053798
+LiHui2013:C3-2,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,2196.0,1810.7328868946202,KRR_Membrane6_N,source_DengLi,source,17.54403975889708,-385.26711310537985
+LiHui2013:C3-3,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,2352.0,1810.7328868946202,KRR_Membrane6_N,source_DengLi,source,23.013057529990643,-541.2671131053798
+LiHui2013:C3-4,DengLi,LiHui2013,DengLi_MG_4fd0b0a32db0,CFRP,Additional experimental cohort,1985.0,1810.7328868946202,KRR_Membrane6_N,source_DengLi,source,8.779199652663971,-174.26711310537985

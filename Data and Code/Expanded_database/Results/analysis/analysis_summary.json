@@ -1,0 +1,112 @@
+{
+  "specimens": 115,
+  "sources": 11,
+  "series": 41,
+  "additional_specimens": 36,
+  "increment_groups": 32,
+  "adjacent_increments": 48,
+  "increment_sources": 9,
+  "capacity": [
+    {
+      "model": "GPR_Membrane6_N",
+      "n": 115,
+      "MAE_kN": 343.5719602057418,
+      "MAPE_percent": 21.24516551830749,
+      "bias_kN": 35.34707661858374,
+      "P90_APE_percent": 51.03569649018326,
+      "RMSE_kN": 428.7951954712822,
+      "source_equal_MAPE_percent": 15.374210307822496
+    },
+    {
+      "model": "GPR_Raw_N",
+      "n": 115,
+      "MAE_kN": 281.1275255680891,
+      "MAPE_percent": 13.756275705980036,
+      "bias_kN": -107.4836226687744,
+      "P90_APE_percent": 26.709373888493964,
+      "RMSE_kN": 373.41407544082193,
+      "source_equal_MAPE_percent": 12.752632441817678
+    },
+    {
+      "model": "KRR_Membrane6_N",
+      "n": 115,
+      "MAE_kN": 359.2967063317521,
+      "MAPE_percent": 23.11798622825811,
+      "bias_kN": 12.234647153965485,
+      "P90_APE_percent": 54.50789271765191,
+      "RMSE_kN": 427.8755965043332,
+      "source_equal_MAPE_percent": 16.841132348732685
+    },
+    {
+      "model": "KRR_Raw_N",
+      "n": 115,
+      "MAE_kN": 329.4958122770629,
+      "MAPE_percent": 14.581253455905687,
+      "bias_kN": -168.92596975603587,
+      "P90_APE_percent": 26.387076792550356,
+      "RMSE_kN": 443.53611366758406,
+      "source_equal_MAPE_percent": 13.738292693002846
+    }
+  ],
+  "increments": [
+    {
+      "model": "GPR_Membrane6_N",
+      "n": 48,
+      "MAE_kN": 102.8267129422449,
+      "bias_kN": 47.49116106312916,
+      "direction_fraction": 1.0,
+      "source_equal_MAE_kN": 82.84343578452004
+    },
+    {
+      "model": "GPR_Raw_N",
+      "n": 48,
+      "MAE_kN": 87.89557168411643,
+      "bias_kN": 34.87571638142159,
+      "direction_fraction": 1.0,
+      "source_equal_MAE_kN": 75.91281617449387
+    },
+    {
+      "model": "KRR_Membrane6_N",
+      "n": 48,
+      "MAE_kN": 148.61116557974515,
+      "bias_kN": 58.503983401471004,
+      "direction_fraction": 0.9791666666666666,
+      "source_equal_MAE_kN": 138.9292785268418
+    },
+    {
+      "model": "KRR_Raw_N",
+      "n": 48,
+      "MAE_kN": 84.09110692854999,
+      "bias_kN": 22.573912354325,
+      "direction_fraction": 1.0,
+      "source_equal_MAE_kN": 85.3631947802722
+    }
+  ],
+  "data_expansion": [
+    {
+      "model": "GPR_Membrane6_N",
+      "original_MAPE_percent": 17.164843097131424,
+      "expanded_MAPE_percent": 26.717418973744977,
+      "relative_reduction_percent": -55.651984830609805
+    },
+    {
+      "model": "GPR_Raw_N",
+      "original_MAPE_percent": 15.133266862822987,
+      "expanded_MAPE_percent": 15.910074458425438,
+      "relative_reduction_percent": -5.133112385077854
+    },
+    {
+      "model": "KRR_Membrane6_N",
+      "original_MAPE_percent": 18.520565451834795,
+      "expanded_MAPE_percent": 27.52321012710686,
+      "relative_reduction_percent": -48.60890829000144
+    },
+    {
+      "model": "KRR_Raw_N",
+      "original_MAPE_percent": 22.42861197663097,
+      "expanded_MAPE_percent": 15.542382661398793,
+      "relative_reduction_percent": 30.702877745654266
+    }
+  ],
+  "conditional_literature_records": "Liu2009 stability-series short controls retained separately because cube dimensions were not reported"
+}

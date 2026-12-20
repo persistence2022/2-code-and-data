@@ -1,0 +1,11 @@
+family,metric,draws,q025,q975,positive_fraction
+GPR,source_equal_gain_MAE_difference_kN,50000,-18.983158382656686,3.844283221862985,0.11762
+GPR,source_equal_gain_relative_reduction_percent,50000,-26.349724804712896,5.403897717951233,0.11762
+GPR,difference_equal_gain_MAE_difference_kN,50000,-31.640219269519285,5.788292306009784,0.15276
+GPR,difference_equal_gain_relative_reduction_percent,50000,-32.59698474068908,7.393846750512811,0.15276
+GPR,source_equal_capacity_MAPE_difference_pp,50000,-11.827295811635429,4.495937371781568,0.28534
+KRR,source_equal_gain_MAE_difference_kN,50000,-94.85727551040833,-16.388602675572855,0.00104
+KRR,source_equal_gain_relative_reduction_percent,50000,-148.83950064249223,-18.559129020336613,0.00104
+KRR,difference_equal_gain_MAE_difference_kN,50000,-104.9768043414977,-11.273069523453893,0.00098
+KRR,difference_equal_gain_relative_reduction_percent,50000,-132.04423064809015,-12.756574504487304,0.00098
+KRR,source_equal_capacity_MAPE_difference_pp,50000,-12.408667660728506,3.5210694349188256,0.25362

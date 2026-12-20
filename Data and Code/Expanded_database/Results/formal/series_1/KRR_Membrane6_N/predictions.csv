@@ -1,0 +1,25 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,1838.5772916447052,KRR_Membrane6_N,series_1,series,2.7722214889103536,-52.422708355294844
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2139.9967923398895,KRR_Membrane6_N,series_1,series,1.6625554555766975,34.99679233988945
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1362.3878968838012,KRR_Membrane6_N,series_1,series,2.4351802168271597,32.387896883801204
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1597.4958922492128,KRR_Membrane6_N,series_1,series,3.649222421639753,-60.50410775078717
+Ding:C5ST1-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5647.0,5046.771212853587,KRR_Membrane6_N,series_1,series,10.629162159490225,-600.2287871464132
+Ding:C5ST1-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5859.0,5050.278491743245,KRR_Membrane6_N,series_1,series,13.803063803665394,-808.7215082567554
+Ding:C5ST1-C,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6067.0,5106.458863660769,KRR_Membrane6_N,series_1,series,15.832225751429563,-960.5411363392313
+Ding:C5ST2-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6877.0,6077.955415708139,KRR_Membrane6_N,series_1,series,11.619086582693916,-799.0445842918607
+Ding:C5ST2-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6888.0,6054.625947112961,KRR_Membrane6_N,series_1,series,12.098926435642266,-833.3740528870394
+Ding:C5ST3-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7407.0,6822.492124709755,KRR_Membrane6_N,series_1,series,7.891290337386858,-584.5078752902446
+Ding:C5ST3-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7309.0,6834.897456247626,KRR_Membrane6_N,series_1,series,6.486558267237297,-474.102543752374
+Mohammed2025:CF1t2.8C30,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_bb68324ebdb7,CFRP,Original experimental cohort,858.0,889.4621213726515,KRR_Membrane6_N,series_1,series,3.666913912896441,31.462121372651495
+Mohammed2025:CF2t2.8C30,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_bb68324ebdb7,CFRP,Original experimental cohort,1045.0,995.2260820465236,KRR_Membrane6_N,series_1,series,4.7630543496149595,-49.77391795347637
+Mohammed2025:CF3t2.8C30,Mohammed2025,Original_Mohammed2025,Mohammed2025_MG_bb68324ebdb7,CFRP,Original experimental cohort,1082.0,1069.7205675100852,KRR_Membrane6_N,series_1,series,1.1348828548904621,-12.279432489914825
+Wei2014:C-B1-3.0,Wei2014,Original_Wei2014,Wei2014_BFRP_t3,BFRP,Original experimental cohort,1179.0,1343.1940450208792,KRR_Membrane6_N,series_1,series,13.926551740532588,164.19404502087923
+Wei2014:C-B2-3.0,Wei2014,Original_Wei2014,Wei2014_BFRP_t3,BFRP,Original experimental cohort,1391.0,1526.0305926258434,KRR_Membrane6_N,series_1,series,9.707447349090103,135.03059262584338
+Wei2014:C-B1-7.5,Wei2014,Original_Wei2014,Wei2014_BFRP_t7.5,BFRP,Original experimental cohort,2169.0,2239.240984909013,KRR_Membrane6_N,series_1,series,3.238404099078518,70.24098490901315
+Wei2014:C-B2-7.5,Wei2014,Original_Wei2014,Wei2014_BFRP_t7.5,BFRP,Original experimental cohort,2265.0,2452.2935448295434,KRR_Membrane6_N,series_1,series,8.269030676801027,187.2935448295434
+Hu2011:F2-135,Hu,Hu2011,Hu_MG_48781681c252,GFRP,Additional experimental cohort,2014.0,2028.4425739059823,KRR_Membrane6_N,series_1,series,0.7171089327697278,14.442573905982272
+Hu2011:F3-135,Hu,Hu2011,Hu_MG_48781681c252,GFRP,Additional experimental cohort,2244.0,2246.7683447193526,KRR_Membrane6_N,series_1,series,0.12336652047026941,2.7683447193526263
+Hu2011:F4-135,Hu,Hu2011,Hu_MG_48781681c252,GFRP,Additional experimental cohort,2561.0,2443.2998139195397,KRR_Membrane6_N,series_1,series,4.595868257729807,-117.7001860804603
+Xiong:CS20-F1-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,573.0,665.0063884757768,KRR_Membrane6_N,series_1,series,16.056961339577104,92.00638847577682
+Xiong:CS20-F2-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,692.0,735.3419644577677,KRR_Membrane6_N,series_1,series,6.263289661527138,43.341964457767745
+Xiong:CS20-F3-0%,Xiong,Xiong2023_unpreloaded,Xiong_MG_12c5dc99da55,CFRP,Additional experimental cohort,840.0,779.5251774046005,KRR_Membrane6_N,series_1,series,7.199383642309465,-60.47482259539947

@@ -1,0 +1,5 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Tao:C1-1,Tao,Original_Tao,Tao_MG_40a5a5517cc5,CFRP,Original experimental cohort,1890.0,2025.2321217166545,KRR_Membrane6_N,addition_00_Tao,source_addition,7.155138715166909,135.23212171665455
+Tao:C2-1,Tao,Original_Tao,Tao_MG_090aed59d2ff,CFRP,Original experimental cohort,3940.0,4142.9994716990095,KRR_Membrane6_N,addition_00_Tao,source_addition,5.152270855304808,202.99947169900952
+Tao:C1-2,Tao,Original_Tao,Tao_MG_40a5a5517cc5,CFRP,Original experimental cohort,2270.0,2218.954174734122,KRR_Membrane6_N,addition_00_Tao,source_addition,2.2487147694219445,-51.04582526587819
+Tao:C2-2,Tao,Original_Tao,Tao_MG_090aed59d2ff,CFRP,Original experimental cohort,4780.0,4843.354654384992,KRR_Membrane6_N,addition_00_Tao,source_addition,1.3254111796023427,63.35465438499159

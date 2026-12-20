@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1194.1942801115642,GPR_Membrane6_N,addition_09_Che,source_addition,17.3078860620397,176.19428011156424
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1423.9254664351063,GPR_Membrane6_N,addition_09_Che,source_addition,20.06116917665315,237.92546643510627
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1664.8937384412563,GPR_Membrane6_N,addition_09_Che,source_addition,18.413494910473418,258.89373844125635
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1892.7820609802568,GPR_Membrane6_N,addition_09_Che,source_addition,21.41001032586638,333.7820609802568
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2198.494496074361,GPR_Membrane6_N,addition_09_Che,source_addition,16.260946381510365,307.494496074361
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1455.6749760548876,GPR_Membrane6_N,addition_09_Che,source_addition,18.540307496326356,227.67497605488757
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1684.502901358421,GPR_Membrane6_N,addition_09_Che,source_addition,21.7126373813888,300.502901358421
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1920.005629225929,GPR_Membrane6_N,addition_09_Che,source_addition,12.018998204546616,206.00562922592894
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2143.419039408459,GPR_Membrane6_N,addition_09_Che,source_addition,14.92863482082889,278.41903940845896
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2445.3117150080393,GPR_Membrane6_N,addition_09_Che,source_addition,16.166827316296395,340.3117150080393

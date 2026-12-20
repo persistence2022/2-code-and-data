@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1133.3367659247194,GPR_Membrane6_N,addition_06_Lu,source_addition,12.82024877502158,-166.66323407528057
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1309.6866556030943,GPR_Membrane6_N,addition_06_Lu,source_addition,9.049537805340668,-130.31334439690568
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1424.0302156862892,GPR_Membrane6_N,addition_06_Lu,source_addition,15.48782102751992,-260.96978431371076
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1176.6426237796136,GPR_Membrane6_N,addition_06_Lu,source_addition,11.530629791006497,-153.3573762203864
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1426.9980067624042,GPR_Membrane6_N,addition_06_Lu,source_addition,13.51527231743005,-223.0019932375958
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1537.8273375973683,GPR_Membrane6_N,addition_06_Lu,source_addition,0.6571487340201299,-10.172662402631659
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1626.0979999789588,GPR_Membrane6_N,addition_06_Lu,source_addition,1.924125453621306,-31.902000021041204
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1058.5573659239967,GPR_Membrane6_N,addition_06_Lu,source_addition,21.877685171660755,-296.4426340760033
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1214.199737833444,GPR_Membrane6_N,addition_06_Lu,source_addition,28.2811731935355,-478.80026216655597
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1321.926650050543,GPR_Membrane6_N,addition_06_Lu,source_addition,28.350859075851332,-523.073349949457

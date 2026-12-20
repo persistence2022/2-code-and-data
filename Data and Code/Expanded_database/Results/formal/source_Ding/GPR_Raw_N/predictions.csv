@@ -1,0 +1,13 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Ding:C3ST1-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,4498.0,4664.319506938908,GPR_Raw_N,source_Ding,source,3.697632435280296,166.31950693890758
+Ding:C3ST1-B,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,4504.0,4759.833989836721,GPR_Raw_N,source_Ding,source,5.680150751259361,255.83398983672123
+Ding:C3ST2-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,5540.0,5410.719570516151,GPR_Raw_N,source_Ding,source,2.3335817596362607,-129.28042948384882
+Ding:C3ST2-B,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,5438.0,5404.957900335744,GPR_Raw_N,source_Ding,source,0.6076149257862484,-33.04209966425606
+Ding:C3ST3-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,6469.0,5963.19652543279,GPR_Raw_N,source_Ding,source,7.818881968885616,-505.8034745672103
+Ding:C5ST1-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5647.0,5175.437714457733,GPR_Raw_N,source_Ding,source,8.350669125947707,-471.5622855422671
+Ding:C5ST1-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5859.0,5181.032411691213,GPR_Raw_N,source_Ding,source,11.571387409264155,-677.9675883087866
+Ding:C5ST1-C,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6067.0,5230.390511554955,GPR_Raw_N,source_Ding,source,13.789508627740975,-836.6094884450449
+Ding:C5ST2-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6877.0,6004.627014836911,GPR_Raw_N,source_Ding,source,12.685371312535821,-872.3729851630887
+Ding:C5ST2-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6888.0,5997.86320291056,GPR_Raw_N,source_Ding,source,12.923008087825782,-890.1367970894398
+Ding:C5ST3-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7407.0,6548.737077684391,GPR_Raw_N,source_Ding,source,11.587186746531785,-858.2629223156091
+Ding:C5ST3-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7309.0,6571.198531415933,GPR_Raw_N,source_Ding,source,10.094424252073708,-737.8014685840672

@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1370.660449914746,GPR_Membrane6_N,addition_05_Lu,source_addition,5.4354192242112465,70.6604499147461
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1589.5149789941265,GPR_Membrane6_N,addition_05_Lu,source_addition,10.382984652369887,149.51497899412652
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1735.5766771875712,GPR_Membrane6_N,addition_05_Lu,source_addition,3.0015832158795996,50.57667718757125
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1405.0094558926514,GPR_Membrane6_N,addition_05_Lu,source_addition,5.6398087137331965,75.00945589265143
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1730.6752872098327,GPR_Membrane6_N,addition_05_Lu,source_addition,4.889411346050476,80.67528720983273
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1621.8992158816009,GPR_Membrane6_N,addition_05_Lu,source_addition,4.7738511551421725,73.89921588160087
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1675.5639166850624,GPR_Membrane6_N,addition_05_Lu,source_addition,1.0593435877600976,17.563916685062395
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1015.7971370282477,GPR_Membrane6_N,addition_05_Lu,source_addition,25.033421621531538,-339.2028629717523
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1174.670857616086,GPR_Membrane6_N,addition_05_Lu,source_addition,30.61601549816385,-518.3291423839139
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1285.9441124502655,GPR_Membrane6_N,addition_05_Lu,source_addition,30.301132116516772,-559.0558875497345

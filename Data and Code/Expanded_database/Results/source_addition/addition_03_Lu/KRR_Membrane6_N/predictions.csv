@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1298.6630424218176,KRR_Membrane6_N,addition_03_Lu,source_addition,0.10284289062941765,-1.3369575781823642
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1544.4572256388126,KRR_Membrane6_N,addition_03_Lu,source_addition,7.253974002695318,104.45722563881259
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1717.856345777579,KRR_Membrane6_N,addition_03_Lu,source_addition,1.949931500153057,32.85634577757901
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1392.8413227752635,KRR_Membrane6_N,addition_03_Lu,source_addition,4.724911486861916,62.84132277526351
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1656.3279946666062,KRR_Membrane6_N,addition_03_Lu,source_addition,0.3835148282791634,6.327994666606173
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1694.470049204934,KRR_Membrane6_N,addition_03_Lu,source_addition,9.461889483522867,146.47004920493396
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1804.7402619136506,KRR_Membrane6_N,addition_03_Lu,source_addition,8.850437992379412,146.74026191365056
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,992.8110256077933,KRR_Membrane6_N,addition_03_Lu,source_addition,26.72981360828094,-362.18897439220666
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1280.587686296503,KRR_Membrane6_N,addition_03_Lu,source_addition,24.35985314255741,-412.4123137034969
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1507.5863305833718,KRR_Membrane6_N,addition_03_Lu,source_addition,18.28800376241887,-337.4136694166282

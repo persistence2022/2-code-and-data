@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1444.832046055781,KRR_Membrane6_N,addition_05_Lu,source_addition,11.14092661967545,144.8320460557809
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1671.7258209513361,KRR_Membrane6_N,addition_05_Lu,source_addition,16.092070899398347,231.72582095133612
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1816.9402168737024,KRR_Membrane6_N,addition_05_Lu,source_addition,7.8302799331574136,131.9402168737024
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1471.540851079004,KRR_Membrane6_N,addition_05_Lu,source_addition,10.642169254060452,141.54085107900391
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1833.9746781861068,KRR_Membrane6_N,addition_05_Lu,source_addition,11.149980496127675,183.97467818610676
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1809.0196740990423,KRR_Membrane6_N,addition_05_Lu,source_addition,16.861736052909706,261.0196740990423
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1896.9403737824352,KRR_Membrane6_N,addition_05_Lu,source_addition,14.411361506781372,238.94037378243524
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,945.3360076756285,KRR_Membrane6_N,addition_05_Lu,source_addition,30.23350496858831,-409.6639923243715
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1092.584283476619,KRR_Membrane6_N,addition_05_Lu,source_addition,35.464602275450744,-600.415716523381
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1187.8980859480703,KRR_Membrane6_N,addition_05_Lu,source_addition,35.61527989441353,-657.1019140519297

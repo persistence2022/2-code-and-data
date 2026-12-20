@@ -1,0 +1,3 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Zeng2021:C-FW2-1,Zeng,Zeng2021,Zeng_MG_4e4f35fd24ed,CFRP,Additional experimental cohort,4151.0,4418.599836569314,GPR_Membrane6_N,source_Zeng,source,6.446635426868563,267.599836569314
+Zeng2021:C-FW2-2,Zeng,Zeng2021,Zeng_MG_4e4f35fd24ed,CFRP,Additional experimental cohort,4076.0,4418.599836569314,GPR_Membrane6_N,source_Zeng,source,8.405295303466986,342.599836569314

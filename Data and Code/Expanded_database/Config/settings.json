@@ -1,0 +1,33 @@
+{
+  "seed": 2026110700,
+  "families": [
+    "GPR",
+    "KRR"
+  ],
+  "views": [
+    "Raw_N",
+    "Membrane6_N"
+  ],
+  "trials": 32,
+  "inner_folds": 3,
+  "source_groups": [
+    "Che",
+    "DengLi",
+    "Ding",
+    "Hu",
+    "Lu",
+    "Mohammed2025",
+    "Ostrowski2020",
+    "Tao",
+    "Wei2014",
+    "Xiong",
+    "Zeng"
+  ],
+  "series_seeds": [
+    2026110701,
+    2026110702,
+    2026110703,
+    2026110704,
+    2026110705
+  ]
+}

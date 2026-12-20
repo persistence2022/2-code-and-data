@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1133.9363574738466,GPR_Membrane6_N,addition_00_Lu,source_addition,12.774126348165648,-166.06364252615344
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1313.468988539273,GPR_Membrane6_N,addition_00_Lu,source_addition,8.78687579588383,-126.53101146072709
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1429.4273399380431,GPR_Membrane6_N,addition_00_Lu,source_addition,15.167516917623558,-255.57266006195687
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1188.054041738844,GPR_Membrane6_N,addition_00_Lu,source_addition,10.672628440688413,-141.94595826115597
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1427.172485527075,GPR_Membrane6_N,addition_00_Lu,source_addition,13.50469784684394,-222.82751447292503
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1564.801920042781,GPR_Membrane6_N,addition_00_Lu,source_addition,1.0853953516008374,16.80192004278092
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1640.7013079961864,GPR_Membrane6_N,addition_00_Lu,source_addition,1.0433469242348337,-17.298692003813585
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1047.514701135818,GPR_Membrane6_N,addition_00_Lu,source_addition,22.692641982596452,-307.4852988641819
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1203.632753204531,GPR_Membrane6_N,addition_00_Lu,source_addition,28.90533058449315,-489.3672467954691
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1313.0288580831334,GPR_Membrane6_N,addition_00_Lu,source_addition,28.833124223136398,-531.9711419168666

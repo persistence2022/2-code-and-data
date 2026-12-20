@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1250.0714693625805,GPR_Membrane6_N,addition_00_Che,source_addition,22.79680445604917,232.0714693625805
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1476.3152959311642,GPR_Membrane6_N,addition_00_Che,source_addition,24.478524108867127,290.3152959311642
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1684.6719309923199,GPR_Membrane6_N,addition_00_Che,source_addition,19.82019423842958,278.67193099231986
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1888.3806351157245,GPR_Membrane6_N,addition_00_Che,source_addition,21.12768666553717,329.38063511572454
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2175.058376450991,GPR_Membrane6_N,addition_00_Che,source_addition,15.021595793283504,284.0583764509911
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1461.7369323979683,GPR_Membrane6_N,addition_00_Che,source_addition,19.033952149671695,233.7369323979683
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1701.803558257352,GPR_Membrane6_N,addition_00_Che,source_addition,22.9626848451844,317.80355825735205
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1931.5532693972134,GPR_Membrane6_N,addition_00_Che,source_addition,12.69272283531,217.5532693972134
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2161.818084588123,GPR_Membrane6_N,addition_00_Che,source_addition,15.915178798290764,296.81808458812293
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2485.963219317556,GPR_Membrane6_N,addition_00_Che,source_addition,18.098015169480107,380.9632193175562
