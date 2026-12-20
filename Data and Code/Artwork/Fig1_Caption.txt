@@ -1,0 +1,1 @@
+Fig. 1 Study design. (a) Experimental cohorts. (b, c) Input transformations and nested fitting. (d–f) Error decomposition, refitting and frozen transfer. (g, h) Jacket selection and sensitivity to the first measurement. (i) Controlled comparisons and decision costs. CV denotes cross-validation and SD standard deviation.
