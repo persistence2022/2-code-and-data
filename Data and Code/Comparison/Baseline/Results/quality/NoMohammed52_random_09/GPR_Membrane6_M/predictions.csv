@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,3978.4877133228265,0.9768455158077893,0.9768455158077893
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Che:CSC D-2,Che,Che_MG_cfa3b0644c04,CFRP,1865.0,1830.4992161020034,1.8499079838067867,-1.8499079838067867
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Lu:CF2t4C40,Lu,Lu_MG_211a0180414d,CFRP,1440.0,1492.2155888057976,3.6260825559581544,3.6260825559581544
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Lu:CF2t5C40,Lu,Lu_MG_fcbfac11cee6,CFRP,1650.0,1611.3669607430431,2.3413963186034503,-2.3413963186034503
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4384.100360924326,2.5322285254707366,-2.5322285254707366
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5404.302676776768,2.4494101664843337,-2.4494101664843337
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5392.899948009246,0.8293499814408634,-0.8293499814408634
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,6723.050722749263,2.3947339902836484,-2.3947339902836484
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Wei2014:C-C1-7.5,Wei2014,Wei2014_CFRP_t7.5,CFRP,2091.0,2215.03027865735,5.931624995569118,5.931624995569118
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Wei2014:C-B1-6.0,Wei2014,Wei2014_BFRP_t6,BFRP,2041.0,1945.902862503094,4.659340396712697,-4.659340396712697
+NoMohammed52_random_09,NoMohammed52,random,9,quality,GPR_Membrane6_M,Wei2014:C-B2-7.5,Wei2014,Wei2014_BFRP_t7.5,BFRP,2265.0,2416.704624852364,6.69777593167169,6.69777593167169

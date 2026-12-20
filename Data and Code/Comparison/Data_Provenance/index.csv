@@ -1,0 +1,7 @@
+path,role,observation_status,use
+Original_Records/Project_Transcriptions/,normalized original project transcription tables,transcriptions of published measurements,source lineage and reported numerical values
+Data/main79.csv,formal analysis input,79 columns with measured and derived fields,training and held-out prediction
+Baseline/Data/,comparison cohorts and material definitions,subsets of source records for sensitivity analyses,representation/reference/endpoint comparisons
+Results/formal/,models and predictions with training and validation parameters,predicted capacities,188 fits and 6016 candidates
+Results/analysis/,derived aggregated statistics and matched gains,computed from the 79 observations and held-out predictions,main capacity/engineering evidence
+Results/mechanism/,theoretical and posterior diagnostic calculations,derived from held-out predictions and source observations,fixed-kernel decomposition/support/shared-endpoint covariance

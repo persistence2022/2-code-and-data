@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,3838.12800760444,2.585583563339089,-2.585583563339089
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Tao:C1-2,Tao,Tao_MG_40a5a5517cc5,CFRP,2270.0,2437.842336446427,7.39393552627432,7.39393552627432
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Che:CSC B-1,Che,Che_MG_07b405db3add,CFRP,1186.0,1193.3522060743878,0.6199161951423227,0.6199161951423227
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Lu:CF1t4C40,Lu,Lu_MG_211a0180414d,CFRP,1300.0,1212.8572536914824,6.7032881775782815,-6.7032881775782815
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Lu:CF2t4C50,Lu,Lu_MG_83f7ff58baaa,CFRP,1548.0,1499.8624595271667,3.1096602372631343,-3.1096602372631343
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5472.017189689106,0.6255459670670538,0.6255459670670538
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5822.978649866301,0.6148037230534142,-0.6148037230534142
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,6699.175179867566,2.741359177300151,-2.741359177300151
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Lu:GF1t4C40,Lu,Lu_MG_66295502d2de,GFRP,1355.0,1336.521357698434,1.3637374392299617,-1.3637374392299617
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Wei2014:C-C1-6.0,Wei2014,Wei2014_CFRP_t6,CFRP,1876.0,1957.9820543621568,4.370045541692802,4.370045541692802
+NoMohammed52_random_08,NoMohammed52,random,8,quality,GPR_Membrane6_M,Wei2014:C-B2-7.5,Wei2014,Wei2014_BFRP_t7.5,BFRP,2265.0,2460.9480111376783,8.6511263195443,8.6511263195443

@@ -1,0 +1,5 @@
+TrainingPolicy,Model,InnerPolicy,Difference_MAE_kN,Group_MAE_kN,Source_MAE_kN
+dimensional_reference,GPR_Raw_N,specimen_random,68.0050053507649,72.1925359374814,80.4820717872385
+hierarchical,GPR_Raw_N,series_disjoint,80.3144419418368,84.652650754163,104.176046490909
+dimensional_reference,GPR_Membrane6_N,specimen_random,86.8198010358919,84.2901164860508,88.5996578883739
+hierarchical,GPR_Membrane6_N,series_disjoint,65.5242820888912,69.1375375736326,79.8448446371487

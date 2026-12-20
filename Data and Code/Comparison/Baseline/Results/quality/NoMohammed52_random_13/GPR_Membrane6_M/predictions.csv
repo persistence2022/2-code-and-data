@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Che:CSC B-2,Che,Che_MG_07b405db3add,CFRP,1384.0,1496.3956098454578,8.12107007553886,8.12107007553886
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Che:CSC D-2,Che,Che_MG_cfa3b0644c04,CFRP,1865.0,1922.1605650285078,3.0649096530031006,3.0649096530031006
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Che:CSC E-2,Che,Che_MG_f3c659aaf29d,CFRP,2105.0,2245.2463809324854,6.662535911281964,6.662535911281964
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Lu:CF2t5C40,Lu,Lu_MG_fcbfac11cee6,CFRP,1650.0,1577.0718405346374,4.419888452446219,-4.419888452446219
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Ding:C3ST2-A,Ding,Ding_C3_all_layers_replicates,CFRP,5540.0,5399.299559986332,2.539719133820728,-2.539719133820728
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5387.742842200752,0.9241845862311027,-0.9241845862311027
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5851.160948476484,0.13379504221737726,-0.13379504221737726
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,6626.002853591902,3.6498058224239904,-3.6498058224239904
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Wei2014:C-C1-3.0,Wei2014,Wei2014_CFRP_t3,CFRP,1451.0,1341.173177589597,7.569043584452317,-7.569043584452317
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Wei2014:C-C2-3.0,Wei2014,Wei2014_CFRP_t3,CFRP,1555.0,1624.7741359738359,4.487082699282041,4.487082699282041
+NoMohammed52_random_13,NoMohammed52,random,13,quality,GPR_Membrane6_M,Wei2014:C-B2-4.5,Wei2014,Wei2014_BFRP_t4.5,BFRP,1934.0,1850.8675433672422,4.298472421549004,-4.298472421549004

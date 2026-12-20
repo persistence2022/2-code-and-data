@@ -1,0 +1,66 @@
+{
+  "analysis_id": "response_diagnostics",
+  "inputs": "Fixed Main79 data, controlled-pair registry, hierarchical source-held-out predictions and full79 GPR objects",
+  "no_training_or_selection": true,
+  "residuals": {
+    "unique_unit": "63 distinct physical specimens grouped by source and matching descriptors",
+    "pair_unit": "37 adjacent thickness contrasts in 26 exact-control groups and five sources; 11 shared endpoints retain their incidence weights",
+    "e": "predicted minus observed capacity in kN",
+    "common": "m=(e_low+e_high)/2",
+    "difference": "d=e_high-e_low",
+    "identity": "mean((e_low^2+e_high^2)/2)=mean(m^2)+mean(d^2)/4",
+    "summaries": [
+      "unique-specimen capacity MAE/MAPE/RMSE",
+      "pair-equal gain MAE/RMSE/bias",
+      "common RMS and squared fraction",
+      "same-sign endpoint counts",
+      "source-resolved summaries"
+    ],
+    "interpretation": "Descriptive decomposition of existing prediction errors; no causal mechanism or deployable bias correction"
+  },
+  "model_behavior": {
+    "models": [
+      "GPR_Membrane6_N",
+      "GPR_Raw_N"
+    ],
+    "fit": "frozen formal full79 hierarchical",
+    "groups": "all 26 existing exact-control groups, ordered by saved panel_order",
+    "path": "hold every descriptor and category fixed except positive Tf; use only each group's observed minimum-to-maximum thickness",
+    "grid_sizes": [
+      401,
+      801,
+      1601
+    ],
+    "grid_spacing": "uniform in Tf; nested grids",
+    "derivative": "analytic d ln N / d ln Tf from the saved Matern 3/2 kernel; dN/dTf=N*elasticity/Tf",
+    "finite_difference_log_steps": [
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06
+    ],
+    "finite_difference_boundary": "second-order one-sided formula if symmetric perturbation leaves observed interval; all evaluation points stay within interval",
+    "negative_elasticity_tolerance": 1e-08,
+    "prediction_replay_tolerance": {
+      "absolute_kN": 2e-06,
+      "relative": 2e-09
+    },
+    "derivative_comparison": "report all stepwise maximum errors and 401/801/1601 minima, including failures; no retraining or favorable-interval selection",
+    "interpretation": "Model behavior on the finite checked grids, not new experimental validation or proof of global monotonicity"
+  },
+  "engineering_example": {
+    "selection_rule": "first group in the existing complete panel-order registry (Che G01), chosen before evaluation",
+    "thicknesses": "existing minimum and maximum positive measured thicknesses",
+    "report": [
+      "all nine inputs and material family",
+      "source/area convention",
+      "frozen full79 capacities",
+      "gain and DeltaJ ratio",
+      "nearest-record coordinate distance and marginal range flags",
+      "separately labeled existing source-held-out predictions and observations"
+    ],
+    "no_resistance_calibration": true,
+    "interpretation": "Traceable workflow illustration; full79 contains these specimens and is not external validation; no minimum thickness or safety factor"
+  },
+  "implementation": "MATLAB R2024b primary calculations with exported frozen numeric model state; independently coded Python equations and native sklearn prediction checks"
+}

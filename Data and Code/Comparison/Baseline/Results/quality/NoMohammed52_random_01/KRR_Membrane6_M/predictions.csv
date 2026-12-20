@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Tao:C1-1,Tao,Tao_MG_40a5a5517cc5,CFRP,1890.0,1912.7148558868364,1.2018442268167506,1.2018442268167506
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,3909.4474532404843,0.7754453492262892,-0.7754453492262892
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Che:CSC C-1,Che,Che_MG_b572c0fc457f,CFRP,1406.0,1434.3891607033404,2.019143720009975,2.019143720009975
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Lu:CF2t4C50,Lu,Lu_MG_83f7ff58baaa,CFRP,1548.0,1599.4800196114184,3.325582662236326,3.325582662236326
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4718.985159464314,4.912964861367586,4.912964861367586
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5537.322342201363,1.8264498382008831,1.8264498382008831
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,7254.4508025770465,2.0595274392190333,-2.0595274392190333
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Lu:GF1t4C40,Lu,Lu_MG_66295502d2de,GFRP,1355.0,1402.3146546918672,3.4918564348241476,3.4918564348241476
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Wei2014:C-C2-4.5,Wei2014,Wei2014_CFRP_t4.5,CFRP,1963.0,2040.7921350890035,3.9629207890475637,3.9629207890475637
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Wei2014:C-B1-3.0,Wei2014,Wei2014_BFRP_t3,BFRP,1179.0,1347.3726102889848,14.280967793807031,14.280967793807031
+NoMohammed52_random_01,NoMohammed52,random,1,quality,KRR_Membrane6_M,Wei2014:C-B2-3.0,Wei2014,Wei2014_BFRP_t3,BFRP,1391.0,1513.557966578746,8.810781206236218,8.810781206236218

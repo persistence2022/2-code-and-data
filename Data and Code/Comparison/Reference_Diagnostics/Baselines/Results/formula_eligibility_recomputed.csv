@@ -1,0 +1,238 @@
+Formula,UniqueID,SourceGroup,FRPType,Eligible,EligibilityReason,NativeConcrete_MPa,ConcreteInputBasis,FormulaPrediction_kN,Observed_kN,KnownFormulaSourceOverlap,NominalAreaBasisUnresolved
+Ding2018,Tao:C1-1,Tao,CFRP,1,Within inherited native-input/material/loading contract,45.4613647899739,Measured cube; 0.4*fcu^(7/6); MPa,1964.40622061788,1890,1,0
+Ding2018,Tao:C2-1,Tao,CFRP,1,Within inherited native-input/material/loading contract,45.4613647899739,Measured cube; 0.4*fcu^(7/6); MPa,3992.65603821104,3940,1,0
+Ding2018,Tao:C1-2,Tao,CFRP,1,Within inherited native-input/material/loading contract,45.4613647899739,Measured cube; 0.4*fcu^(7/6); MPa,2562.92553449807,2270,1,0
+Ding2018,Tao:C2-2,Tao,CFRP,1,Within inherited native-input/material/loading contract,45.4613647899739,Measured cube; 0.4*fcu^(7/6); MPa,4950.64641147871,4780,1,0
+Ding2018,Che:CSC A-1,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,1349.29815147602,1018,0,0
+Ding2018,Che:CSC B-1,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,1582.91672013419,1186,0,0
+Ding2018,Che:CSC C-1,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,1820.06015574967,1406,0,0
+Ding2018,Che:CSC D-1,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,2060.72845832249,1559,0,0
+Ding2018,Che:CSC E-1,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,2428.34003772671,1891,0,0
+Ding2018,Che:CSC A-2,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,1861.0287310784,1228,0,0
+Ding2018,Che:CSC B-2,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,2102.67438312575,1384,0,0
+Ding2018,Che:CSC C-2,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,2347.84490213044,1714,0,0
+Ding2018,Che:CSC D-2,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,2596.54028809244,1865,0,0
+Ding2018,Che:CSC E-2,Che,CFRP,1,Within inherited native-input/material/loading contract,41.9938840203768,Measured cube; 0.4*fcu^(7/6); MPa,2976.19249258045,2105,0,0
+Ding2018,Lu:CF1t4C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,1309.50217499134,1300,0,0
+Ding2018,Lu:CF2t4C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,1579.57971714896,1440,0,0
+Ding2018,Lu:CF3t4C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,1850.12445959305,1685,0,0
+Ding2018,Lu:CF2t3C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,1393.09716484231,1330,0,0
+Ding2018,Lu:CF2t5C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,1738.83000185653,1650,0,0
+Ding2018,Lu:CF2t4C50,Lu,CFRP,1,Within inherited native-input/material/loading contract,42.1753950219119,Measured cube; 0.4*fcu^(7/6); MPa,1673.63011374167,1548,0,0
+Ding2018,Lu:CF2t4C60,Lu,CFRP,1,Within inherited native-input/material/loading contract,47.4864587152302,Measured cube; 0.4*fcu^(7/6); MPa,1733.69682899571,1658,0,0
+Ding2018,Ding:C3ST1-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,28.9857560938829,Measured cube; 0.4*fcu^(7/6); MPa,4702.24104674271,4498,1,0
+Ding2018,Ding:C3ST1-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,28.9857560938829,Measured cube; 0.4*fcu^(7/6); MPa,4848.03388192879,4504,1,0
+Ding2018,Ding:C3ST2-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,28.9857560938829,Measured cube; 0.4*fcu^(7/6); MPa,5621.08833585317,5540,1,0
+Ding2018,Ding:C3ST2-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,28.9857560938829,Measured cube; 0.4*fcu^(7/6); MPa,5609.21584848878,5438,1,0
+Ding2018,Ding:C3ST3-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,28.9857560938829,Measured cube; 0.4*fcu^(7/6); MPa,6613.3178155606,6469,1,0
+Ding2018,Ding:C5ST1-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,5789.53186792083,5647,1,0
+Ding2018,Ding:C5ST1-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,5798.42154571061,5859,1,0
+Ding2018,Ding:C5ST1-C,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,5860.61525811198,6067,1,0
+Ding2018,Ding:C5ST2-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,6702.72420057981,6877,1,0
+Ding2018,Ding:C5ST2-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,6709.15976832623,6888,1,0
+Ding2018,Ding:C5ST3-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,7615.90258416452,7407,1,0
+Ding2018,Ding:C5ST3-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,45.0945300999794,Measured cube; 0.4*fcu^(7/6); MPa,7656.49822893191,7309,1,0
+Ding2018,Lu:GF1t4C40,Lu,GFRP,0,FRP family outside original scope; ,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1355,0,0
+Ding2018,Lu:GF2t4C40,Lu,GFRP,0,FRP family outside original scope; ,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1693,0,0
+Ding2018,Lu:GF3t4C40,Lu,GFRP,0,FRP family outside original scope; ,33.8595141788656,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1845,0,0
+Ding2018,Mohammed2025:CF1t1.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,627,0,1
+Ding2018,Mohammed2025:CF2t1.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,760,0,1
+Ding2018,Mohammed2025:CF3t1.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,855,0,1
+Ding2018,Mohammed2025:CF1t2.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,802,0,1
+Ding2018,Mohammed2025:CF2t2.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,839,0,1
+Ding2018,Mohammed2025:CF3t2.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,951,0,1
+Ding2018,Mohammed2025:CF1t3.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,809,0,1
+Ding2018,Mohammed2025:CF2t3.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,872,0,1
+Ding2018,Mohammed2025:CF3t3.8C20,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,953,0,1
+Ding2018,Mohammed2025:CF1t1.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,779,0,1
+Ding2018,Mohammed2025:CF2t1.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,912,0,1
+Ding2018,Mohammed2025:CF3t1.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,969,0,1
+Ding2018,Mohammed2025:CF1t2.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,858,0,1
+Ding2018,Mohammed2025:CF2t2.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1045,0,1
+Ding2018,Mohammed2025:CF3t2.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1082,0,1
+Ding2018,Mohammed2025:CF1t3.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,935,0,1
+Ding2018,Mohammed2025:CF2t3.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1034,0,1
+Ding2018,Mohammed2025:CF3t3.8C30,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1169,0,1
+Ding2018,Mohammed2025:CF1t1.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,807,0,1
+Ding2018,Mohammed2025:CF2t1.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,940,0,1
+Ding2018,Mohammed2025:CF3t1.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,988,0,1
+Ding2018,Mohammed2025:CF1t2.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,905,0,1
+Ding2018,Mohammed2025:CF2t2.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1073,0,1
+Ding2018,Mohammed2025:CF3t2.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1101,0,1
+Ding2018,Mohammed2025:CF1t3.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1132,0,1
+Ding2018,Mohammed2025:CF2t3.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1168,0,1
+Ding2018,Mohammed2025:CF3t3.8C40,Mohammed2025,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1240,0,1
+Ding2018,Wei2014:C-C1-3.0,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1451,1,0
+Ding2018,Wei2014:C-C2-3.0,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1555,1,0
+Ding2018,Wei2014:C-C1-4.5,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1806,1,0
+Ding2018,Wei2014:C-C2-4.5,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1963,1,0
+Ding2018,Wei2014:C-C1-6.0,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1876,1,0
+Ding2018,Wei2014:C-C2-6.0,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2312,1,0
+Ding2018,Wei2014:C-C1-7.5,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2091,1,0
+Ding2018,Wei2014:C-C2-7.5,Wei2014,CFRP,0,Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2363,1,0
+Ding2018,Wei2014:C-B1-3.0,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1179,1,0
+Ding2018,Wei2014:C-B2-3.0,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1391,1,0
+Ding2018,Wei2014:C-B1-4.5,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1689,1,0
+Ding2018,Wei2014:C-B2-4.5,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,1934,1,0
+Ding2018,Wei2014:C-B1-6.0,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2041,1,0
+Ding2018,Wei2014:C-B2-6.0,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2190,1,0
+Ding2018,Wei2014:C-B1-7.5,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2169,1,0
+Ding2018,Wei2014:C-B2-7.5,Wei2014,BFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Measured cube; 0.4*fcu^(7/6); MPa,NaN,2265,1,0
+Hassanein2023,Tao:C1-1,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder,1805.69741645102,1890,1,0
+Hassanein2023,Tao:C2-1,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder,3641.22999309508,3940,1,0
+Hassanein2023,Tao:C1-2,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder,2075.17335024279,2270,1,0
+Hassanein2023,Tao:C2-2,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder,4101.32085107293,4780,1,0
+Hassanein2023,Che:CSC A-1,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1251.13330466226,1018,1,0
+Hassanein2023,Che:CSC B-1,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1514.15307695141,1186,1,0
+Hassanein2023,Che:CSC C-1,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1748.49633749911,1406,1,0
+Hassanein2023,Che:CSC D-1,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1966.66297757065,1559,1,0
+Hassanein2023,Che:CSC E-1,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,2275.44536095694,1891,1,0
+Hassanein2023,Che:CSC A-2,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1449.51194269118,1228,1,0
+Hassanein2023,Che:CSC B-2,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1762.03192224032,1384,1,0
+Hassanein2023,Che:CSC C-2,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,2034.19535320941,1714,1,0
+Hassanein2023,Che:CSC D-2,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,2283.25007374635,1865,1,0
+Hassanein2023,Che:CSC E-2,Che,CFRP,1,Within inherited native-input/material/loading contract,45.7934870354381,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,2629.8731627105,2105,1,0
+Hassanein2023,Lu:CF1t4C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1283.72941063068,1300,1,0
+Hassanein2023,Lu:CF2t4C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1468.99280209966,1440,1,0
+Hassanein2023,Lu:CF3t4C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1608.46784833791,1685,1,0
+Hassanein2023,Lu:CF2t3C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1282.69030420995,1330,1,0
+Hassanein2023,Lu:CF2t5C40,Lu,CFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1611.58732689696,1650,1,0
+Hassanein2023,Lu:CF2t4C50,Lu,CFRP,1,Within inherited native-input/material/loading contract,45.9804964525719,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1563.53648050059,1548,1,0
+Hassanein2023,Lu:CF2t4C60,Lu,CFRP,1,Within inherited native-input/material/loading contract,51.430742148326,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1623.28824218141,1658,1,0
+Hassanein2023,Ding:C3ST1-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,32.242792725089,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,4634.53164800617,4498,1,0
+Hassanein2023,Ding:C3ST1-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,32.242792725089,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,4775.71951696077,4504,1,0
+Hassanein2023,Ding:C3ST2-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,32.242792725089,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,5263.61630066552,5540,1,0
+Hassanein2023,Ding:C3ST2-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,32.242792725089,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,5255.13358514742,5438,1,0
+Hassanein2023,Ding:C3ST3-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,32.242792725089,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,5830.74574496676,6469,1,0
+Hassanein2023,Ding:C5ST1-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,5605.61263063403,5647,1,0
+Hassanein2023,Ding:C5ST1-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,5614.39549812746,5859,1,0
+Hassanein2023,Ding:C5ST1-C,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,5675.45746955795,6067,1,0
+Hassanein2023,Ding:C5ST2-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,6236.67839743185,6877,1,0
+Hassanein2023,Ding:C5ST2-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,6236.45706772521,6888,1,0
+Hassanein2023,Ding:C5ST3-A,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,6700.45566010787,7407,1,0
+Hassanein2023,Ding:C5ST3-B,Ding,CFRP,1,Within inherited native-input/material/loading contract,48.9812088255564,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,6738.33029611684,7309,1,0
+Hassanein2023,Lu:GF1t4C40,Lu,GFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1249.9852913733,1355,1,0
+Hassanein2023,Lu:GF2t4C40,Lu,GFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1405.51241961367,1693,1,0
+Hassanein2023,Lu:GF3t4C40,Lu,GFRP,1,Within inherited native-input/material/loading contract,37.3567126214287,Measured cube; [0.76+0.2*log10(fcu/19.6)]*fcu; MPa,1520.14034396984,1845,1,0
+Hassanein2023,Mohammed2025:CF1t1.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1026.66887166165,627,0,1
+Hassanein2023,Mohammed2025:CF2t1.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1281.06968061503,760,0,1
+Hassanein2023,Mohammed2025:CF3t1.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1472.59464574966,855,0,1
+Hassanein2023,Mohammed2025:CF1t2.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1230.31704955809,802,0,1
+Hassanein2023,Mohammed2025:CF2t2.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1527.82030640388,839,0,1
+Hassanein2023,Mohammed2025:CF3t2.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1751.79483356535,951,0,1
+Hassanein2023,Mohammed2025:CF1t3.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1375.73743051633,809,0,1
+Hassanein2023,Mohammed2025:CF2t3.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1698.06665099606,872,0,1
+Hassanein2023,Mohammed2025:CF3t3.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder,1940.73133814164,953,0,1
+Hassanein2023,Mohammed2025:CF1t1.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1092.36942228396,779,0,1
+Hassanein2023,Mohammed2025:CF2t1.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1346.77023123734,912,0,1
+Hassanein2023,Mohammed2025:CF3t1.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1538.29519637197,969,0,1
+Hassanein2023,Mohammed2025:CF1t2.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1292.60494795277,858,0,1
+Hassanein2023,Mohammed2025:CF2t2.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1590.10820479856,1045,0,1
+Hassanein2023,Mohammed2025:CF3t2.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1814.08273196003,1082,0,1
+Hassanein2023,Mohammed2025:CF1t3.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1433.60676396047,935,0,1
+Hassanein2023,Mohammed2025:CF2t3.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1755.9359844402,1034,0,1
+Hassanein2023,Mohammed2025:CF3t3.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder,1998.60067158579,1169,0,1
+Hassanein2023,Mohammed2025:CF1t1.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1171.21008303072,807,0,1
+Hassanein2023,Mohammed2025:CF2t1.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1425.6108919841,940,0,1
+Hassanein2023,Mohammed2025:CF3t1.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1617.13585711873,988,0,1
+Hassanein2023,Mohammed2025:CF1t2.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1367.35042602638,905,0,1
+Hassanein2023,Mohammed2025:CF2t2.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1664.85368287217,1073,0,1
+Hassanein2023,Mohammed2025:CF3t2.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1888.82821003364,1101,0,1
+Hassanein2023,Mohammed2025:CF1t3.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1503.04996409344,1132,0,1
+Hassanein2023,Mohammed2025:CF2t3.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,1825.37918457318,1168,0,1
+Hassanein2023,Mohammed2025:CF3t3.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder,2068.04387171876,1240,0,1
+Hassanein2023,Wei2014:C-C1-3.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,31.2,Direct reported cylinder,1426.1407547122,1451,1,0
+Hassanein2023,Wei2014:C-C2-3.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,31.2,Direct reported cylinder,1653.61090000902,1555,1,0
+Hassanein2023,Wei2014:C-C1-4.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder,1756.51301958631,1806,1,0
+Hassanein2023,Wei2014:C-C2-4.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder,2018.3040263475,1963,1,0
+Hassanein2023,Wei2014:C-C1-6.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder,2009.98155113429,1876,1,0
+Hassanein2023,Wei2014:C-C2-6.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder,2294.89709070425,2312,1,0
+Hassanein2023,Wei2014:C-C1-7.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder,2238.96894545504,2091,1,0
+Hassanein2023,Wei2014:C-C2-7.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder,2539.52405238382,2363,1,0
+Hassanein2023,Wei2014:C-B1-3.0,Wei2014,BFRP,0,FRP family outside original scope; ,31.2,Direct reported cylinder,NaN,1179,1,0
+Hassanein2023,Wei2014:C-B2-3.0,Wei2014,BFRP,0,FRP family outside original scope; ,31.2,Direct reported cylinder,NaN,1391,1,0
+Hassanein2023,Wei2014:C-B1-4.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder,NaN,1689,1,0
+Hassanein2023,Wei2014:C-B2-4.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder,NaN,1934,1,0
+Hassanein2023,Wei2014:C-B1-6.0,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder,NaN,2041,1,0
+Hassanein2023,Wei2014:C-B2-6.0,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder,NaN,2190,1,0
+Hassanein2023,Wei2014:C-B1-7.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder,NaN,2169,1,0
+Hassanein2023,Wei2014:C-B2-7.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder,NaN,2265,1,0
+Tao2007,Tao:C1-1,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder; no inferred cylinder,1649.11549042153,1890,1,0
+Tao2007,Tao:C2-1,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder; no inferred cylinder,3478.51163058901,3940,1,0
+Tao2007,Tao:C1-2,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder; no inferred cylinder,2053.99620275224,2270,1,0
+Tao2007,Tao:C2-2,Tao,CFRP,1,Within inherited native-input/material/loading contract,46,Direct reported cylinder; no inferred cylinder,4126.56394191714,4780,1,0
+Tao2007,Che:CSC A-1,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1018,0,0
+Tao2007,Che:CSC B-1,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1186,0,0
+Tao2007,Che:CSC C-1,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1406,0,0
+Tao2007,Che:CSC D-1,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1559,0,0
+Tao2007,Che:CSC E-1,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1891,0,0
+Tao2007,Che:CSC A-2,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1228,0,0
+Tao2007,Che:CSC B-2,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1384,0,0
+Tao2007,Che:CSC C-2,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1714,0,0
+Tao2007,Che:CSC D-2,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1865,0,0
+Tao2007,Che:CSC E-2,Che,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,2105,0,0
+Tao2007,Lu:CF1t4C40,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1300,0,0
+Tao2007,Lu:CF2t4C40,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1440,0,0
+Tao2007,Lu:CF3t4C40,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1685,0,0
+Tao2007,Lu:CF2t3C40,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1330,0,0
+Tao2007,Lu:CF2t5C40,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1650,0,0
+Tao2007,Lu:CF2t4C50,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1548,0,0
+Tao2007,Lu:CF2t4C60,Lu,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1658,0,0
+Tao2007,Ding:C3ST1-A,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,4498,0,0
+Tao2007,Ding:C3ST1-B,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,4504,0,0
+Tao2007,Ding:C3ST2-A,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,5540,0,0
+Tao2007,Ding:C3ST2-B,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,5438,0,0
+Tao2007,Ding:C3ST3-A,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,6469,0,0
+Tao2007,Ding:C5ST1-A,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,5647,0,0
+Tao2007,Ding:C5ST1-B,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,5859,0,0
+Tao2007,Ding:C5ST1-C,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,6067,0,0
+Tao2007,Ding:C5ST2-A,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,6877,0,0
+Tao2007,Ding:C5ST2-B,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,6888,0,0
+Tao2007,Ding:C5ST3-A,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,7407,0,0
+Tao2007,Ding:C5ST3-B,Ding,CFRP,0,Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,7309,0,0
+Tao2007,Lu:GF1t4C40,Lu,GFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1355,0,0
+Tao2007,Lu:GF2t4C40,Lu,GFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1693,0,0
+Tao2007,Lu:GF3t4C40,Lu,GFRP,0,FRP family outside original scope; Native concrete/material input unavailable; ,NaN,Direct reported cylinder; no inferred cylinder,NaN,1845,0,0
+Tao2007,Mohammed2025:CF1t1.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,1052.32929769002,627,0,1
+Tao2007,Mohammed2025:CF2t1.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,1720.55616475373,760,0,1
+Tao2007,Mohammed2025:CF3t1.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,2392.87593642565,855,0,1
+Tao2007,Mohammed2025:CF1t2.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,1163.28386316497,802,0,1
+Tao2007,Mohammed2025:CF2t2.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,1825.49175286365,839,0,1
+Tao2007,Mohammed2025:CF3t2.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,2491.79254717056,951,0,1
+Tao2007,Mohammed2025:CF1t3.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,1266.66320470108,809,0,1
+Tao2007,Mohammed2025:CF2t3.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,1916.83313966975,872,0,1
+Tao2007,Mohammed2025:CF3t3.8C20,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,19.3,Direct reported cylinder; no inferred cylinder,2571.09597924663,953,0,1
+Tao2007,Mohammed2025:CF1t1.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,1123.60418101834,779,0,1
+Tao2007,Mohammed2025:CF2t1.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,1791.83104808205,912,0,1
+Tao2007,Mohammed2025:CF3t1.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,2464.15081975396,969,0,1
+Tao2007,Mohammed2025:CF1t2.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,1233.26873000991,858,0,1
+Tao2007,Mohammed2025:CF2t2.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,1895.47661970859,1045,0,1
+Tao2007,Mohammed2025:CF3t2.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,2561.7774140155,1082,0,1
+Tao2007,Mohammed2025:CF1t3.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,1334.10338149661,935,0,1
+Tao2007,Mohammed2025:CF2t3.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,1984.27331646528,1034,0,1
+Tao2007,Mohammed2025:CF3t3.8C30,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,26.8,Direct reported cylinder; no inferred cylinder,2638.53615604216,1169,0,1
+Tao2007,Mohammed2025:CF1t1.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,1209.13404101232,807,0,1
+Tao2007,Mohammed2025:CF2t1.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,1877.36090807603,940,0,1
+Tao2007,Mohammed2025:CF3t1.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,2549.68067974795,988,0,1
+Tao2007,Mohammed2025:CF1t2.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,1317.25057022383,905,0,1
+Tao2007,Mohammed2025:CF2t2.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,1979.45845992252,1073,0,1
+Tao2007,Mohammed2025:CF3t2.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,2645.75925422943,1101,0,1
+Tao2007,Mohammed2025:CF1t3.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,1415.03159365125,1132,0,1
+Tao2007,Mohammed2025:CF2t3.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,2065.20152861992,1168,0,1
+Tao2007,Mohammed2025:CF3t3.8C40,Mohammed2025,CFRP,1,Within inherited native-input/material/loading contract,35.8,Direct reported cylinder; no inferred cylinder,2719.4643681968,1240,0,1
+Tao2007,Wei2014:C-C1-3.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,31.2,Direct reported cylinder; no inferred cylinder,1150.68989490712,1451,0,0
+Tao2007,Wei2014:C-C2-3.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,31.2,Direct reported cylinder; no inferred cylinder,1368.15146287481,1555,0,0
+Tao2007,Wei2014:C-C1-4.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder; no inferred cylinder,1477.03986155668,1806,0,0
+Tao2007,Wei2014:C-C2-4.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder; no inferred cylinder,1694.50142952437,1963,0,0
+Tao2007,Wei2014:C-C1-6.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder; no inferred cylinder,1775.67692641054,1876,0,0
+Tao2007,Wei2014:C-C2-6.0,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder; no inferred cylinder,1993.13849437823,2312,0,0
+Tao2007,Wei2014:C-C1-7.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder; no inferred cylinder,2097.3797559684,2091,0,0
+Tao2007,Wei2014:C-C2-7.5,Wei2014,CFRP,1,Within inherited native-input/material/loading contract,34.7,Direct reported cylinder; no inferred cylinder,2314.84132393609,2363,0,0
+Tao2007,Wei2014:C-B1-3.0,Wei2014,BFRP,0,FRP family outside original scope; ,31.2,Direct reported cylinder; no inferred cylinder,NaN,1179,0,0
+Tao2007,Wei2014:C-B2-3.0,Wei2014,BFRP,0,FRP family outside original scope; ,31.2,Direct reported cylinder; no inferred cylinder,NaN,1391,0,0
+Tao2007,Wei2014:C-B1-4.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder; no inferred cylinder,NaN,1689,0,0
+Tao2007,Wei2014:C-B2-4.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder; no inferred cylinder,NaN,1934,0,0
+Tao2007,Wei2014:C-B1-6.0,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder; no inferred cylinder,NaN,2041,0,0
+Tao2007,Wei2014:C-B2-6.0,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder; no inferred cylinder,NaN,2190,0,0
+Tao2007,Wei2014:C-B1-7.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder; no inferred cylinder,NaN,2169,0,0
+Tao2007,Wei2014:C-B2-7.5,Wei2014,BFRP,0,FRP family outside original scope; ,34.7,Direct reported cylinder; no inferred cylinder,NaN,2265,0,0

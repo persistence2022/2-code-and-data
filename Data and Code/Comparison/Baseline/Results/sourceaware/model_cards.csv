@@ -1,0 +1,13 @@
+task,cohort,scheme,model,selected_inner_MAPE,parameters,selected_warning_count
+Main79_source_Che,Main79,source,GPR_Membrane6_M,34.39459783998061,"{""kernel"": ""rbf"", ""length_scale_initial"": 0.2835443204106504, ""ard"": true, ""noise_initial"": 0.00014847363115353293}",1
+Main79_source_Che,Main79,source,GPR_Raw_N,15.198231629762393,"{""kernel"": ""matern32"", ""length_scale_initial"": 5.372325814927528, ""ard"": true, ""noise_initial"": 0.10607171352477983}",4
+Main79_source_Ding,Main79,source,GPR_Membrane6_M,39.81076760974136,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.306107290099836, ""ard"": false, ""noise_initial"": 0.07814796389576846}",0
+Main79_source_Ding,Main79,source,GPR_Raw_N,21.69948704316675,"{""kernel"": ""matern32"", ""length_scale_initial"": 3.148416186621612, ""ard"": false, ""noise_initial"": 0.025706087908548246}",0
+Main79_source_Lu,Main79,source,GPR_Membrane6_M,41.22863265701445,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.28301584897261006, ""ard"": true, ""noise_initial"": 0.008101774546676169}",3
+Main79_source_Lu,Main79,source,GPR_Raw_N,13.174945430643621,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.2517997785117895, ""ard"": true, ""noise_initial"": 0.019896578327835646}",3
+Main79_source_Mohammed2025,Main79,source,GPR_Membrane6_M,9.226972653091117,"{""kernel"": ""matern52"", ""length_scale_initial"": 0.5244934334031274, ""ard"": true, ""noise_initial"": 0.0031908990291178736}",3
+Main79_source_Mohammed2025,Main79,source,GPR_Raw_N,18.527517763458306,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.292029247501894, ""ard"": true, ""noise_initial"": 0.0001464928930563728}",2
+Main79_source_Tao,Main79,source,GPR_Membrane6_M,41.04779589948405,"{""kernel"": ""matern32"", ""length_scale_initial"": 4.031641954945577, ""ard"": true, ""noise_initial"": 4.6964027496183295e-05}",2
+Main79_source_Tao,Main79,source,GPR_Raw_N,23.191519721384644,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.1668897879257495, ""ard"": false, ""noise_initial"": 1.2680825725407473e-05}",0
+Main79_source_Wei2014,Main79,source,GPR_Membrane6_M,37.1067374735681,"{""kernel"": ""rbf"", ""length_scale_initial"": 4.399624423341393, ""ard"": false, ""noise_initial"": 0.24399973566589503}",0
+Main79_source_Wei2014,Main79,source,GPR_Raw_N,7.216998281125304,"{""kernel"": ""rbf"", ""length_scale_initial"": 0.6226016767659367, ""ard"": true, ""noise_initial"": 1.1240886561134961e-05}",4

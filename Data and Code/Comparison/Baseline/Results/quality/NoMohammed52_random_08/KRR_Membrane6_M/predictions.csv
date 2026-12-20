@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,3823.6170754187638,2.9538813345491466,-2.9538813345491466
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Tao:C1-2,Tao,Tao_MG_40a5a5517cc5,CFRP,2270.0,2203.914009416226,2.9112771182279396,-2.9112771182279396
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Che:CSC B-1,Che,Che_MG_07b405db3add,CFRP,1186.0,1154.0292985943015,2.6956746547806443,-2.6956746547806443
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Lu:CF1t4C40,Lu,Lu_MG_211a0180414d,CFRP,1300.0,1311.6491647820899,0.8960895986223072,0.8960895986223072
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Lu:CF2t4C50,Lu,Lu_MG_83f7ff58baaa,CFRP,1548.0,1573.7899919177876,1.666020149727876,1.666020149727876
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5609.876612627707,3.1606585624808226,3.1606585624808226
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5828.233371953958,0.5251173928322528,-0.5251173928322528
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Ding:C5ST2-B,Ding,Ding_C5_all_layers_replicates,CFRP,6888.0,6698.261751960554,2.754620325775936,-2.754620325775936
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Lu:GF1t4C40,Lu,Lu_MG_66295502d2de,GFRP,1355.0,1420.6081015247328,4.8419263117883915,4.8419263117883915
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Wei2014:C-C1-6.0,Wei2014,Wei2014_CFRP_t6,CFRP,1876.0,2067.2194958390273,10.192936878412961,10.192936878412961
+NoMohammed52_random_08,NoMohammed52,random,8,quality,KRR_Membrane6_M,Wei2014:C-B2-7.5,Wei2014,Wei2014_BFRP_t7.5,BFRP,2265.0,2282.75615651587,0.7839362700163388,0.7839362700163388

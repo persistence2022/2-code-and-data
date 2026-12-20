@@ -1,0 +1,5 @@
+Panel,Model,Label,ModelOrder,Metric,Value,Analysis,SourceFile,SourceSHA256,Cohort,Scheme,N_pairs
+c,GPR_Raw_N,Raw N,1,gain_MAE_kN,68.005005350764932,representation,Baseline/Results/analysis/increment_summary.csv,9027ed4cce8f42b2a7a1d87e8f1d8e237febe0d2eed2062c529bc24abb772158,Main79,source,37
+c,GPR_Pi7_N,Pi7 N,2,gain_MAE_kN,73.169995660382654,representation,Baseline/Results/analysis/increment_summary.csv,9027ed4cce8f42b2a7a1d87e8f1d8e237febe0d2eed2062c529bc24abb772158,Main79,source,37
+c,GPR_Membrane6_M,Mem6 M,3,gain_MAE_kN,405.3728499602023,representation,Baseline/Results/analysis/increment_summary.csv,9027ed4cce8f42b2a7a1d87e8f1d8e237febe0d2eed2062c529bc24abb772158,Main79,source,37
+c,GPR_Membrane6_N,Mem6 N,4,gain_MAE_kN,86.819801035891842,dimensional_reference,Baseline/Extensions/membrane_reference/Results/analysis/increment_summary.csv,c67dfe148649bfb371af1ac1c9d12f8b526b5405414aa64e548ebdde96c95d97,Main79,source,37

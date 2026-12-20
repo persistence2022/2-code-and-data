@@ -1,0 +1,57 @@
+field,role,note,model_use
+UniqueID,identity_provenance_or_scope,Publication and specimen key for linking observations and predictions.,Provenance or secondary analysis
+SourceGroup,identity_provenance_or_scope,Publication or experimental programme defining a source holdout.,Grouping
+SpecimenID,identity_provenance_or_scope,Specimen designation retained from the experimental source.,Provenance or secondary analysis
+D,literature_transcribed_observation_or_original_material_descriptor,Outer diameter of the steel tube.,Continuous input
+ts,literature_transcribed_observation_or_original_material_descriptor,Steel wall thickness.,Continuous input
+L,literature_transcribed_observation_or_original_material_descriptor,Specimen length.,Continuous input
+Tf,derived_or_source_selected_coordinate,"Total nominal jacket thickness, nf multiplied by tf.",Continuous input
+nf,literature_transcribed_observation_or_original_material_descriptor,FRP layer count.,Provenance or secondary analysis
+tf,literature_transcribed_observation_or_original_material_descriptor,Nominal thickness of one FRP ply.,Provenance or secondary analysis
+fy,literature_transcribed_observation_or_original_material_descriptor,Steel yield strength.,Continuous input
+NativeFC,derived_or_source_selected_coordinate,Concrete strength in the model. A cube strength in MPa is converted as 0.4 times its value raised to the power 7/6. A direct cylinder measurement enters unchanged.,Continuous input
+NativeFC_Hassanein2023,derived_or_source_selected_coordinate,"Reported cylinder strength, or Hassanein cube conversion if cylinder absent.",Provenance or secondary analysis
+NativeFC_Ding2018,derived_or_source_selected_coordinate,Concrete strength from the reported cube strength in MPa raised to the power 7/6 and multiplied by 0.4. Available for 36 columns.,Provenance or secondary analysis
+NativeFC_Tao2007,derived_or_source_selected_coordinate,Direct cylinder strength for the 20 observations used for the Tao comparison.,Provenance or secondary analysis
+NativeF,literature_transcribed_observation_or_original_material_descriptor,Coupon or supplier FRP tensile strength on the adopted nominal area basis.,Continuous input
+Ef,literature_transcribed_observation_or_original_material_descriptor,FRP tensile elastic modulus on the source nominal area convention.,Continuous input
+Es,literature_transcribed_observation_or_original_material_descriptor,Steel elastic modulus.,Continuous input
+NuTest,literature_transcribed_observation_or_original_material_descriptor,Peak or ultimate axial load for the physical column.,Response
+FRPType,identity_provenance_or_scope,"CFRP, GFRP or BFRP family.",Fibre family indicator
+ReportedCube_MPa,literature_transcribed_observation_or_original_material_descriptor,Reported cube strength where available.,Provenance or secondary analysis
+ReportedCylinder_MPa,literature_transcribed_observation_or_original_material_descriptor,Cylinder strength is reported for 47 columns. It defines NativeFC for 43 columns. The four Tao columns use cube conversion in the common coordinate.,Provenance or secondary analysis
+SourceDOI,identity_provenance_or_scope,DOI of the report for the physical test programme.,Provenance or secondary analysis
+SourceURL,identity_provenance_or_scope,Recorded publication or author-access location.,Provenance or secondary analysis
+SourceLocator,identity_provenance_or_scope,"Source page, section or table locator used for the transcribed row.",Provenance or secondary analysis
+ConcreteInputContract,identity_provenance_or_scope,Rule defining the common concrete-strength coordinate.,Provenance or secondary analysis
+HassConcreteInputContract,identity_provenance_or_scope,Concrete input convention for the native Hassanein expression.,Provenance or secondary analysis
+DingNativeInputAvailable,identity_provenance_or_scope,Measured cube data permit the native Ding concrete definition.,Provenance or secondary analysis
+DingOriginalMaterialScope,identity_provenance_or_scope,FRP family belongs to the adopted native Ding material scope.,Provenance or secondary analysis
+EndpointClass,identity_provenance_or_scope,Classification of the adopted reported capacity endpoint.,Provenance or secondary analysis
+EndpointDefinition,identity_provenance_or_scope,Source interpretation of the response endpoint.,Provenance or secondary analysis
+PeakCompatible63,identity_provenance_or_scope,Endpoint indicator in the source table. The active response is NuTest.,Provenance or secondary analysis
+NuPeakSensitivity_kN,identity_provenance_or_scope,Load used for the alternative endpoint comparison.,Provenance or secondary analysis
+PeakSensitivityBasis,identity_provenance_or_scope,Reason and source for the peak sensitivity value.,Provenance or secondary analysis
+NoPreloadBasis,identity_provenance_or_scope,Loading conditions used to identify columns jacketed without a sustained preload.,Provenance or secondary analysis
+N0InterpretationOnly,identity_provenance_or_scope,Indicates an inferred preload value when true.,Provenance or secondary analysis
+PreviouslyExposedOutcome,identity_provenance_or_scope,Whether the measurement had already been used in model development or assessment.,Provenance or secondary analysis
+NewIndependentConfirmation,identity_provenance_or_scope,Indicator for an independent confirmation cohort. All values are false for the 79 original columns.,Provenance or secondary analysis
+StressRole,identity_provenance_or_scope,Physical basis of the reported FRP strength.,Provenance or secondary analysis
+SourceQualityFlags,identity_provenance_or_scope,Source conventions for material properties and loads.,Provenance or secondary analysis
+MeasuredMaterialSD_available,identity_provenance_or_scope,Whether a measured material standard deviation was recovered.,Provenance or secondary analysis
+IndependentCampaignID,identity_provenance_or_scope,"Available campaign identity, represented by the publication source.",Provenance or secondary analysis
+MaterialGeometryGroupKey,identity_provenance_or_scope,"Source, fibre family, geometry and materials with jacket thickness omitted.",Provenance or secondary analysis
+MaterialGeometryGroup,identity_provenance_or_scope,Identifier of the material and geometry combination.,Provenance or secondary analysis
+ExactDescriptorReplicateGroup,identity_provenance_or_scope,Key for specimens with identical recorded descriptors.,Provenance or secondary analysis
+ConservativeSeriesGroup,identity_provenance_or_scope,Grouping for the series holdout.,Provenance or secondary analysis
+ConservativeSeriesBasis,identity_provenance_or_scope,Combination of properties defining a series.,Provenance or secondary analysis
+SeriesGroup,identity_provenance_or_scope,"Grouping used for series holdouts. Columns with the same source, material and geometry may differ in jacket thickness.",Grouping
+ObservationUnit,identity_provenance_or_scope,Experimental unit represented by the row.,Provenance or secondary analysis
+ReplicateCount,identity_provenance_or_scope,Physical observation multiplicity recorded for the source row.,Provenance or secondary analysis
+AdmissionScope,identity_provenance_or_scope,Indicator for the 16 Wei columns in the original cohort.,Provenance or secondary analysis
+LoadingCondition,identity_provenance_or_scope,Separate loading description where reported. NoPreloadBasis identifies the experimental condition.,Provenance or secondary analysis
+TestSeating,identity_provenance_or_scope,Recorded seating information where available.,Provenance or secondary analysis
+FRPStrengthContract,identity_provenance_or_scope,Origin and nominal area basis of the FRP tensile strength.,Provenance or secondary analysis
+MainPeakEligible,identity_provenance_or_scope,Eligibility for the 79-column capacity analysis.,Provenance or secondary analysis
+RawNuOriginal_kN,literature_transcribed_observation_or_original_material_descriptor,Transcribed axial capacity before endpoint selection.,Provenance or secondary analysis
+TargetPeak_kN,literature_transcribed_observation_or_original_material_descriptor,Peak axial capacity used in the analysis.,Provenance or secondary analysis

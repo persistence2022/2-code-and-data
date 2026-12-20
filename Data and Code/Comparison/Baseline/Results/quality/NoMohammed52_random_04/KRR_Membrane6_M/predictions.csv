@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Tao:C1-2,Tao,Tao_MG_40a5a5517cc5,CFRP,2270.0,2244.7166313541425,1.113804786161121,-1.113804786161121
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Che:CSC B-1,Che,Che_MG_07b405db3add,CFRP,1186.0,1161.0015478685532,2.107795289329406,-2.107795289329406
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Che:CSC E-1,Che,Che_MG_f3c659aaf29d,CFRP,1891.0,1719.4151365452803,9.073763271005797,-9.073763271005797
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Che:CSC D-2,Che,Che_MG_cfa3b0644c04,CFRP,1865.0,1886.454149649763,1.150356549585152,1.150356549585152
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Che:CSC E-2,Che,Che_MG_f3c659aaf29d,CFRP,2105.0,2061.092083272599,2.085886780399082,-2.085886780399082
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5626.437421753079,3.465197163535838,3.465197163535838
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Ding:C5ST1-B,Ding,Ding_C5_all_layers_replicates,CFRP,5859.0,5839.211107848906,0.3377520421760316,-0.3377520421760316
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Lu:GF3t4C40,Lu,Lu_MG_66295502d2de,GFRP,1845.0,1933.516463807,4.797640314742546,4.797640314742546
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Wei2014:C-C2-4.5,Wei2014,Wei2014_CFRP_t4.5,CFRP,1963.0,2174.3918457437385,10.768815371560802,10.768815371560802
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Wei2014:C-B2-3.0,Wei2014,Wei2014_BFRP_t3,BFRP,1391.0,1422.4334457998166,2.259773242258567,2.259773242258567
+NoMohammed52_random_04,NoMohammed52,random,4,quality,KRR_Membrane6_M,Wei2014:C-B2-6.0,Wei2014,Wei2014_BFRP_t6,BFRP,2190.0,2144.7082008297803,2.0681186835716736,-2.0681186835716736

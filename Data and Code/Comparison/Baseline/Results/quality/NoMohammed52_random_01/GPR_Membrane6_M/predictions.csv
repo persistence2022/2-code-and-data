@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Tao:C1-1,Tao,Tao_MG_40a5a5517cc5,CFRP,1890.0,1857.8678976421943,1.7001112358627335,-1.7001112358627335
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,3906.5074594013604,0.8500644821989756,-0.8500644821989756
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Che:CSC C-1,Che,Che_MG_b572c0fc457f,CFRP,1406.0,1379.180944558874,1.9074719374911786,-1.9074719374911786
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Lu:CF2t4C50,Lu,Lu_MG_83f7ff58baaa,CFRP,1548.0,1497.2649756289234,3.277456354720709,-3.277456354720709
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4447.748894502794,1.1171877611650838,-1.1171877611650838
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5462.739523522979,0.454937909580333,0.454937909580333
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,7461.471318369957,0.7354032451728942,0.7354032451728942
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Lu:GF1t4C40,Lu,Lu_MG_66295502d2de,GFRP,1355.0,1387.8758594598078,2.4262626907607165,2.4262626907607165
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Wei2014:C-C2-4.5,Wei2014,Wei2014_CFRP_t4.5,CFRP,1963.0,2070.2003695655626,5.461047863757651,5.461047863757651
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Wei2014:C-B1-3.0,Wei2014,Wei2014_BFRP_t3,BFRP,1179.0,1336.4316480308646,13.35298117310133,13.35298117310133
+NoMohammed52_random_01,NoMohammed52,random,1,quality,GPR_Membrane6_M,Wei2014:C-B2-3.0,Wei2014,Wei2014_BFRP_t3,BFRP,1391.0,1491.60103845181,7.2322817003457995,7.2322817003457995

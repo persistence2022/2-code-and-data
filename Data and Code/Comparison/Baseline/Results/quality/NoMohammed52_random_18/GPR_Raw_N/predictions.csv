@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Che:CSC E-1,Che,Che_MG_f3c659aaf29d,CFRP,1891.0,1794.550121089361,5.10046953520037,-5.10046953520037
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Che:CSC B-2,Che,Che_MG_07b405db3add,CFRP,1384.0,1477.3168136146244,6.74254433631678,6.74254433631678
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Lu:CF2t4C40,Lu,Lu_MG_211a0180414d,CFRP,1440.0,1512.3762744008586,5.026130166726284,5.026130166726284
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Lu:CF3t4C40,Lu,Lu_MG_211a0180414d,CFRP,1685.0,1678.8278719991918,0.3662983976740808,-0.3662983976740808
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,4572.928500562797,1.5303841155150266,1.5303841155150266
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5574.883569852569,2.517167522114172,2.517167522114172
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5845.356888447183,3.5126064892364584,3.5126064892364584
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5913.813433639921,2.524914560080427,-2.524914560080427
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,7345.547750278554,0.829651002044629,-0.829651002044629
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Wei2014:C-C2-4.5,Wei2014,Wei2014_CFRP_t4.5,CFRP,1963.0,2002.2860835316828,2.0013287586185813,2.0013287586185813
+NoMohammed52_random_18,NoMohammed52,random,18,quality,GPR_Raw_N,Wei2014:C-B1-6.0,Wei2014,Wei2014_BFRP_t6,BFRP,2041.0,1961.4355393005842,3.898307726575978,-3.898307726575978

@@ -1,0 +1,20 @@
+PUBLISHED FORMULAS AND COMPARISON POPULATIONS
+
+The numerical units are mm for lengths, MPa for stresses and kN for axial capacities. Section areas and confinement pressures use total nominal FRP jacket thickness. Each expression retains its published coefficients and concrete-strength convention.
+
+Ding et al. (2018)
+https://doi.org/10.1016/j.tws.2018.01.015
+
+Page 112 defines fc = 0.4 fcu^(7/6). Equations (34) and (38) on page 115 give N = 0.001 Ac fc (1 + 1.7 Phi_s + 1.7 Phi_f), using exact section areas. The 33 CFRP specimens with measured cube strength comprise Che (10), Ding (12), Lu (7) and Tao (4). The 12 Ding and four Tao tests occur in the original comparison material.
+
+Hassanein et al. (2023)
+https://doi.org/10.1016/j.tws.2023.111207
+
+Equation (1) gives the conversion [0.76 + 0.2 log10(fcu/19.6)] fcu. A reported cylinder value takes precedence. Equation (30) defines fcc = gamma_c fc + 2.86 frp. Equations (32) to (35) define the size factor, axial force sum and material-specific pressure. The CFRP constants are 2.1253 and 0.929. The GFRP constants are 1.2022 and 0.85. Of 71 eligible specimens, 44 come from five sources in Table 1 of the article. These are Wei (8), Lu (10), Che (10), Ding (12) and Tao (4). The literal substitution in Eq. (37) differs from the combination of Eqs. (30) and (33). The results distinguish the two calculations.
+
+Tao et al. (2007)
+https://doi.org/10.1260/136943307780150814
+
+Equations (4), (5) and (8) on page 44 use measured cylinder strength and exact areas Ac, As and Af, with Asc = Ac + As. The 39 CFRP specimens comprise Mohammed (27), Tao (4) and Wei (8). The four Tao tests come from the original formula study. The relation fck = 0.67 fcu in the earlier Eq. (6) uses a different concrete coordinate.
+
+Within each domain, the published formula and all learned models use the same physical specimen identifiers and peak-load endpoints. Source overlap follows the cited publications.

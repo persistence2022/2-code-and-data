@@ -1,0 +1,11 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC A-1,Che,Che_MG_e76d0bbf72e9,CFRP,1018.0,1298.2284711371997,27.52735472860508,27.52735472860508
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC B-1,Che,Che_MG_07b405db3add,CFRP,1186.0,1509.0009574425599,27.234482077787515,27.234482077787515
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC C-1,Che,Che_MG_b572c0fc457f,CFRP,1406.0,1720.2365989407087,22.34968698013575,22.34968698013575
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC D-1,Che,Che_MG_cfa3b0644c04,CFRP,1559.0,1932.156451387519,23.935628697082677,23.935628697082677
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC E-1,Che,Che_MG_f3c659aaf29d,CFRP,1891.0,2249.8451575425447,18.976475808701476,18.976475808701476
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC A-2,Che,Che_MG_e76d0bbf72e9,CFRP,1228.0,1776.144962939722,44.637211965775414,44.637211965775414
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC B-2,Che,Che_MG_07b405db3add,CFRP,1384.0,1988.5420252911206,43.68078217421392,43.68078217421392
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC C-2,Che,Che_MG_b572c0fc457f,CFRP,1714.0,2201.2553486226284,28.427966664097347,28.427966664097347
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC D-2,Che,Che_MG_cfa3b0644c04,CFRP,1865.0,2414.041940872843,29.439246159401765,29.439246159401765
+NoMohammed52_source_Che,NoMohammed52,source,1,quality,GPR_Membrane6_M,Che:CSC E-2,Che,Che_MG_f3c659aaf29d,CFRP,2105.0,2732.9433820544045,29.83103952752515,29.83103952752515

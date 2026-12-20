@@ -1,0 +1,133 @@
+{
+  "units": "mm, MPa, kN; all capacity expressions include 1e-3 conversion.",
+  "area_contract": {
+    "Ac": "pi*(D-2*ts)^2/4",
+    "As": "pi*(D^2-(D-2*ts)^2)/4",
+    "Af": "pi*((D+2*Tf)^2-D^2)/4",
+    "Asc": "Ac+As",
+    "Tf": "total jacket thickness; no extra nf multiplication"
+  },
+  "models": [
+    {
+      "id": "Hassanein2023",
+      "doi": "10.1016/j.tws.2023.111207",
+      "title": "Confinement-based direct design method for fibre reinforced polymer confined CFST short columns",
+      "equations": [
+        {
+          "number": "30",
+          "page": 8,
+          "text": "fcc=gamma_c*fc+2.86*frp"
+        },
+        {
+          "number": "32",
+          "page": 11,
+          "text": "gamma_c=min(1,max(0.85,1.85*Dc^(-0.135))); Dc in mm"
+        },
+        {
+          "number": "33",
+          "page": 11,
+          "text": "N=1e-3*(As*fy+Ac*fcc)"
+        },
+        {
+          "number": "34/35",
+          "page": 11,
+          "text": "frp=C*sqrt(fy*F)*(D/sqrt(ts*Tf))^(-p); (C,p)=(2.1253,0.929) CFRP; (1.2022,0.85) GFRP"
+        },
+        {
+          "number": "1",
+          "page": 5,
+          "text": "cube conversion fc=[0.76+0.2*log10(fcu/19.6)]*fcu; strengths in MPa"
+        }
+      ],
+      "implementation": "Compose Eqs30,32,33,34/35 directly. Preserve the printed Eq37 notation ambiguity and report its literal composition separately; do not select an interpretation by prediction errors.",
+      "ambiguity": {
+        "page": 12,
+        "equation": "37",
+        "printed": "As*fy+Ac*(gamma_c*fcc+k*frp)",
+        "consistency_argument": "Eq30 explicitly defines fcc as gamma_c*fc+k*frp, while Eq33 is As*fy+Ac*fcc; the p12 prose also prescribes this composition. Substituting Eq30 into printed Eq37 yields gamma_c^2*fc+(gamma_c+1)*k*frp, inconsistent with Eq33. Main follows the unambiguous composition, and the literal composed result is separately archived.",
+        "literal_sensitivity": "1e-3*(As*fy+Ac*(gamma_c*(gamma_c*fc+2.86*frp)+2.86*frp))"
+      },
+      "scope": "Circular solid CFST with carbon-steel tube; CFRP/GFRP; concentric monotonic axial compression, L/D<=5. No established sustained-installation-preload treatment. Calibration ranges are disclosed as flags, not residual-based exclusion cutoffs.",
+      "historical_overlap": "Original Table1 (PDF p4) explicitly includes Wei,Lu,Che,Ding and Tao. Their eligible records in the present benchmark total44:Wei8+Lu10+Che10+Ding12+Tao4. Gu is not equated to Wei. The complement of this known source overlap is not a prospective validation set.",
+      "geometry_uncertainty": "p11 tf denotes thickness of FRP while earlier nomenclature/table use per-ply thickness and nf. The physical thickness in confinement expression is interpreted as total jacket thickness; this interpretation is explicit and fixed before evaluation.",
+      "source_url": "https://doi.org/10.1016/j.tws.2023.111207"
+    },
+    {
+      "id": "Tao2007",
+      "doi": "10.1260/136943307780150814",
+      "title": "Axial Loading Behavior of CFRP Strengthened Concrete-Filled Steel Tubular Stub Columns",
+      "equations": [
+        {
+          "number": "4/5",
+          "page": 8,
+          "printed_page": 44,
+          "text": "xi_s=As*fy/(Ac*fc_prime); xi_f=Af*F/(Ac*fc_prime)"
+        },
+        {
+          "number": "8",
+          "page": 8,
+          "printed_page": 44,
+          "text": "N=1e-3*((1+1.02*xi_s)*fc_prime*Asc+1.15*xi_f*fc_prime*Ac)"
+        }
+      ],
+      "simplified": "N=1e-3*(fc_prime*Asc+1.02*As*fy*Asc/Ac+1.15*Af*F)",
+      "scope": "Circular CFRP-strengthened CFST stub columns. No GFRP extension or sustained-preload claim. Strong-confinement Xiao discrepancies explicitly discussed on p45; no arbitrary xi_f cutoff is introduced here.",
+      "native_input": "fc_prime is cylinder strength. Section2.2 p39 reports Tao cube57.8 and cylinder46MPa at testing, couponF4212MPa and nominal ply0.17mm. Eq6's0.67fcu is a different predecessor fck definition, not a universal Eq8 cylinder conversion. No unreported cube-to-cylinder conversion is assigned to other records.",
+      "historical_overlap": "The current native-cylinder benchmark contains four Tao source specimens. Gu and Xiao appear in the original Table5 (printed p45), but those identities are not substituted for current Wei records.",
+      "source_url": "https://doi.org/10.1260/136943307780150814"
+    },
+    {
+      "id": "Ding2018",
+      "doi": "10.1016/j.tws.2018.01.015",
+      "title": "Behavior of CFRP-confined concrete-filled circular steel tube stub columns under axial loading",
+      "equations": [
+        {
+          "number": "concrete definition after Eq2",
+          "page": 6,
+          "printed_page": 112,
+          "text": "fc=0.4*fcu^(7/6), strengths in MPa"
+        },
+        {
+          "number": "34 definitions",
+          "page": 9,
+          "printed_page": 115,
+          "text": "Phi_s=As*fy/(Ac*fc); Phi_cf=Af*F/(Ac*fc)"
+        },
+        {
+          "number": "38",
+          "page": 9,
+          "printed_page": 115,
+          "text": "N=1e-3*Ac*fc*(1+1.7*Phi_s+1.7*Phi_cf)"
+        }
+      ],
+      "simplified": "N=1e-3*(Ac*fc+1.7*As*fy+1.7*Af*F)",
+      "scope": "Circular CFRP-confined CFT stub columns under concentric monotonic axial compression. Not extended to GFRP or sustained preload. Source parameter ranges are descriptive; source validations include Xiao and Tao.",
+      "native_input": "Measured cube strength with published0.4fcu^(7/6), and source tensile CFRP strength paired to its thickness. Cylinder-only records are not back-converted into invented cubes.",
+      "historical_overlap": "The current native-cube benchmark contains12Ding and4Tao records that occur in the published formula evidence,for16known overlapping specimens. The published comparison table also identifies Wei; the current cylinder-only Wei rows are ineligible under this formula native-cube contract.",
+      "lineage": "The compared additive confinement expressions share the same cube-strength transformation. At identical exact section areas,the steel coefficients are sqrt(2.92) and1.7; the other implementation uses inner-diameter thin-membrane areas and pi=3.1415926.",
+      "source_url": "https://doi.org/10.1016/j.tws.2018.01.015"
+    }
+  ],
+  "source_viewed_pages": {
+    "Hassanein2023": [
+      4,
+      5,
+      8,
+      11,
+      12
+    ],
+    "Tao2007": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "Ding2018": [
+      6,
+      9,
+      11
+    ]
+  },
+  "scope_notes": "Published tables contain transcription and source-definition discrepancies. Benchmark values follow the original source records and explicit eligibility conventions. Formula coefficients and specimen-level native strengths are retained independently of prediction error.",
+  "schema": "published-formula-contract/1"
+}

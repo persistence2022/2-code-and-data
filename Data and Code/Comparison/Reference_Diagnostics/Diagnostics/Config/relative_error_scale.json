@@ -1,0 +1,10 @@
+{
+  "new_summaries": [
+    "median absolute relative increment error in percent",
+    "counts exceeding 50 percent and 100 percent of observed positive gain",
+    "increment MAE divided by mean observed gain in percent"
+  ],
+  "population": "same 37 fixed source-held-out positive increments; each increment once",
+  "interpretation": "Descriptive error magnitudes only; 50 and 100 percent are not acceptance or safety thresholds; ratio of means is not MAPE",
+  "purpose": "Summarize relative and absolute error magnitudes for controlled strengthening increments."
+}

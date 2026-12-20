@@ -1,0 +1,29 @@
+{
+  "title": "From axial capacity to FRP jacket selection in circular concrete-filled steel tubular short columns",
+  "seed": 202610104,
+  "families": [
+    "GPR",
+    "KRR"
+  ],
+  "views": [
+    "Raw_N",
+    "Membrane6_N"
+  ],
+  "trials": 32,
+  "startup_trials": 8,
+  "workers": 6,
+  "inner_folds": 3,
+  "cohort": "The 79 measured observations define the comparison cohort. Membership follows the stated experimental loading and material contract.",
+  "outer_record": "The exact 20 Main79 representation random specimen partitions are reused to pair training-policy comparisons",
+  "outer_series": "20 seeded random 80:20 partitions of the 32 conservative SeriesGroup labels; ceil(0.2*32)=7 groups withheld, so record counts vary",
+  "outer_source": "The same six Main79 whole-source omissions as representation",
+  "inner": "Three SeriesGroup-disjoint folds, allocated by decreasing group size with seeded tie order, then to the least-populated fold. All learners share fold memberships. Fit all preprocessing inside each fitting fold.",
+  "primary_metric": "Within each regime, average test APE first within each observed record across appearances and then equally over tested records. Give actual coverage. Report source-equal and series-equal summaries and split metrics separately.",
+  "H4": "Compare all four fixed learners across specimen and series partitions. A larger series-isolated error quantifies sensitivity to separation under this resampling design. Each regime retains its observed training size, test size and input-support distribution.",
+  "H5": "Compare series-disjoint and specimen-random inner selection on identical outer specimen and source partitions. The joint descriptive criterion requires MAPE and P90 to remain unchanged or decrease in both regimes, with the same requirement for source-equal MAPE.",
+  "H6": "Quantify reference-function contributions and distance from training support using deterministic transformations and original source-held-out errors. These outputs describe fitted-model response and source-associated prediction patterns.",
+  "conformal": "Proper-training/calibration interval estimates use separately fitted estimators; full-training point estimators retain their own evaluation protocol.",
+  "selection": "Each fixed learner uses 32 TPE candidates, including eight startup proposals. Pooled inner out-of-fold MAPE selects parameters. Refit on all outer-training rows. Full79 fits use grouped inner folds, with outer held-out predictions evaluated separately.",
+  "failure": "Retain optimization warnings, finite extreme predictions and failed candidate records with the fixed test populations, seeds and search budget.",
+  "efficiency": "Precompute deterministic coordinates and training-fold scalers once per task and representation. Check numerical inputs, candidate scores and predictions against repeated feature preparation, and compare measured computation times."
+}

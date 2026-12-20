@@ -1,0 +1,18 @@
+public_field,scientific_role,unit
+D,steel tube outside diameter,mm
+ts,steel tube wall thickness,mm
+L,specimen length,mm
+Tf,total nominal FRP thickness,mm
+fy,steel yield stress,MPa
+NativeFC,source-native concrete strength used by the model,MPa
+NativeF,source-native FRP tensile strength,MPa
+Ef,FRP elastic modulus,MPa
+Es,steel elastic modulus,MPa
+NuTest,observed peak axial capacity,kN
+UniqueID,unique physical specimen identity,1
+SourceGroup,publication/source unit,1
+SeriesGroup,conservative within-source series unit,1
+SourceDOI,original publication DOI,1
+SourceLocator,source page/table/record locator,1
+MainPeakEligible,eligibility flag for main peak-capacity analysis,1
+EndpointDefinition,meaning of the reported response,1

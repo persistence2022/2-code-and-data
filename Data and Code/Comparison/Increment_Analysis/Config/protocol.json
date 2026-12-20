@@ -1,0 +1,25 @@
+{
+  "input_counts": {
+    "physical_specimens": 79,
+    "pairs": 37,
+    "groups": 26,
+    "sources": 5,
+    "formula_population_rows": 66
+  },
+  "primary_engine": "MATLAB R2024b base functions",
+  "independent_engine": "Python numpy/pandas",
+  "no_retraining": true,
+  "no_new_data": true,
+  "new_external_sources": 0,
+  "new_external_predictions": 0,
+  "contribution_definition": "For each comparison population, signed source sum of baseline absolute error minus membrane absolute error divided by signed sum over the entire population; negative contributions retained. Source contribution to MAE reduction divides signed source sum by total population pair count.",
+  "comparison_population": "37 registered positive-thickness differences from63 distinct endpoints,26 groups,5 publications; separate Ding/Hassanein/Tao eligible populations9/33/24 overlap and are never pooled.",
+  "nnls_definition": "Nhat=bC*C+bS*S+bJ*J; archived nonnegative coefficients minimize sum[(Nhat_i/N_i)-1]^2 on each omitted-source training partition; coefficients frozen; no hyperparameter search. C=1e-3*pi*d^2*fc/4; S=1e-3*sqrt(2.92)*pi*d*ts*fy; J=1e-3*1.7*pi*d*Tf*ff, d=D-2ts.",
+  "weighting": "Difference equal; mean within exact-control group then equal across groups; mean within source then equal across sources. Shared endpoints remain paired and inside groups.",
+  "diagnostic_status": "Post hoc fixed-prediction source-composition analysis. Reaggregating existing populations does not remove observations from formal analyses. No confidence interval or new confirmatory population is created.",
+  "tolerance": {
+    "capacity_abs_kN": 1e-07,
+    "numeric_output_atol": 1e-08,
+    "numeric_output_rtol": 1e-10
+  }
+}

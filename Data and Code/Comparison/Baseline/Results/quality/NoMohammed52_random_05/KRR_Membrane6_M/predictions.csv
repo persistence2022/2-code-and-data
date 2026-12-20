@@ -1,0 +1,12 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C3ST1-A,Ding,Ding_C3_all_layers_replicates,CFRP,4498.0,4856.945424965389,7.980111715548888,7.980111715548888
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C3ST1-B,Ding,Ding_C3_all_layers_replicates,CFRP,4504.0,5006.3803475161685,11.154092973271945,11.154092973271945
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C3ST2-B,Ding,Ding_C3_all_layers_replicates,CFRP,5438.0,5563.717523418191,2.31183382527016,2.31183382527016
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C3ST3-A,Ding,Ding_C3_all_layers_replicates,CFRP,6469.0,6225.975076454571,3.7567618417905346,-3.7567618417905346
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C5ST1-A,Ding,Ding_C5_all_layers_replicates,CFRP,5647.0,5912.128293073554,4.695029096397274,4.695029096397274
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C5ST1-C,Ding,Ding_C5_all_layers_replicates,CFRP,6067.0,5985.9811920787015,1.3354014821377658,-1.3354014821377658
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C5ST2-A,Ding,Ding_C5_all_layers_replicates,CFRP,6877.0,6659.472015012712,3.1631232366916895,-3.1631232366916895
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Ding:C5ST3-A,Ding,Ding_C5_all_layers_replicates,CFRP,7407.0,7164.949235825687,3.267865048930918,-3.267865048930918
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Wei2014:C-C1-6.0,Wei2014,Wei2014_CFRP_t6,CFRP,1876.0,1970.0223736380997,5.011853605442407,5.011853605442407
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Wei2014:C-C2-6.0,Wei2014,Wei2014_CFRP_t6,CFRP,2312.0,2153.877219217609,6.839220622075737,-6.839220622075737
+NoMohammed52_random_05,NoMohammed52,random,5,quality,KRR_Membrane6_M,Wei2014:C-B2-7.5,Wei2014,Wei2014_BFRP_t7.5,BFRP,2265.0,2513.9081785881594,10.989323557976128,10.989323557976128

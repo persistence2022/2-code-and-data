@@ -1,0 +1,5 @@
+task,cohort,scheme,repeat,mode,model,UniqueID,SourceGroup,SeriesGroup,FRPType,observed_kN,predicted_kN,APE_percent,signed_percent
+NoMohammed52_source_Tao,NoMohammed52,source,4,quality,KRR_Raw_N,Tao:C1-1,Tao,Tao_MG_40a5a5517cc5,CFRP,1890.0,1390.1825835199786,26.445365951323886,-26.445365951323886
+NoMohammed52_source_Tao,NoMohammed52,source,4,quality,KRR_Raw_N,Tao:C2-1,Tao,Tao_MG_090aed59d2ff,CFRP,3940.0,2902.803858365596,26.324775168385884,-26.324775168385884
+NoMohammed52_source_Tao,NoMohammed52,source,4,quality,KRR_Raw_N,Tao:C1-2,Tao,Tao_MG_40a5a5517cc5,CFRP,2270.0,1654.3277572242118,27.122125232413573,-27.122125232413573
+NoMohammed52_source_Tao,NoMohammed52,source,4,quality,KRR_Raw_N,Tao:C2-2,Tao,Tao_MG_090aed59d2ff,CFRP,4780.0,3474.414753874106,27.313498872926655,-27.313498872926655

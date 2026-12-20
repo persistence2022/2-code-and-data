@@ -1,0 +1,9 @@
+Panel,Model,Label,ModelOrder,Metric,Value,Analysis,SourceFile,SourceSHA256,Cohort,Scheme,N_records,N_appearances
+a,GPR_Raw_N,Raw N,1,MAPE,3.6497040664780167,representation,Baseline/Results/analysis/summary.csv,06ec8728da67f83fa573cf75d38a20f47ab7eb6cc9dde29f53be3ef9c2004016,CFRP68,random,68,280
+a,GPR_Pi7_N,Pi7 N,2,MAPE,3.3606960283361773,representation,Baseline/Results/analysis/summary.csv,06ec8728da67f83fa573cf75d38a20f47ab7eb6cc9dde29f53be3ef9c2004016,CFRP68,random,68,280
+a,GPR_Membrane6_M,Mem6 M,3,MAPE,3.737508434213495,representation,Baseline/Results/analysis/summary.csv,06ec8728da67f83fa573cf75d38a20f47ab7eb6cc9dde29f53be3ef9c2004016,CFRP68,random,68,280
+a,GPR_Membrane6_N,Mem6 N,4,MAPE,3.6763593143879691,dimensional_reference,Baseline/Extensions/membrane_reference/Results/analysis/summary.csv,b96972c79944d4c78891d3e6a259b70c58ee4e2cb6df182ecb794d0014b60c45,CFRP68,random,68,280
+a,GPR_Raw_N,Raw N,1,MAPE,3.8962141410749531,representation,Baseline/Results/analysis/summary.csv,06ec8728da67f83fa573cf75d38a20f47ab7eb6cc9dde29f53be3ef9c2004016,Main79,random,77,320
+a,GPR_Pi7_N,Pi7 N,2,MAPE,3.7986941187683878,representation,Baseline/Results/analysis/summary.csv,06ec8728da67f83fa573cf75d38a20f47ab7eb6cc9dde29f53be3ef9c2004016,Main79,random,77,320
+a,GPR_Membrane6_M,Mem6 M,3,MAPE,4.0837782617959313,representation,Baseline/Results/analysis/summary.csv,06ec8728da67f83fa573cf75d38a20f47ab7eb6cc9dde29f53be3ef9c2004016,Main79,random,77,320
+a,GPR_Membrane6_N,Mem6 N,4,MAPE,4.0708687503590371,dimensional_reference,Baseline/Extensions/membrane_reference/Results/analysis/summary.csv,b96972c79944d4c78891d3e6a259b70c58ee4e2cb6df182ecb794d0014b60c45,Main79,random,77,320

@@ -1,0 +1,4 @@
+weighting,N_units,mean_delta_abs_error_kN,N_lower_error_Membrane6_N,N_ties,N_higher_error_Membrane6_N
+pair,37,-14.7901598529456,22,0,15
+strict_group,26,-15.5151131805304,18,0,8
+source,5,-24.3312018537608,3,0,2

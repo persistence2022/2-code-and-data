@@ -1,0 +1,29 @@
+task,cohort,scheme,model,selected_inner_MAPE,parameters,selected_warning_count
+CFRP68_full,CFRP68,full,GPR_Compact5_M,5.554199569653239,"{""kernel"": ""matern32"", ""length_scale_initial"": 5.228236854267643, ""ard"": true, ""noise_initial"": 0.012483621638527216}",1
+CFRP68_full,CFRP68,full,GPR_Membrane6_M,3.4006092024922694,"{""kernel"": ""rbf"", ""length_scale_initial"": 1.179759751061166, ""ard"": false, ""noise_initial"": 0.0052721032774266895}",0
+CFRP68_full,CFRP68,full,GPR_Pi7_M,3.4764129682863336,"{""kernel"": ""rbf"", ""length_scale_initial"": 0.31566567617087793, ""ard"": false, ""noise_initial"": 0.20905444602592238}",0
+CFRP68_full,CFRP68,full,GPR_Pi7_N,3.2910800161896425,"{""kernel"": ""rbf"", ""length_scale_initial"": 1.5498622814151506, ""ard"": false, ""noise_initial"": 5.0124410172625706e-05}",0
+CFRP68_full,CFRP68,full,GPR_Pi9_M,3.561026877999207,"{""kernel"": ""rbf"", ""length_scale_initial"": 0.17147358839840116, ""ard"": false, ""noise_initial"": 7.69348005610363e-05}",0
+CFRP68_full,CFRP68,full,GPR_Raw_M,3.695539934230556,"{""kernel"": ""matern32"", ""length_scale_initial"": 3.2477063946908915, ""ard"": true, ""noise_initial"": 0.006630152876754065}",2
+CFRP68_full,CFRP68,full,GPR_Raw_N,3.7832673865242468,"{""kernel"": ""matern32"", ""length_scale_initial"": 2.562337755518605, ""ard"": true, ""noise_initial"": 0.017074998329328527}",2
+CFRP68_full,CFRP68,full,KRR_Compact5_M,5.498286672786572,"{""alpha"": 0.00017303511876084365, ""kernel"": ""laplacian"", ""gamma_times_p"": 0.010477691571520401}",0
+CFRP68_full,CFRP68,full,KRR_Membrane6_M,3.201146190386615,"{""alpha"": 4.2333353112769625e-05, ""kernel"": ""rbf"", ""gamma_times_p"": 0.03284378943930169}",0
+CFRP68_full,CFRP68,full,KRR_Pi7_M,3.3030813395792507,"{""alpha"": 0.00013787112853355744, ""kernel"": ""rbf"", ""gamma_times_p"": 0.05823972787216758}",0
+CFRP68_full,CFRP68,full,KRR_Pi7_N,3.2203024389427464,"{""alpha"": 0.004135457375593976, ""kernel"": ""rbf"", ""gamma_times_p"": 0.24434823166133293}",0
+CFRP68_full,CFRP68,full,KRR_Pi9_M,3.232828347516855,"{""alpha"": 7.235618172400268e-05, ""kernel"": ""rbf"", ""gamma_times_p"": 0.047249266664190374}",0
+CFRP68_full,CFRP68,full,KRR_Raw_M,3.7159638403760806,"{""alpha"": 7.355895781609319e-05, ""kernel"": ""rbf"", ""gamma_times_p"": 0.019166089706341986}",0
+CFRP68_full,CFRP68,full,KRR_Raw_N,4.040955093333258,"{""alpha"": 0.00013070521269063724, ""kernel"": ""rbf"", ""gamma_times_p"": 0.010645938527258699}",0
+Main79_full,Main79,full,GPR_Compact5_M,5.636749938677551,"{""kernel"": ""matern32"", ""length_scale_initial"": 4.0680383550085955, ""ard"": true, ""noise_initial"": 0.0007800826183715354}",2
+Main79_full,Main79,full,GPR_Membrane6_M,3.6625177331371286,"{""kernel"": ""matern52"", ""length_scale_initial"": 0.5101264266182061, ""ard"": false, ""noise_initial"": 0.00019992345316726664}",0
+Main79_full,Main79,full,GPR_Pi7_M,3.6287215480338357,"{""kernel"": ""matern32"", ""length_scale_initial"": 0.48204174246936315, ""ard"": false, ""noise_initial"": 0.020522164034737625}",0
+Main79_full,Main79,full,GPR_Pi7_N,3.5231610212555244,"{""kernel"": ""matern32"", ""length_scale_initial"": 1.9327686908507036, ""ard"": false, ""noise_initial"": 0.006741632192497977}",0
+Main79_full,Main79,full,GPR_Pi9_M,3.5159669138518472,"{""kernel"": ""rbf"", ""length_scale_initial"": 4.58212935671007, ""ard"": true, ""noise_initial"": 3.316096928193286e-05}",2
+Main79_full,Main79,full,GPR_Raw_M,3.9656307703467357,"{""kernel"": ""matern32"", ""length_scale_initial"": 1.0205651594384824, ""ard"": false, ""noise_initial"": 0.0426579919660402}",0
+Main79_full,Main79,full,GPR_Raw_N,3.6257428293688347,"{""kernel"": ""matern32"", ""length_scale_initial"": 5.951870676823932, ""ard"": false, ""noise_initial"": 0.018952743537468616}",0
+Main79_full,Main79,full,KRR_Compact5_M,5.405899110293673,"{""alpha"": 1.2211192093222788e-05, ""kernel"": ""laplacian"", ""gamma_times_p"": 0.012695339538512707}",0
+Main79_full,Main79,full,KRR_Membrane6_M,3.7294122429718986,"{""alpha"": 0.00014523463865254117, ""kernel"": ""rbf"", ""gamma_times_p"": 0.10751101914433937}",0
+Main79_full,Main79,full,KRR_Pi7_M,3.680496022484469,"{""alpha"": 0.0019977274298986587, ""kernel"": ""rbf"", ""gamma_times_p"": 0.34716418373985436}",0
+Main79_full,Main79,full,KRR_Pi7_N,3.570922842050929,"{""alpha"": 0.00044696032738221996, ""kernel"": ""rbf"", ""gamma_times_p"": 0.07620861178834196}",0
+Main79_full,Main79,full,KRR_Pi9_M,3.663345952384867,"{""alpha"": 0.0001986837860904687, ""kernel"": ""rbf"", ""gamma_times_p"": 0.1106191277065563}",0
+Main79_full,Main79,full,KRR_Raw_M,3.870518722992161,"{""alpha"": 0.00047079178462520804, ""kernel"": ""rbf"", ""gamma_times_p"": 0.05754768222126705}",0
+Main79_full,Main79,full,KRR_Raw_N,3.5043268115555293,"{""alpha"": 0.0003227370494902549, ""kernel"": ""laplacian"", ""gamma_times_p"": 0.03882756895402607}",0

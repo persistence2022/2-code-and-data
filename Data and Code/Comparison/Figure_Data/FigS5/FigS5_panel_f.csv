@@ -1,0 +1,5 @@
+Panel,Model,Label,ModelOrder,Metric,Value,Analysis,SourceFile,SourceSHA256,Cohort,Scheme,N_records,PreviouslyExposed
+f,GPR_Raw_N,Raw N,1,MAPE,8.0253364041990576,representation,Baseline/Results/analysis/Hu_endpoint_sensitivity.csv,88eeb8a450b56272e7e36c2d0cbbd2fab9ed09459d255bc2537e2e06c04a8867,Hu9,endpoint_sensitivity,9,True
+f,GPR_Pi7_N,Pi7 N,2,MAPE,40.087965249004483,representation,Baseline/Results/analysis/Hu_endpoint_sensitivity.csv,88eeb8a450b56272e7e36c2d0cbbd2fab9ed09459d255bc2537e2e06c04a8867,Hu9,endpoint_sensitivity,9,True
+f,GPR_Membrane6_M,Mem6 M,3,MAPE,9.1876801273573463,representation,Baseline/Results/analysis/Hu_endpoint_sensitivity.csv,88eeb8a450b56272e7e36c2d0cbbd2fab9ed09459d255bc2537e2e06c04a8867,Hu9,endpoint_sensitivity,9,True
+f,GPR_Membrane6_N,Mem6 N,4,MAPE,5.2666959241468918,dimensional_reference,Baseline/Extensions/membrane_reference/Results/analysis/Hu_endpoint_sensitivity.csv,33b9201f283adc745da9da80070055519ac3e2f064f9a6828de9dfad17bba562,Hu9,endpoint_sensitivity,9,True
