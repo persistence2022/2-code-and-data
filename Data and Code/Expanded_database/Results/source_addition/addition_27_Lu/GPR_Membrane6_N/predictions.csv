@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1175.814400871971,GPR_Membrane6_N,addition_27_Lu,source_addition,9.552738394463766,-124.18559912802903
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1357.0277833174043,GPR_Membrane6_N,addition_27_Lu,source_addition,5.761959491846924,-82.97221668259567
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1482.2262802188168,GPR_Membrane6_N,addition_27_Lu,source_addition,12.034048651702268,-202.77371978118322
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1227.7982379454386,GPR_Membrane6_N,addition_27_Lu,source_addition,7.684343011621165,-102.20176205456141
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1476.6413804504755,GPR_Membrane6_N,addition_27_Lu,source_addition,10.506583003001492,-173.35861954952452
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1552.4191678130765,GPR_Membrane6_N,addition_27_Lu,source_addition,0.2854759569170806,4.419167813076456
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1619.7708988061431,GPR_Membrane6_N,addition_27_Lu,source_addition,2.3057358983025855,-38.22910119385688
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1109.845347197161,GPR_Membrane6_N,addition_27_Lu,source_addition,18.092594302792552,-245.1546528028391
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1263.2912987313894,GPR_Membrane6_N,addition_27_Lu,source_addition,25.381494463591892,-429.70870126861064
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1375.948221795894,GPR_Membrane6_N,addition_27_Lu,source_addition,25.42286060726863,-469.0517782041061

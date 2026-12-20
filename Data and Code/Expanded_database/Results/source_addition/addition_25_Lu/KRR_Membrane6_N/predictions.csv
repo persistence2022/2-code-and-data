@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1213.358291808661,KRR_Membrane6_N,addition_25_Lu,source_addition,6.664746783949149,-86.64170819133892
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1431.6687904655541,KRR_Membrane6_N,addition_25_Lu,source_addition,0.5785562176698567,-8.331209534445861
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1576.7758565376305,KRR_Membrane6_N,addition_25_Lu,source_addition,6.422797831594629,-108.22414346236951
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1276.6883313863082,KRR_Membrane6_N,addition_25_Lu,source_addition,4.008396136367809,-53.311668613691836
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1536.9589799070477,KRR_Membrane6_N,addition_25_Lu,source_addition,6.850970914724385,-113.0410200929523
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1493.5169259259842,KRR_Membrane6_N,addition_25_Lu,source_addition,3.5195784285539933,-54.4830740740158
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1643.0494641327198,KRR_Membrane6_N,addition_25_Lu,source_addition,0.9017211017659954,-14.950535867280223
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1069.3249834677322,KRR_Membrane6_N,addition_25_Lu,source_addition,21.083027050351866,-285.6750165322678
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1252.9947953687918,KRR_Membrane6_N,addition_25_Lu,source_addition,25.989675406450573,-440.00520463120824
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1395.5868055857084,KRR_Membrane6_N,addition_25_Lu,source_addition,24.35843872164183,-449.41319441429164

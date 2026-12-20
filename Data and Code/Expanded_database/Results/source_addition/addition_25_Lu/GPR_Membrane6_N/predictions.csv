@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1181.3435804469789,GPR_Membrane6_N,addition_25_Lu,source_addition,9.12741688869393,-118.65641955302112
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1365.1070510097504,GPR_Membrane6_N,addition_25_Lu,source_addition,5.200899235433997,-74.89294899024958
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1492.123530757822,GPR_Membrane6_N,addition_25_Lu,source_addition,11.446674732473472,-192.87646924217802
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1239.1541318108807,GPR_Membrane6_N,addition_25_Lu,source_addition,6.83051640519694,-90.8458681891193
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1485.2832711603344,GPR_Membrane6_N,addition_25_Lu,source_addition,9.982832050888824,-164.71672883966562
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1574.9183167980793,GPR_Membrane6_N,addition_25_Lu,source_addition,1.7389093538811018,26.91831679807933
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1634.815989452669,GPR_Membrane6_N,addition_25_Lu,source_addition,1.3983118544831696,-23.1840105473309
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1095.3344423194283,GPR_Membrane6_N,addition_25_Lu,source_addition,19.163509791924117,-259.66555768057174
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1251.4232196519051,GPR_Membrane6_N,addition_25_Lu,source_addition,26.08250326923183,-441.57678034809487
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1364.8241399352041,GPR_Membrane6_N,addition_25_Lu,source_addition,26.02579187343067,-480.17586006479587

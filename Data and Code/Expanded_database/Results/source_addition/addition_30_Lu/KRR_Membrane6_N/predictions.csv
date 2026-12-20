@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1347.964644277999,KRR_Membrane6_N,addition_30_Lu,source_addition,3.689588021384549,47.964644277999014
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1580.2882346394445,KRR_Membrane6_N,addition_30_Lu,source_addition,9.742238516628078,140.28823463944445
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1742.5396784388554,KRR_Membrane6_N,addition_30_Lu,source_addition,3.4148177115047806,57.53967843885539
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1406.8950182636772,KRR_Membrane6_N,addition_30_Lu,source_addition,5.781580320577229,76.89501826367723
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1715.4998004600923,KRR_Membrane6_N,addition_30_Lu,source_addition,3.9696848763692394,65.49980046009227
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1693.0504412034843,KRR_Membrane6_N,addition_30_Lu,source_addition,9.370183540276766,145.0504412034843
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1767.2898313712267,KRR_Membrane6_N,addition_30_Lu,source_addition,6.5916665483248815,109.28983137122668
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1164.2177883502964,KRR_Membrane6_N,addition_30_Lu,source_addition,14.07986801842831,-190.78221164970364
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1368.4446699396244,KRR_Membrane6_N,addition_30_Lu,source_addition,19.170427056135598,-324.5553300603756
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1530.4927204636883,KRR_Membrane6_N,addition_30_Lu,source_addition,17.04646501551825,-314.50727953631167

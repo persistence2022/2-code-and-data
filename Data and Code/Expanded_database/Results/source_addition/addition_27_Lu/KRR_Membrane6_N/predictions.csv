@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1460.7812267624845,KRR_Membrane6_N,addition_27_Lu,source_addition,12.367786674037262,160.7812267624845
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1665.8411592720774,KRR_Membrane6_N,addition_27_Lu,source_addition,15.683413838338712,225.84115927207745
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1799.62219475549,KRR_Membrane6_N,addition_27_Lu,source_addition,6.802504139791687,114.62219475549
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1476.7431879458331,KRR_Membrane6_N,addition_27_Lu,source_addition,11.033322401942346,146.74318794583314
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1825.441581043702,KRR_Membrane6_N,addition_27_Lu,source_addition,10.632823093557686,175.44158104370194
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1732.6107292870042,KRR_Membrane6_N,addition_27_Lu,source_addition,11.925757705878826,184.61072928700423
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1759.7397213632075,KRR_Membrane6_N,addition_27_Lu,source_addition,6.136292000193455,101.73972136320754
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1365.3106309788027,KRR_Membrane6_N,addition_27_Lu,source_addition,0.7609321755573939,10.310630978802692
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1578.693354972534,KRR_Membrane6_N,addition_27_Lu,source_addition,6.751721501917663,-114.30664502746595
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1720.2476809764316,KRR_Membrane6_N,addition_27_Lu,source_addition,6.761643307510479,-124.75231902356836

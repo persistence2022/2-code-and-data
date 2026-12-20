@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1295.1112115750418,KRR_Membrane6_N,addition_28_Lu,source_addition,0.3760606480737061,-4.888788424958193
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1478.955224310143,KRR_Membrane6_N,addition_28_Lu,source_addition,2.705223910426602,38.95522431014297
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1601.0465257888336,KRR_Membrane6_N,addition_28_Lu,source_addition,4.982402030336286,-83.9534742111664
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1306.147145010498,KRR_Membrane6_N,addition_28_Lu,source_addition,1.7934477435715857,-23.85285498950202
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1621.4803577698715,KRR_Membrane6_N,addition_28_Lu,source_addition,1.728463165462335,-28.51964223012851
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1555.5664594943485,KRR_Membrane6_N,addition_28_Lu,source_addition,0.48878937301992664,7.566459494348464
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1610.3518587586937,KRR_Membrane6_N,addition_28_Lu,source_addition,2.8738324029738416,-47.64814124130635
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1217.3556251905354,KRR_Membrane6_N,addition_28_Lu,source_addition,10.158256443502921,-137.64437480946458
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1387.6640808370937,KRR_Membrane6_N,addition_28_Lu,source_addition,18.03519900548767,-305.3359191629063
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1502.9615637153277,KRR_Membrane6_N,addition_28_Lu,source_addition,18.53866863331557,-342.03843628467234

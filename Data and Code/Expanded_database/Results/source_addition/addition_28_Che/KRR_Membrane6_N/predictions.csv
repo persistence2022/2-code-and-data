@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1244.7747531034277,KRR_Membrane6_N,addition_28_Che,source_addition,22.27649834021883,226.77475310342766
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1369.8990380607584,KRR_Membrane6_N,addition_28_Che,source_addition,15.505821084380965,183.89903806075836
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1568.9839614309287,KRR_Membrane6_N,addition_28_Che,source_addition,11.592031396225376,162.98396143092873
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1827.3917301653887,KRR_Membrane6_N,addition_28_Che,source_addition,17.21563375018529,268.3917301653887
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2116.3201551869324,KRR_Membrane6_N,addition_28_Che,source_addition,11.915396889843066,225.32015518693242
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1522.630612822011,KRR_Membrane6_N,addition_28_Che,source_addition,23.992720913844543,294.630612822011
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1670.067217025727,KRR_Membrane6_N,addition_28_Che,source_addition,20.669596605905127,286.0672170257269
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1901.9522492843612,KRR_Membrane6_N,addition_28_Che,source_addition,10.96570882639214,187.9522492843612
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2197.8296300775655,KRR_Membrane6_N,addition_28_Che,source_addition,17.846092765553113,332.8296300775655
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2539.8270333116448,KRR_Membrane6_N,addition_28_Che,source_addition,20.656866190576938,434.82703331164475

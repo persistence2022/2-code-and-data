@@ -1,0 +1,13 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Ding:C3ST1-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,4498.0,4409.425790226309,GPR_Raw_N,addition_30_Ding,source_addition,1.9691909687347908,-88.57420977369111
+Ding:C3ST1-B,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,4504.0,4499.991387110041,GPR_Raw_N,addition_30_Ding,source_addition,0.08900117428861654,-4.008612889959295
+Ding:C3ST2-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,5540.0,5047.956667599889,GPR_Raw_N,addition_30_Ding,source_addition,8.881648599279979,-492.04333240011056
+Ding:C3ST2-B,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,5438.0,5043.469070524754,GPR_Raw_N,addition_30_Ding,source_addition,7.255074098478231,-394.530929475246
+Ding:C3ST3-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,6469.0,5522.459247686075,GPR_Raw_N,addition_30_Ding,source_addition,14.631948559497987,-946.5407523139247
+Ding:C5ST1-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5647.0,5053.725703617933,GPR_Raw_N,addition_30_Ding,source_addition,10.50600843602032,-593.2742963820674
+Ding:C5ST1-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5859.0,5059.38053832643,GPR_Raw_N,addition_30_Ding,source_addition,13.647712266147295,-799.6194616735702
+Ding:C5ST1-C,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6067.0,5109.103500682195,GPR_Raw_N,addition_30_Ding,source_addition,15.788635228577629,-957.8964993178051
+Ding:C5ST2-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6877.0,5822.192859585804,GPR_Raw_N,addition_30_Ding,source_addition,15.33818729699281,-1054.8071404141956
+Ding:C5ST2-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6888.0,5814.338089693181,GPR_Raw_N,addition_30_Ding,source_addition,15.587426107822576,-1073.6619103068188
+Ding:C5ST3-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7407.0,6308.4372257949535,GPR_Raw_N,addition_30_Ding,source_addition,14.831413179493003,-1098.5627742050465
+Ding:C5ST3-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7309.0,6330.3614521604695,GPR_Raw_N,addition_30_Ding,source_addition,13.389499902032153,-978.6385478395305

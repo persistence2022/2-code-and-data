@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1127.3724952425966,GPR_Membrane6_N,addition_26_Lu,source_addition,13.279038827492561,-172.62750475740336
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1307.5105281658246,GPR_Membrane6_N,addition_26_Lu,source_addition,9.200657766262188,-132.48947183417545
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1432.3940180918307,GPR_Membrane6_N,addition_26_Lu,source_addition,14.99145293223556,-252.60598190816927
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1179.3674603158938,GPR_Membrane6_N,addition_26_Lu,source_addition,11.325754863466631,-150.63253968410618
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1417.828837803912,GPR_Membrane6_N,addition_26_Lu,source_addition,14.070979527035643,-232.17116219608806
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1540.9345755022935,GPR_Membrane6_N,addition_26_Lu,source_addition,0.45642277116967334,-7.065424497706545
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1631.6601009234412,GPR_Membrane6_N,addition_26_Lu,source_addition,1.5886549503352776,-26.339899076558822
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1064.2961461966536,GPR_Membrane6_N,addition_26_Lu,source_addition,21.454158952276494,-290.7038538033464
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1202.8653134270685,GPR_Membrane6_N,addition_26_Lu,source_addition,28.95066075445549,-490.1346865729315
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1316.4126957460066,GPR_Membrane6_N,addition_26_Lu,source_addition,28.649718387750323,-528.5873042539934

@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1197.5144376264138,KRR_Membrane6_N,addition_27_Che,source_addition,17.63403120102296,179.51443762641384
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1387.0907601664048,KRR_Membrane6_N,addition_27_Che,source_addition,16.955376067993665,201.09076016640483
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1592.3459595126903,KRR_Membrane6_N,addition_27_Che,source_addition,13.253624431912536,186.34595951269034
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1797.4266071658344,KRR_Membrane6_N,addition_27_Che,source_addition,15.293560433985531,238.4266071658344
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2097.106545746888,KRR_Membrane6_N,addition_27_Che,source_addition,10.89934139327806,206.10654574688806
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1448.219245530694,KRR_Membrane6_N,addition_27_Che,source_addition,17.933163316831767,220.21924553069402
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1635.6022713481873,KRR_Membrane6_N,addition_27_Che,source_addition,18.179354866198505,251.6022713481873
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1841.0789477338699,KRR_Membrane6_N,addition_27_Che,source_addition,7.414174313527999,127.07894773386988
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2046.7133403860257,KRR_Membrane6_N,addition_27_Che,source_addition,9.743342648044283,181.71334038602572
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2347.0771971010163,KRR_Membrane6_N,addition_27_Che,source_addition,11.500104375345188,242.07719710101628
