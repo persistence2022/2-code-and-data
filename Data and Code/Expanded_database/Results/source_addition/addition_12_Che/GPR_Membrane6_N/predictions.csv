@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1207.9459431682953,GPR_Membrane6_N,addition_12_Che,source_addition,18.658737049930775,189.94594316829534
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1438.7248486402464,GPR_Membrane6_N,addition_12_Che,source_addition,21.309009160223134,252.72484864024636
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1662.3271763612418,GPR_Membrane6_N,addition_12_Che,source_addition,18.230951377044224,256.32717636124175
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1872.3692611725724,GPR_Membrane6_N,addition_12_Che,source_addition,20.100658189388867,313.36926117257235
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2156.6542473991726,GPR_Membrane6_N,addition_12_Che,source_addition,14.048347297682318,265.6542473991726
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1440.4301929456012,GPR_Membrane6_N,addition_12_Che,source_addition,17.29887564703594,212.43019294560122
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1681.272528967937,GPR_Membrane6_N,addition_12_Che,source_addition,21.479228971671738,297.272528967937
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1914.5462608661333,GPR_Membrane6_N,addition_12_Che,source_addition,11.700481964185139,200.54626086613325
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2135.7464180077664,GPR_Membrane6_N,addition_12_Che,source_addition,14.517234209531704,270.74641800776635
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2436.0582155229586,GPR_Membrane6_N,addition_12_Che,source_addition,15.727231141233178,331.05821552295856

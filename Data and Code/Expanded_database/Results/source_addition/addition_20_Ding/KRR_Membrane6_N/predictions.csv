@@ -1,0 +1,13 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Ding:C3ST1-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,4498.0,4733.120106278244,KRR_Membrane6_N,addition_20_Ding,source_addition,5.227214457053009,235.12010627824384
+Ding:C3ST1-B,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,4504.0,4818.201245829401,KRR_Membrane6_N,addition_20_Ding,source_addition,6.976048974897897,314.20124582940116
+Ding:C3ST2-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,5540.0,5240.075545880498,KRR_Membrane6_N,addition_20_Ding,source_addition,5.413798810821335,-299.9244541195021
+Ding:C3ST2-B,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,5438.0,5243.253493337902,KRR_Membrane6_N,addition_20_Ding,source_addition,3.5812156429219977,-194.746506662098
+Ding:C3ST3-A,Ding,Original_Ding,Ding_C3_all_layers_replicates,CFRP,Original experimental cohort,6469.0,5716.986156895542,KRR_Membrane6_N,addition_20_Ding,source_addition,11.62488550169204,-752.0138431044579
+Ding:C5ST1-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5647.0,5595.054312059447,KRR_Membrane6_N,addition_20_Ding,source_addition,0.9198811393758333,-51.9456879405534
+Ding:C5ST1-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,5859.0,5594.850235299733,KRR_Membrane6_N,addition_20_Ding,source_addition,4.508444524667466,-264.14976470026704
+Ding:C5ST1-C,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6067.0,5623.745844802983,KRR_Membrane6_N,addition_20_Ding,source_addition,7.305985745788979,-443.2541551970171
+Ding:C5ST2-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6877.0,6134.206353989001,KRR_Membrane6_N,addition_20_Ding,source_addition,10.80112906806745,-742.7936460109986
+Ding:C5ST2-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,6888.0,6128.118844574367,KRR_Membrane6_N,addition_20_Ding,source_addition,11.031956379582352,-759.8811554256326
+Ding:C5ST3-A,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7407.0,6561.058033444481,KRR_Membrane6_N,addition_20_Ding,source_addition,11.420844694957722,-845.9419665555188
+Ding:C5ST3-B,Ding,Original_Ding,Ding_C5_all_layers_replicates,CFRP,Original experimental cohort,7309.0,6580.302698316546,KRR_Membrane6_N,addition_20_Ding,source_addition,9.969863205410501,-728.6973016834536

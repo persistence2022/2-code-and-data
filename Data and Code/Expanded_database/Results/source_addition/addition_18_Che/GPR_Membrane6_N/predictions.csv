@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1198.3018493311095,GPR_Membrane6_N,addition_18_Che,source_addition,17.71138009146458,180.30184933110945
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1340.777658223962,GPR_Membrane6_N,addition_18_Che,source_addition,13.050392767619057,154.7776582239619
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1505.8303960904043,GPR_Membrane6_N,addition_18_Che,source_addition,7.100312666458342,99.83039609040429
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1724.7412132501738,GPR_Membrane6_N,addition_18_Che,source_addition,10.631251651710949,165.74121325017381
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2050.1706950462763,GPR_Membrane6_N,addition_18_Che,source_addition,8.417276311278489,159.17069504627625
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1415.8184274641806,GPR_Membrane6_N,addition_18_Che,source_addition,15.294660216952805,187.81842746418056
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1554.928684912692,GPR_Membrane6_N,addition_18_Che,source_addition,12.350338505252312,170.928684912692
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1735.7864050160224,GPR_Membrane6_N,addition_18_Che,source_addition,1.2710854735135557,21.7864050160224
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,1984.1194252697128,GPR_Membrane6_N,addition_18_Che,source_addition,6.387100550654834,119.11942526971279
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2366.9606261064087,GPR_Membrane6_N,addition_18_Che,source_addition,12.444685325720117,261.96062610640865

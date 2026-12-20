@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1165.5179396395843,GPR_Membrane6_N,addition_09_Lu,source_addition,10.344773873878133,-134.48206036041574
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1343.9616509458979,GPR_Membrane6_N,addition_09_Lu,source_addition,6.669329795423762,-96.03834905410213
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1466.9135426724163,GPR_Membrane6_N,addition_09_Lu,source_addition,12.942816458610306,-218.08645732758373
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1217.5923752492147,GPR_Membrane6_N,addition_09_Lu,source_addition,8.4517011090816,-112.40762475078532
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1464.276708890626,GPR_Membrane6_N,addition_09_Lu,source_addition,11.255957036931763,-185.72329110937403
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1571.4813822235972,GPR_Membrane6_N,addition_09_Lu,source_addition,1.5168851565631192,23.481382223597166
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1640.7442618944197,GPR_Membrane6_N,addition_09_Lu,source_addition,1.0407562186719121,-17.25573810558035
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1081.3207666073872,GPR_Membrane6_N,addition_09_Lu,source_addition,20.19772940166884,-273.6792333926128
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1233.396261688266,GPR_Membrane6_N,addition_09_Lu,source_addition,27.147297006009108,-459.6037383117341
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1343.3340380976606,GPR_Membrane6_N,addition_09_Lu,source_addition,27.190567040777204,-501.6659619023394

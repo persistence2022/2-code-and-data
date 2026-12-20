@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1188.5036196016242,GPR_Membrane6_N,addition_17_Che,source_addition,16.74888208267429,170.50361960162422
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1341.542861116364,GPR_Membrane6_N,addition_17_Che,source_addition,13.114912404415179,155.54286111636407
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1547.332705211764,GPR_Membrane6_N,addition_17_Che,source_addition,10.052112746213648,141.33270521176405
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1769.4060101153586,GPR_Membrane6_N,addition_17_Che,source_addition,13.496216171607344,210.40601011535864
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2079.2721595424723,GPR_Membrane6_N,addition_17_Che,source_addition,9.956222080511502,188.2721595424723
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1439.5793606517482,GPR_Membrane6_N,addition_17_Che,source_addition,17.229589629621177,211.57936065174817
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1586.9451659669853,GPR_Membrane6_N,addition_17_Che,source_addition,14.663668061198365,202.94516596698531
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1788.2866169869221,GPR_Membrane6_N,addition_17_Che,source_addition,4.334108342294174,74.28661698692213
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2010.541074651522,GPR_Membrane6_N,addition_17_Che,source_addition,7.803810973271963,145.54107465152197
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2324.3315210988385,GPR_Membrane6_N,addition_17_Che,source_addition,10.419549695906817,219.3315210988385

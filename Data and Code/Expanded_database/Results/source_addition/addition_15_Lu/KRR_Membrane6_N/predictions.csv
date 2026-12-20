@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1434.391056978034,KRR_Membrane6_N,addition_15_Lu,source_addition,10.337773613694923,134.39105697803393
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1667.6475916273776,KRR_Membrane6_N,addition_15_Lu,source_addition,15.808860529679002,227.64759162737755
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1823.591966145364,KRR_Membrane6_N,addition_15_Lu,source_addition,8.225042501208545,138.59196614536404
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1462.2525793325092,KRR_Membrane6_N,addition_15_Lu,source_addition,9.943802957331528,132.25257933250919
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1839.7169018417082,KRR_Membrane6_N,addition_15_Lu,source_addition,11.497994051012617,189.71690184170825
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1824.7854986259267,KRR_Membrane6_N,addition_15_Lu,source_addition,17.880200169633518,276.7854986259267
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1922.2932531063627,KRR_Membrane6_N,addition_15_Lu,source_addition,15.940485712084595,264.2932531063627
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1220.4056683238548,KRR_Membrane6_N,addition_15_Lu,source_addition,9.933161009309611,-134.5943316761452
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1418.3262251067033,KRR_Membrane6_N,addition_15_Lu,source_addition,16.22408593581197,-274.6737748932967
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1551.5561870994777,KRR_Membrane6_N,addition_15_Lu,source_addition,15.904813707345378,-293.4438129005223

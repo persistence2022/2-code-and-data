@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1194.1117145284265,KRR_Membrane6_N,addition_11_Lu,source_addition,8.145252728582575,-105.88828547157345
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1480.3139445259617,KRR_Membrane6_N,addition_11_Lu,source_addition,2.7995794809695607,40.31394452596169
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1689.3696185687736,KRR_Membrane6_N,addition_11_Lu,source_addition,0.2593245441408598,4.369618568773603
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1332.0203306749693,KRR_Membrane6_N,addition_11_Lu,source_addition,0.15190456202776037,2.020330674969273
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1592.1442274281126,KRR_Membrane6_N,addition_11_Lu,source_addition,3.506410458902265,-57.85577257188743
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1691.6269051832728,KRR_Membrane6_N,addition_11_Lu,source_addition,9.27822384904864,143.6269051832728
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1901.2048716257375,KRR_Membrane6_N,addition_11_Lu,source_addition,14.668568855593334,243.2048716257375
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,965.364977800705,KRR_Membrane6_N,addition_11_Lu,source_addition,28.755352191829886,-389.635022199295
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1271.557605363764,KRR_Membrane6_N,addition_11_Lu,source_addition,24.893230634154516,-421.44239463623603
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1563.2870397864012,KRR_Membrane6_N,addition_11_Lu,source_addition,15.268995133528385,-281.71296021359876

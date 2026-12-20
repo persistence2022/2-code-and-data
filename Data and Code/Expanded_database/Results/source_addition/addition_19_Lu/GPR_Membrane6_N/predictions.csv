@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1185.9374787567947,GPR_Membrane6_N,addition_19_Lu,source_addition,8.774040095631175,-114.06252124320531
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1366.4603152041143,GPR_Membrane6_N,addition_19_Lu,source_addition,5.106922555269843,-73.5396847958857
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1489.8150408164931,GPR_Membrane6_N,addition_19_Lu,source_addition,11.583677102878742,-195.18495918350686
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1234.1493942399463,GPR_Membrane6_N,addition_19_Lu,source_addition,7.206812463161927,-95.85060576005367
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1484.029595367425,GPR_Membrane6_N,addition_19_Lu,source_addition,10.058812401974249,-165.97040463257508
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1537.7365661478143,GPR_Membrane6_N,addition_19_Lu,source_addition,0.6630125227510164,-10.263433852185699
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1607.784020787446,GPR_Membrane6_N,addition_19_Lu,source_addition,3.028708034532812,-50.215979212553975
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1121.133707020955,GPR_Membrane6_N,addition_19_Lu,source_addition,17.2595050169037,-233.86629297904506
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1275.9299095619829,GPR_Membrane6_N,addition_19_Lu,source_addition,24.63497285516936,-417.07009043801713
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1387.7215983576075,GPR_Membrane6_N,addition_19_Lu,source_addition,24.78473721638984,-457.2784016423925

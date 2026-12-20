@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1129.7971309330578,GPR_Membrane6_N,addition_22_Lu,source_addition,13.09252838976478,-170.20286906694218
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1304.915553069645,GPR_Membrane6_N,addition_22_Lu,source_addition,9.380864370163533,-135.08444693035494
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1423.7838494866755,GPR_Membrane6_N,addition_22_Lu,source_addition,15.50244216696287,-261.21615051332446
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1178.000287178056,GPR_Membrane6_N,addition_22_Lu,source_addition,11.42854983623639,-151.99971282194406
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1423.9029438893092,GPR_Membrane6_N,addition_22_Lu,source_addition,13.702851885496415,-226.0970561106908
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1549.8425485003943,GPR_Membrane6_N,addition_22_Lu,source_addition,0.11902768090401583,1.8425485003942867
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1634.2039459857017,GPR_Membrane6_N,addition_22_Lu,source_addition,1.4352264182327046,-23.796054014298306
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1070.118595772077,GPR_Membrane6_N,addition_22_Lu,source_addition,21.024457876599477,-284.881404227923
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1220.1337362806462,GPR_Membrane6_N,addition_22_Lu,source_addition,27.930671217918125,-472.8662637193538
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1328.9406232777042,GPR_Membrane6_N,addition_22_Lu,source_addition,27.97069792532769,-516.0593767222958

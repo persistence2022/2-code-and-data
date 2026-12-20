@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1318.7573271831623,KRR_Membrane6_N,addition_12_Lu,source_addition,1.4428713217817135,18.75732718316226
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1574.4422975144537,KRR_Membrane6_N,addition_12_Lu,source_addition,9.336270660725955,134.44229751445368
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1752.2448486656656,KRR_Membrane6_N,addition_12_Lu,source_addition,3.9907922056774847,67.24484866566559
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1391.430637962419,KRR_Membrane6_N,addition_12_Lu,source_addition,4.6188449595803815,61.43063796241904
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1713.9591687503373,KRR_Membrane6_N,addition_12_Lu,source_addition,3.876313257596209,63.95916875033731
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1717.3757215137891,KRR_Membrane6_N,addition_12_Lu,source_addition,10.941584077118161,169.37572151378913
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1813.1196975395515,KRR_Membrane6_N,addition_12_Lu,source_addition,9.35583217970757,155.11969753955145
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,813.687442538999,KRR_Membrane6_N,addition_12_Lu,source_addition,39.949266233284206,-541.312557461001
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,974.474822950573,KRR_Membrane6_N,addition_12_Lu,source_addition,42.44094371231111,-718.525177049427
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1089.1422521456723,KRR_Membrane6_N,addition_12_Lu,source_addition,40.967899612700684,-755.8577478543277

@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Che:CSC A-1,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1018.0,1251.6932762561532,KRR_Membrane6_N,addition_19_Che,source_addition,22.95611751042763,233.69327625615324
+Che:CSC B-1,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1186.0,1381.3364237561934,KRR_Membrane6_N,addition_19_Che,source_addition,16.470187500522204,195.33642375619343
+Che:CSC C-1,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1406.0,1571.1177995439664,KRR_Membrane6_N,addition_19_Che,source_addition,11.743797976100034,165.11779954396638
+Che:CSC D-1,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1559.0,1785.6990792224917,KRR_Membrane6_N,addition_19_Che,source_addition,14.541313612731987,226.69907922249172
+Che:CSC E-1,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,1891.0,2081.8491878446193,KRR_Membrane6_N,addition_19_Che,source_addition,10.092500679250094,190.84918784461934
+Che:CSC A-2,Che,Original_Che,Che_MG_e76d0bbf72e9,CFRP,Original experimental cohort,1228.0,1516.163470421001,KRR_Membrane6_N,addition_19_Che,source_addition,23.46608065317597,288.16347042100097
+Che:CSC B-2,Che,Original_Che,Che_MG_07b405db3add,CFRP,Original experimental cohort,1384.0,1666.7893357139706,KRR_Membrane6_N,addition_19_Che,source_addition,20.432755470662613,282.78933571397056
+Che:CSC C-2,Che,Original_Che,Che_MG_b572c0fc457f,CFRP,Original experimental cohort,1714.0,1876.0990681216658,KRR_Membrane6_N,addition_19_Che,source_addition,9.457355199630445,162.09906812166582
+Che:CSC D-2,Che,Original_Che,Che_MG_cfa3b0644c04,CFRP,Original experimental cohort,1865.0,2121.2215384245146,KRR_Membrane6_N,addition_19_Che,source_addition,13.738420290858699,256.2215384245146
+Che:CSC E-2,Che,Original_Che,Che_MG_f3c659aaf29d,CFRP,Original experimental cohort,2105.0,2470.652173971753,KRR_Membrane6_N,addition_19_Che,source_addition,17.370649594857635,365.6521739717532

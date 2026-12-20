@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1294.8948163767013,KRR_Membrane6_N,addition_09_Lu,source_addition,0.39270643256144044,-5.105183623298672
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1531.622341369114,KRR_Membrane6_N,addition_09_Lu,source_addition,6.362662595077362,91.62234136911411
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1698.2443161844326,KRR_Membrane6_N,addition_09_Lu,source_addition,0.7860128299366442,13.244316184432591
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1367.129264516133,KRR_Membrane6_N,addition_09_Lu,source_addition,2.791674023769386,37.129264516132935
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1654.6955649562253,KRR_Membrane6_N,addition_09_Lu,source_addition,0.28457969431667784,4.695564956225326
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1664.308775619735,KRR_Membrane6_N,addition_09_Lu,source_addition,7.513486797140501,116.30877561973489
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1765.7447172411416,KRR_Membrane6_N,addition_09_Lu,source_addition,6.498475105014578,107.74471724114164
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,829.0807872096271,KRR_Membrane6_N,addition_09_Lu,source_addition,38.813226036189874,-525.9192127903729
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,976.8280932232475,KRR_Membrane6_N,addition_09_Lu,source_addition,42.301943696205115,-716.1719067767525
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1083.9110061218025,KRR_Membrane6_N,addition_09_Lu,source_addition,41.25143598255813,-761.0889938781975

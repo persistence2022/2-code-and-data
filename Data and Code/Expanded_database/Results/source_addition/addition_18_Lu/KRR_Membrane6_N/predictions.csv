@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1398.6126480035193,KRR_Membrane6_N,addition_18_Lu,source_addition,7.5855883079630315,98.61264800351933
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1658.2487192304718,KRR_Membrane6_N,addition_18_Lu,source_addition,15.156161057671657,218.2487192304718
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1838.1069262644137,KRR_Membrane6_N,addition_18_Lu,source_addition,9.086464466730781,153.1069262644137
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1493.1850473086456,KRR_Membrane6_N,addition_18_Lu,source_addition,12.269552429221475,163.1850473086456
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1786.1009851463286,KRR_Membrane6_N,addition_18_Lu,source_addition,8.248544554322956,136.10098514632864
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1722.054038282976,KRR_Membrane6_N,addition_18_Lu,source_addition,11.243800922672875,174.05403828297608
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1743.9843296190452,KRR_Membrane6_N,addition_18_Lu,source_addition,5.186027118157122,85.98432961904518
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1141.3646682974802,KRR_Membrane6_N,addition_18_Lu,source_addition,15.766445144097407,-213.6353317025198
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1433.8802540721115,KRR_Membrane6_N,addition_18_Lu,source_addition,15.305360066620699,-259.1197459278885
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1657.433556043865,KRR_Membrane6_N,addition_18_Lu,source_addition,10.166202924451751,-187.5664439561349

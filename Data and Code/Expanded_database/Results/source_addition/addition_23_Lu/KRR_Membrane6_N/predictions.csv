@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1428.360757086848,KRR_Membrane6_N,addition_23_Lu,source_addition,9.873904391296007,128.36075708684803
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1707.0737433604627,KRR_Membrane6_N,addition_23_Lu,source_addition,18.546787733365466,267.0737433604627
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1880.3814429362499,KRR_Membrane6_N,addition_23_Lu,source_addition,11.595337859718091,195.38144293624987
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1518.7402810114595,KRR_Membrane6_N,addition_23_Lu,source_addition,14.19099857229018,188.7402810114595
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1844.0173477946446,KRR_Membrane6_N,addition_23_Lu,source_addition,11.758627139069366,194.0173477946446
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1715.6405099238145,KRR_Membrane6_N,addition_23_Lu,source_addition,10.829490305155986,167.64050992381453
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1751.1577743746416,KRR_Membrane6_N,addition_23_Lu,source_addition,5.618683617288389,93.15777437464158
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1188.202580919044,KRR_Membrane6_N,addition_23_Lu,source_addition,12.309772625900806,-166.79741908095593
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1439.3607386456367,KRR_Membrane6_N,addition_23_Lu,source_addition,14.981645679525302,-253.63926135436327
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1636.1596554365537,KRR_Membrane6_N,addition_23_Lu,source_addition,11.31925986793747,-208.84034456344625

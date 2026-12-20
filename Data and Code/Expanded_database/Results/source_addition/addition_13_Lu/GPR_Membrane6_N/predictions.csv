@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1326.5276382573843,GPR_Membrane6_N,addition_13_Lu,source_addition,2.0405875582603317,26.527638257384297
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1550.993102735639,GPR_Membrane6_N,addition_13_Lu,source_addition,7.707854356641608,110.99310273563901
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1702.592142811587,GPR_Membrane6_N,addition_13_Lu,source_addition,1.0440440837737208,17.59214281158711
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1374.2675199634853,GPR_Membrane6_N,addition_13_Lu,source_addition,3.3283849596605464,44.267519963485256
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1685.1559594296791,GPR_Membrane6_N,addition_13_Lu,source_addition,2.130664207859345,35.155959429679115
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1632.358828582438,GPR_Membrane6_N,addition_13_Lu,source_addition,5.4495367301316655,84.35882858243804
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1694.3024426033344,GPR_Membrane6_N,addition_13_Lu,source_addition,2.1895321232409115,36.302442603334384
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,916.4845176072904,GPR_Membrane6_N,addition_13_Lu,source_addition,32.362766228244254,-438.5154823927096
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1065.162897604232,GPR_Membrane6_N,addition_13_Lu,source_addition,37.08429429390242,-627.8371023957679
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1171.6501681268148,GPR_Membrane6_N,addition_13_Lu,source_addition,36.495925846785106,-673.3498318731852

@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1146.1092854394085,GPR_Membrane6_N,addition_12_Lu,source_addition,11.837747273891653,-153.8907145605915
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1319.1245180207607,GPR_Membrane6_N,addition_12_Lu,source_addition,8.394130693002733,-120.87548197923934
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1435.9451199397477,GPR_Membrane6_N,addition_12_Lu,source_addition,14.780705048086196,-249.05488006025234
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1194.3464838235323,GPR_Membrane6_N,addition_12_Lu,source_addition,10.199512494471264,-135.65351617646775
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1440.3161308137892,GPR_Membrane6_N,addition_12_Lu,source_addition,12.708113284012779,-209.6838691862108
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1579.1486721367123,GPR_Membrane6_N,addition_12_Lu,source_addition,2.012188122526637,31.14867213671232
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1651.8147765337562,GPR_Membrane6_N,addition_12_Lu,source_addition,0.3730532850569235,-6.1852234662437695
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1061.31285553244,GPR_Membrane6_N,addition_12_Lu,source_addition,21.674328004985988,-293.6871444675601
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1211.7425358735932,GPR_Membrane6_N,addition_12_Lu,source_addition,28.426312116149255,-481.25746412640683
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1317.6838420956058,GPR_Membrane6_N,addition_12_Lu,source_addition,28.58082156663383,-527.3161579043942

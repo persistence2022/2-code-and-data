@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1317.7767423769278,KRR_Membrane6_N,addition_20_Lu,source_addition,1.3674417213021428,17.776742376927814
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1535.659943031964,KRR_Membrane6_N,addition_20_Lu,source_addition,6.64305159944194,95.65994303196408
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1647.889449267789,KRR_Membrane6_N,addition_20_Lu,source_addition,2.2024065716445773,-37.110550732211095
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1363.740782869931,KRR_Membrane6_N,addition_20_Lu,source_addition,2.536900967663991,33.74078286993108
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1660.5898390310797,KRR_Membrane6_N,addition_20_Lu,source_addition,0.6418084261260448,10.589839031079691
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1502.8936783511656,KRR_Membrane6_N,addition_20_Lu,source_addition,2.9138450677541616,-45.10632164883441
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1517.529631012423,KRR_Membrane6_N,addition_20_Lu,source_addition,8.472277984775456,-140.4703689875771
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1127.0133198996955,KRR_Membrane6_N,addition_20_Lu,source_addition,16.82558524725495,-227.9866801003045
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1315.2717249561247,KRR_Membrane6_N,addition_20_Lu,source_addition,22.311179860831388,-377.7282750438753
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1424.0029642346499,KRR_Membrane6_N,addition_20_Lu,source_addition,22.81826752115719,-420.9970357653501

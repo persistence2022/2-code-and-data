@@ -1,0 +1,11 @@
+UniqueID,SourceGroup,Campaign,SeriesGroup,FRPType,Cohort,NuTest,predicted_kN,model,task,scheme,APE_percent,signed_error_kN
+Lu:CF1t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1300.0,1137.1923437500611,GPR_Membrane6_N,addition_15_Lu,source_addition,12.523665865379918,-162.80765624993887
+Lu:CF2t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1440.0,1308.796049991508,GPR_Membrane6_N,addition_15_Lu,source_addition,9.11138541725639,-131.20395000849203
+Lu:CF3t4C40,Lu,Original_Lu,Lu_MG_211a0180414d,CFRP,Original experimental cohort,1685.0,1423.447576988951,GPR_Membrane6_N,addition_15_Lu,source_addition,15.52239899175365,-261.5524230110491
+Lu:CF2t3C40,Lu,Original_Lu,Lu_MG_d3ceaa736b9b,CFRP,Original experimental cohort,1330.0,1179.5480827195886,GPR_Membrane6_N,addition_15_Lu,source_addition,11.312174231609884,-150.4519172804114
+Lu:CF2t5C40,Lu,Original_Lu,Lu_MG_fcbfac11cee6,CFRP,Original experimental cohort,1650.0,1428.839241334476,GPR_Membrane6_N,addition_15_Lu,source_addition,13.403682343365098,-221.1607586655241
+Lu:CF2t4C50,Lu,Original_Lu,Lu_MG_83f7ff58baaa,CFRP,Original experimental cohort,1548.0,1550.7526318988112,GPR_Membrane6_N,addition_15_Lu,source_addition,0.1778185981144098,2.7526318988111598
+Lu:CF2t4C60,Lu,Original_Lu,Lu_MG_c1238f557438,CFRP,Original experimental cohort,1658.0,1623.9705319395177,GPR_Membrane6_N,addition_15_Lu,source_addition,2.0524407756623786,-34.02946806048226
+Lu:GF1t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1355.0,1055.3037158242798,GPR_Membrane6_N,addition_15_Lu,source_addition,22.11780695023765,-299.69628417572017
+Lu:GF2t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1693.0,1202.6074071102446,GPR_Membrane6_N,addition_15_Lu,source_addition,28.965894441214147,-490.3925928897554
+Lu:GF3t4C40,Lu,Original_Lu,Lu_MG_66295502d2de,GFRP,Original experimental cohort,1845.0,1307.6292848323305,GPR_Membrane6_N,addition_15_Lu,source_addition,29.12578401992788,-537.3707151676695
