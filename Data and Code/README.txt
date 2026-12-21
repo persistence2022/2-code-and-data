@@ -6,21 +6,24 @@ The files supplied with this submission can be used offline. Run analyses in a w
 
 DATA AND RESULT INDEX
 
-The paths below start in Data and Code. Publication_index.csv maps the 35 numbered figures and the graphical abstract to source tables, editable artwork and vector files. Table_index.csv maps Tables 1–7 and S1–S73 to data, calculated results and method definitions. Each row lists one or more files separated by a vertical bar.
+The paths below start in Data and Code. Publication_index.csv maps the 35 numbered figures and the graphical abstract to source tables, editable artwork and vector files. Table_index.csv maps Tables 1–7 and S1–S76 to data, calculated results and method definitions. Each row lists one or more files separated by a vertical bar.
 
 Data/Original/Literature_source_catalog.csv contains 155 literature records, including the role of each publication, physical overlaps and the number of observations counted for each programme. Use IncludedSourceGroup and IncludedIndependentObservations to link each contributing programme to SourceGroup in Expanded_database/Data/experimental_database.csv. UniqueID identifies a specimen and SeriesGroup identifies related specimens. The catalogue counts each specimen once across related publications.
 
 ADDITIONAL ANALYSES
 
-Start in Data and Code. The following three commands require only the Python standard library (CPython 3.10 or later) and preserve both the experimental observations and the fitted predictions.
+Start in Data and Code. The following four commands require only the Python standard library (CPython 3.10 or later) and preserve both the experimental observations and the fitted predictions.
 
 python -B Decision_audit/audit_decisions.py
 python -B Decision_audit/demand_sensitivity.py
 python -B Decision_audit/selection_sensitivity.py
+python -B Decision_audit/choice_tradeoffs.py
 
 Decision_audit/paired_levels.csv and tuning_checks.csv give the paired choice-set comparisons for Tables 5 and S67. The full-grid proportions in Table S68 use policy_summary.csv and group_results.csv. For Table 6, demand_by_scenario.csv contains all four candidate sets, three demand distributions and ranges across nine or fewer single-source omissions from scoring. The corresponding programme and group records appear in demand_by_source.csv and demand_by_group.csv. The change of sign with mixture weight is computed in demand_mixtures.csv. For Table 7 and Table S72, model_comparison.csv records the changes in the share of demand met under different models, FRP strength inputs and load densities. Programme-specific effects, all pairs of omissions from scoring and the paired interval appear in programme_contributions.csv, omit_two_from_scoring.csv and paired_uncertainty.csv. Table S73 uses replicate_comparison.csv and replicate_folds.csv. For the four rules in Table S68, loss_thresholds.csv gives pairwise crossings and identifies those with the lowest loss.
 
-The third command uses the source-held-out capacity predictions in Expanded_database and Extended_validation and the paired levels and policy summaries from the first command. Decision_audit/README.txt defines the units, weighting, resampling and specimen splits.
+The third command uses the source-held-out capacity predictions in Expanded_database and Extended_validation and the paired levels and policy summaries from the first command.
+
+The fourth command reads the experimental records and the two sets of archived predictions directly. Decision_audit/absolute_rates.csv gives the screening and calibration results for each material input in Table S74. Table S75 uses common_reference.csv to compare both candidate sets against the same three tested thicknesses. The programme contributions to the paired contrast appear in contrast_by_programme.csv. Table S76 uses grid_losses.csv and loss_regions.csv for the four rules in Table S68 and a fifth rule that rejects any load above the first measured mean. Decision_audit/README.txt defines the units, weighting, resampling and specimen splits.
 
 Extended_validation covers Tables S69–S71. The extremely randomised tree models use 128 trees and random seed 42, with no bootstrap sampling. The scientific packages are listed in requirements-lock.txt. The commands below require the full environment. Extended_validation/README.txt identifies the data partitions, fitting criteria, numerical settings and result columns.
 

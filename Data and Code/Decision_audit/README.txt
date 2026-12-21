@@ -1,8 +1,8 @@
-Reproduction of the thickness comparisons (Tables 5–7, S67, S68, S72 and S73)
+Reproduction of the thickness comparisons (Tables 5–7, S67, S68 and S72–S76)
 
 Run python audit_decisions.py with CPython 3.10 or later and assertions enabled.
-The script uses the standard library only. The four CSV outputs in this folder
-are regenerated. Keep the supplied directory structure. No model is refitted.
+The script uses the standard library only. It regenerates the four tables
+described below. Keep the supplied directory structure. No model is refitted.
 
 Inputs are the experimental database, source-omission predictions and group
 membership file in Expanded_database, together with perturbation_predictions.csv
@@ -153,3 +153,82 @@ rejection percentage plus the insufficient percentage times its penalty.
 Each row gives a nonnegative penalty where two rules have equal loss.
 A value of 1 in on_lower_envelope means no other rule among the four has
 lower loss there. Only those crossings change the minimum-loss rule.
+
+Absolute demand met, common performance benchmark and penalty thresholds
+
+From this directory run
+
+    python -B choice_tradeoffs.py
+
+This script reads three input files directly.
+
+    Expanded_database/Data/experimental_database.csv
+    Expanded_database/Results/formal/predictions.csv
+    Extended_validation/gpr_predictions.csv
+
+Paths start in the parent directory. The script reconstructs the matched
+groups and uses the stored predictions for programmes withheld from fitting.
+Changing an input uses the corresponding predictions from the refitted
+model in Extended_validation. The script regenerates five CSV files.
+Fields ending in _pct are percentages and those ending in _pp are
+differences or contributions in percentage points.
+
+For the continuous comparisons, all groups have three observed thicknesses.
+Demand is uniform between the measured first and last means. Each programme
+receives equal weight and each group within a programme receives equal
+weight. The same demands and endpoint predictions apply when the middle
+option is removed. The screen rule substitutes the first measured mean for
+the first prediction. The shift rule adds the first measured mean minus its
+prediction to all predictions.
+
+absolute_rates.csv gives the percentages of demand met after screening
+and after additive calibration. The difference is shift minus screen.
+The three and ends rows allow all three choices or just the endpoints.
+Table S74 uses Membrane6_N_full and Membrane6_N_Xiong_1800. The former
+uses 3720 MPa and the latter uses 1800 MPa for the Xiong records. Other
+model names follow model_comparison.csv.
+
+common_reference.csv gives the results by programme and the mean across
+programmes (ALL) for each of the four kernel models in Table S75. Both
+candidate sets use the same benchmark, the thinnest jacket among all
+three tested thicknesses whose measured mean reaches demand. The rule
+chooses the thinnest available jacket whose prediction reaches demand.
+The outcome is minimum for a match with the benchmark, excess for a
+thicker choice, insufficient for a choice whose measured mean falls short
+and false_reject for a rejected attainable load. The four percentages
+sum to 100. The met percentage combines minimum and excess. The common
+benchmark counts the last jacket as excess whenever the middle jacket
+would suffice, even when the choice is restricted to the endpoints.
+
+contrast_by_programme.csv reports the calibration effect with all three
+options minus the effect with the endpoints alone. For each model,
+contribution_pp divides the programme contrast by five. The resulting
+contributions sum to pooled_contrast_pp. The share_of_net_pct field
+expresses the signed contribution as a percentage of the pooled contrast.
+The last column averages the other four programme contrasts at fixed
+predictions.
+
+grid_losses.csv uses the full nominal grid of 51 equally weighted loads in
+each of the 32 matched groups. The none rows include all nine programmes.
+Each subsequent set omits one programme from scoring and weights the
+other eight equally. Group weights are equal within each programme. The
+programme omission leaves the predictions and ratio coefficients fixed.
+The loads field counts grid requests before weighting.
+
+The four rules in Table S68 are ratio (mean ratio), shift (additive
+membrane GPR), proportional (proportional membrane GPR) and always_thickest.
+The additional first_only rule selects the first jacket up to its measured
+mean and rejects any higher demand. The same first mean defines both the
+input and the scoring capacity. Correct decisions select the thinnest
+sufficient jacket or reject demand above the last measured mean. Loss
+per 100 requests is intercept_per_100 + u times slope_per_100. The intercept
+adds the percentages of excess thickness and false rejection. The slope
+is the percentage of insufficient choices. The relative penalty u is
+nonnegative. The calculation excludes testing costs.
+
+loss_regions.csv reports the intervals of u over which each rule minimises
+loss (Table S76). The rules field counts the candidates, four for the
+original comparison and five when first_only is also available. The script
+uses exact fractions for grid proportions, weighted means and crossings.
+Adjacent rules tie at their common boundary before rounding. A blank upper
+penalty indicates an interval unbounded above.

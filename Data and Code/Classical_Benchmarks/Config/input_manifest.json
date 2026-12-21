@@ -1,6 +1,6 @@
 {
-  "Data/experimental_inputs.csv": "a57d188d1cb83ff46b27ac136c3dbc648055a9ca95a32303a9206ad960935383",
-  "Data/formula_eligibility.csv": "e035bce8224fd7bfc8ca0247898dd70aa8c0361d54bb31ef626471503af61fef",
+  "Data/experimental_inputs.csv": "16e0d05f0eb45c3916987b10fb944cf7807e43ebcfdf8fe6a877926ba4382a00",
+  "Data/formula_eligibility.csv": "0b8c494afcab286e42781d82703ca80521817fa28896203dc93207158dc618a0",
   "Data/reference_classical_capacities.csv": "b628bc07ea418d5f0b576f14107a73761afb241ceb1d57f308527ee56b2f0626",
   "Data/reference_controlled_increments.csv": "854321cede0fe9421a44222568bb434895fa20770116868f63a4b01329b60fad",
   "Data/source_heldout_predictions.csv": "1b3dae2dbe4aa6d53ba615bbec8140584116ec083b8f7a124817c004c21eb573",
