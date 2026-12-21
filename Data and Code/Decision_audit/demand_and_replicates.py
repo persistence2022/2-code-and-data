@@ -1,5 +1,3 @@
-"""Demand domains, penalty thresholds and repeated tests for Tables S77–S79."""
-
 from collections import Counter, defaultdict
 from fractions import Fraction
 from itertools import product
@@ -41,7 +39,6 @@ def rules(group, predictions, beta):
     b, j = group.measured[0], group.jacket
     p = group.estimate(predictions)
     levels = tuple(range(len(p)))
-    # Each entry gives the decision thresholds and the permitted indices.
     return {
         "descriptors": (p, levels),
         "skip_first": (p, levels[1:]),
@@ -56,7 +53,6 @@ def rules(group, predictions, beta):
 
 
 def score(y, q, indices, domain, nominal=None):
-    """Use counts on grids and lengths between breakpoints on intervals."""
     totals = Counter()
     if domain in ("original_51", "midpoint_50"):
         factors = (range(10, 61) if domain == "original_51" else range(21, 120, 2))
@@ -68,8 +64,6 @@ def score(y, q, indices, domain, nominal=None):
         assert domain in ("continuous_nominal", "attainable")
         lo, hi = (y[0], y[-1]) if domain == "attainable" else (nominal / 2, 3 * nominal)
         cuts = sorted({lo, hi} | {z for z in y + q if lo < z < hi})
-        # Each open segment has a constant choice and outcome. The upper
-        # endpoint gives the same outcome because the rule accepts equality.
         for left, right in zip(cuts, cuts[1:]):
             totals[classify(right, y, q, indices)] += Fraction(right) - Fraction(left)
         scale = Fraction(hi) - Fraction(lo)
@@ -137,7 +131,6 @@ def export_penalties(results):
 
 
 def performance(y, p):
-    """Evaluate a revised set of thickness means with the original predictions."""
     ordered = all(a < b for a, b in zip(y, y[1:]))
     data = dict(first_kN=y[0], middle_kN=y[1] if len(y) == 3 else "", last_kN=y[-1],
                 measured_final_gain_kN=y[-1] - y[-2], predicted_final_gain_kN=p[-1] - p[-2],
@@ -152,8 +145,6 @@ def performance(y, p):
     if len(y) == 3:
         deficit = max(0, y[2] - y[1] - max(0, p[2] - p[1]))
         bound = 100 * deficit / (y[2] - y[0])
-        # Only the upper thresholds move. The covered length is piecewise
-        # linear in the shift, with knots where a threshold meets a mean.
         errors = []
         for shift in {v - z for v in y for z in p[1:]}:
             thresholds = (y[0], p[1] + shift, p[2] + shift)
@@ -176,7 +167,6 @@ def replicate_analysis(db, groups, predictions):
             bounds.append({**label, **performance(y, p)})
         if not any(len(batch) > 1 for batch in g.ids):
             continue
-        # All replicates within a level share their complete set of model inputs.
         for i, batch in enumerate(g.ids):
             assert all(isclose(predictions[k], p[i]) for k in batch)
         omissions.append(dict(**label, omitted_level="", omitted_id="", revised_mean_kN="",
