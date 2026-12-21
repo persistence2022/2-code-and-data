@@ -1,4 +1,4 @@
-Reproduction of the thickness comparisons (Tables 5–7, S67, S68 and S72–S76)
+Reproduction of the thickness comparisons (Tables 5–7, S67, S68 and S72–S79)
 
 Run python audit_decisions.py with CPython 3.10 or later and assertions enabled.
 The script uses the standard library only. It regenerates the four tables
@@ -232,3 +232,65 @@ original comparison and five when first_only is also available. The script
 uses exact fractions for grid proportions, weighted means and crossings.
 Adjacent rules tie at their common boundary before rounding. A blank upper
 penalty indicates an interval unbounded above.
+
+Demand domains and repeated measurements (Tables S77-S79)
+
+From this directory run
+
+    python -B demand_and_replicates.py
+
+Use CPython 3.10 or later with the standard library. The script imports
+matching, scoring and interval functions from choice_tradeoffs.py. It
+reads experimental_database.csv in Expanded_database/Data and
+predictions.csv in Expanded_database/Results/formal. Each membrane GPR
+prediction excludes the test programme from training. The script keeps
+these predictions fixed and writes the five files below.
+
+demand_outcomes.csv reports percentages for all groups (levels = 0)
+and separately for groups with two or three tested thicknesses. The
+original_51 grid has 51 equally weighted loads from 0.50 to 3.00 times
+nominal capacity at intervals of 0.05. midpoint_50 takes the centre of
+each interval. continuous_nominal integrates uniform demand over the
+same nominal range. attainable integrates uniform demand above the first
+measured mean and up to the last. The integral sums the lengths of
+segments separated by measured and predicted capacities. Percentages
+weight groups equally within programmes and programmes equally within
+each stratum. Table S77 uses levels = 0. Correct combines minimum and
+correct_reject, whereas met combines minimum and excess. The five
+exclusive outcomes are minimum, excess, insufficient, false_reject and
+correct_reject. Each refers to all tested thicknesses even if the rule
+ignores a candidate. The descriptors rule uses unchanged predictions.
+The skip_first rule ignores the first candidate without changing any
+other prediction. The unit_slope rule adds the nominal confinement
+increment to the first measured mean. Other rules follow the definitions
+above.
+
+upper_gain_bounds.csv reports the minimum unmet percentage under a
+common shift of the upper predictions, the unmet percentage when the
+first measured mean determines the shift and their difference in
+percentage points. Each row represents a group with three thicknesses.
+The at_bound indicator allows a difference of 1e-8 percentage points.
+In group_ids a vertical bar separates levels in order of increasing
+thickness, and commas separate specimen IDs within each level.
+
+replicate_omissions.csv removes one specimen at a time at each repeated
+thickness in the two matched groups with replicates. Rows with a blank
+omitted_id use all observations. Each omission updates the affected
+mean, the attainable demand interval and the additive shift using the
+retained first mean. Table S78 reports ranges across omissions at each
+level, numbered from 1 in order of increasing thickness. The final gain
+is the difference between the two thickest levels. The three-level bound
+is blank for the two-level group.
+
+replicate_sequences.csv pairs one Ostrowski specimen at each thickness
+in all 27 combinations. The increasing indicator marks strictly ordered
+loads. Bound and unmet percentages apply only to increasing sequences.
+All capacity and gain fields use kN. The combinations and omissions reuse
+observations and describe sensitivity to the measured thresholds.
+
+penalty_intervals.csv gives the loss-minimising rules for each nominal
+demand domain in Table S79. The four-rule and five-rule sets follow
+loss_regions.csv. The six-rule set adds unit_slope to the five. Each
+row gives an interval of the relative penalty for insufficient thickness.
+A blank upper bound denotes an unbounded interval. Adjacent rules tie at
+their common boundary before rounding. Losses exclude test costs.

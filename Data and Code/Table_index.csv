@@ -71,7 +71,7 @@ S62,Decision_study/Results/fixed79_additional_summary.csv | Decision_study/Resul
 S63,Decision_study/Results/grid_domains.csv | Decision_study/Results/grid_domain_contrasts.csv
 S64,Decision_study/Results/diagnostic_results.csv | Decision_audit/policy_summary.csv
 S65,Decision_study/Results/grid_domain_contrasts.csv | Decision_study/Results/diagnostic_results.csv | Decision_study/Results/paired_deltas.csv
-S66,Decision_study/Results/selection_floor.csv | Decision_study/Results/selection_floor_intervals.csv | Decision_study/Results/selection_floor_by_group.csv
+S66,Decision_study/Results/selection_floor.csv | Decision_study/Results/selection_floor_intervals.csv | Decision_study/Results/selection_floor_by_group.csv | Decision_audit/upper_gain_bounds.csv | Decision_audit/demand_and_replicates.py
 S67,Decision_audit/paired_levels.csv | Decision_audit/tuning_checks.csv | Decision_audit/demand_by_scenario.csv
 S68,Decision_audit/policy_summary.csv | Decision_audit/group_results.csv | Decision_audit/loss_thresholds.csv | Decision_audit/selection_sensitivity.py
 S69,Extended_validation/summary.csv | Extended_validation/predictions.csv | Extended_validation/inner_scores.csv
@@ -82,3 +82,6 @@ S73,Decision_audit/replicate_comparison.csv | Decision_audit/replicate_folds.csv
 S74,Decision_audit/absolute_rates.csv | Decision_audit/choice_tradeoffs.py | Expanded_database/Data/experimental_database.csv | Expanded_database/Results/formal/predictions.csv | Extended_validation/gpr_predictions.csv
 S75,Decision_audit/common_reference.csv | Decision_audit/contrast_by_programme.csv | Decision_audit/choice_tradeoffs.py | Expanded_database/Data/experimental_database.csv | Expanded_database/Results/formal/predictions.csv | Extended_validation/gpr_predictions.csv
 S76,Decision_audit/grid_losses.csv | Decision_audit/loss_regions.csv | Decision_audit/choice_tradeoffs.py | Expanded_database/Data/experimental_database.csv | Expanded_database/Results/formal/predictions.csv | Extended_validation/gpr_predictions.csv
+S77,Decision_audit/demand_outcomes.csv | Decision_audit/demand_and_replicates.py | Decision_audit/choice_tradeoffs.py | Expanded_database/Data/experimental_database.csv | Expanded_database/Results/formal/predictions.csv
+S78,Decision_audit/replicate_omissions.csv | Decision_audit/replicate_sequences.csv | Decision_audit/upper_gain_bounds.csv | Decision_audit/demand_and_replicates.py | Decision_audit/choice_tradeoffs.py | Expanded_database/Data/experimental_database.csv | Expanded_database/Results/formal/predictions.csv
+S79,Decision_audit/penalty_intervals.csv | Decision_audit/demand_outcomes.csv | Decision_audit/demand_and_replicates.py | Decision_audit/choice_tradeoffs.py | Expanded_database/Data/experimental_database.csv | Expanded_database/Results/formal/predictions.csv
